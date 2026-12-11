@@ -41,6 +41,7 @@ export interface ProjectManifest {
   width: number;
   height: number;
   bgMusicFile: string;
+  watermarkText?: string;
   availableVideos?: Record<string, boolean>;
   chapters: ChapterData[];
 }

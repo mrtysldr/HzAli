@@ -24,6 +24,7 @@ export const RemotionRoot: React.FC = () => {
             chapter,
             bgMusicFile: manifest.bgMusicFile,
             availableVideos,
+            watermarkText: manifest.watermarkText ?? "mrtysldr",
           }}
         />
       ))}

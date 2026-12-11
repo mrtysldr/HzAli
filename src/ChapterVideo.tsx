@@ -419,7 +419,8 @@ export const ChapterVideo: React.FC<{
   chapter: ChapterData;
   bgMusicFile: string;
   availableVideos: Record<string, boolean>;
-}> = ({ chapter, bgMusicFile, availableVideos }) => {
+  watermarkText?: string;
+}> = ({ chapter, bgMusicFile, availableVideos, watermarkText = "mrtysldr" }) => {
   const { fps } = useVideoConfig();
   const introFrames = Math.round(INTRO_DURATION_SEC * fps);
   const outroFrames = Math.round(OUTRO_DURATION_SEC * fps);
@@ -456,6 +457,26 @@ export const ChapterVideo: React.FC<{
       <Sequence from={cursor} durationInFrames={outroFrames}>
         <ChapterOutro chapter={chapter} />
       </Sequence>
+
+      {/* Sürekli hayalet imza / watermark (baştan sona sağ üst köşede) */}
+      {watermarkText && (
+        <div
+          style={{
+            position: "absolute",
+            top: 38,
+            right: 54,
+            fontFamily: cinzelFamily,
+            fontSize: 20,
+            letterSpacing: 4,
+            color: "rgba(248, 241, 229, 0.28)",
+            textShadow: "0 2px 10px rgba(0, 0, 0, 0.45)",
+            pointerEvents: "none",
+            userSelect: "none",
+          }}
+        >
+          {watermarkText}
+        </div>
+      )}
     </AbsoluteFill>
   );
 };

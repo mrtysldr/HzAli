@@ -5,7 +5,12 @@
   "width": 1920,
   "height": 1080,
   "bgMusicFile": "audio/ambient_bed.wav",
-  "availableVideos": {},
+  "availableVideos": {
+    "videos/ch01_s01_a.mp4": true,
+    "videos/ch01_s01_b.mp4": true,
+    "videos/ch01_s01_c.mp4": true,
+    "videos/gemini_generated_video_a7f92e5e.mp4": true
+  },
   "chapters": [
     {
       "id": "Bolum01-DogumuVeCocuklugu",
@@ -4571,5 +4576,6 @@
         }
       ]
     }
-  ]
+  ],
+  "watermarkText": "mrtysldr"
 }
