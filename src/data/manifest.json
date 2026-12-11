@@ -1,0 +1,823 @@
+{
+  "bookTitle": "Hazreti Ali: Hayatı, Öğütleri, Cenkleri",
+  "author": "Ziya Şakir",
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "bgMusicFile": "audio/ambient_bed.wav",
+  "chapters": [
+    {
+      "id": "Bolum01-DogumuVeCocuklugu",
+      "chapterNumber": 1,
+      "part": "I. BÖLÜM • HAYATI",
+      "title": "Doğumu, Çocukluğu ve Resulullah'ın Himayesi",
+      "subtitle": "Mekke, Kâbe'nin Gölgesinde Başlayan Nur — Ziya Şakir'in Kaleminden",
+      "description": "Hz. Ali'nin Kâbe'de dünyaya gelişi, Ebu Talib'in hanesi ve Hz. Muhammed'in (s.a.v.) himayesinde ilk iman eden çocuk oluşu.",
+      "totalDurationSec": 71.548,
+      "totalFrames": 2147,
+      "scenes": [
+        {
+          "id": "ch01_s01",
+          "title": "Kâbe'de Doğan Çocuk",
+          "subtitleYear": "Mekke, 600 Yılı — Kâbe-i Muazzama",
+          "quote": "“Onun dünyaya gelişi, Mekke’nin karanlık ufkuna doğan bir sabah yıldızı gibiydi.”",
+          "quoteSource": "Ziya Şakir — Hazreti Ali",
+          "narration": "Ziya Şakir, Hazreti Ali’nin hayatını anlatmaya Mekke’nin kalbinden, Kâbe’nin gölgesinden başlar. Haşimoğullarının vakur ve merhametli reisi Ebu Talib’in hanesinde, Fatıma binti Esed’in duasıyla dünyaya gelen bu çocuk, tarihin seyrini değiştirecek bir ilmin ve cesaretin müjdecisidir.",
+          "videoPrompt": "Photorealistic live-action 35mm cinema shot of 7th-century Mecca at dawn. Stone courtyard near the Kaaba with warm golden morning light, people in authentic linen and wool robes walking naturally, soft desert dust floating in sunbeams, realistic fabric movement in gentle breeze, natural human posture and gait, historical epic film cinematography, shallow depth of field, 24fps.",
+          "videoFile": "videos/ch01_s01.mp4",
+          "audioFile": "audio/ch01_s01.mp3",
+          "durationSec": 23.616,
+          "leadPad": 1.8,
+          "tailPad": 1.2,
+          "subtitles": [
+            {
+              "start": 1.902,
+              "end": 6.596,
+              "text": "Ziya Şakir Hazreti Ali’nin hayatını anlatmaya Mekke’nin kalbinden"
+            },
+            {
+              "start": 6.577,
+              "end": 12.289,
+              "text": "Kâbe’nin gölgesinden başlar Haşimoğullarının vakur ve merhametli reisi"
+            },
+            {
+              "start": 12.139,
+              "end": 16.468,
+              "text": "Ebu Talib’in hanesinde Fatıma binti Esed’in duasıyla dünyaya"
+            },
+            {
+              "start": 16.318,
+              "end": 19.736,
+              "text": "gelen bu çocuk tarihin seyrini değiştirecek bir ilmin"
+            },
+            {
+              "start": 19.586,
+              "end": 21.438,
+              "text": "ve cesaretin müjdecisidir"
+            }
+          ]
+        },
+        {
+          "id": "ch01_s02",
+          "title": "Resulullah'ın Hanesinde Yetişen Fidan",
+          "subtitleYear": "Mekke — Ebu Talib ve Hz. Muhammed'in (s.a.v.) Himayesi",
+          "quote": "“Peygamber Efendimiz onu kendi öz evladı gibi bağrına bastı, ahlakıyla büyüttü.”",
+          "quoteSource": "Ziya Şakir — Hazreti Ali",
+          "narration": "Mekke’de yaşanan kıtlık günlerinde, amcası Ebu Talib’in yükünü hafifletmek isteyen Hazreti Muhammed, henüz beş yaşındaki küçük Ali’yi kendi hanesine alır. Genç Ali, vahiy nurunun doğduğu bu evde bizzat Resulullah’ın terbiyesiyle büyür; tek bir puta dahi eğilmeyen tertemiz fıtratıyla İslam’a iman eden ilk çocuk olur.",
+          "videoPrompt": "Photorealistic live-action historical film scene inside a humble 7th-century stone home in Mecca. Warm oil lamp light illuminating stone walls, a young Arab boy in simple woven tunic seen from a respectful side-back angle studying parchment scrolls carefully, natural realistic hand and breathing movements, calm atmospheric dust motes, cinematic 35mm film grain, lifelike human realism.",
+          "videoFile": "videos/ch01_s02.mp4",
+          "audioFile": "audio/ch01_s02.mp3",
+          "durationSec": 24.456,
+          "leadPad": 1.2,
+          "tailPad": 1.2,
+          "subtitles": [
+            {
+              "start": 1.302,
+              "end": 5.554,
+              "text": "Mekke’de yaşanan kıtlık günlerinde amcası Ebu Talib’in yükünü"
+            },
+            {
+              "start": 5.404,
+              "end": 9.33,
+              "text": "hafifletmek isteyen Hazreti Muhammed henüz beş yaşındaki küçük"
+            },
+            {
+              "start": 9.18,
+              "end": 13.902,
+              "text": "Ali’yi kendi hanesine alır Genç Ali vahiy nurunun"
+            },
+            {
+              "start": 13.752,
+              "end": 17.496,
+              "text": "doğduğu bu evde bizzat Resulullah’ın terbiyesiyle büyür tek"
+            },
+            {
+              "start": 17.385,
+              "end": 20.959,
+              "text": "bir puta dahi eğilmeyen tertemiz fıtratıyla İslam’a iman"
+            },
+            {
+              "start": 20.809,
+              "end": 22.27,
+              "text": "eden ilk çocuk olur"
+            }
+          ]
+        },
+        {
+          "id": "ch01_s03",
+          "title": "Darü'l-Erkam ve İlk Sadakat",
+          "subtitleYear": "Mekke — İlk Müslümanların Safı",
+          "quote": "“Ya Resulallah, ben senin vezirin ve yardımcın olurum!”",
+          "quoteSource": "Hz. Ali — Ziya Şakir'in Anlatımıyla",
+          "narration": "Haşimoğullarının toplandığı o tarihi davette, kimseden ses çıkmazken ayağa kalkan en genç yürek Ali’dir. Gözlerinde tereddütten eser olmayan bu delikanlı, son nefesine kadar sürecek sarsılmaz bir sadakatin ilk sözünü verir.",
+          "videoPrompt": "Photorealistic live-action cinematic medium shot of a dimly lit 7th-century Arabian stone gathering room at night. Elders in traditional cloaks seated on woven carpets listening intently as a young man seen from behind stands up decisively, flickering torchlight casting realistic shadows on faces and robes, natural human gestures and subtle head turns, authentic historical drama cinematography.",
+          "videoFile": "videos/ch01_s03.mp4",
+          "audioFile": "audio/ch01_s03.mp3",
+          "durationSec": 19.476,
+          "leadPad": 1.2,
+          "tailPad": 1.5,
+          "subtitles": [
+            {
+              "start": 1.302,
+              "end": 6.179,
+              "text": "Haşimoğullarının toplandığı o tarihi davette kimseden ses çıkmazken"
+            },
+            {
+              "start": 6.042,
+              "end": 11.051,
+              "text": "ayağa kalkan en genç yürek Ali’dir Gözlerinde tereddütten"
+            },
+            {
+              "start": 10.901,
+              "end": 14.475,
+              "text": "eser olmayan bu delikanlı son nefesine kadar sürecek"
+            },
+            {
+              "start": 14.325,
+              "end": 16.997,
+              "text": "sarsılmaz bir sadakatin ilk sözünü verir"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Bolum02-HicretGecesiVeFedakarlik",
+      "chapterNumber": 2,
+      "part": "I. BÖLÜM • HAYATI",
+      "title": "Hicret Gecesi ve Eşsiz Fedakârlık",
+      "subtitle": "Mekke'den Medine'ye — Ölüm Döşeğinde İman Cesareti",
+      "description": "Müşriklerin suikast gecesinde Hz. Ali'nin Hz. Muhammed'in (s.a.v.) yatağına yatması ve Mekke'deki emanetleri sahiplerine teslim etmesi.",
+      "totalDurationSec": 44.756,
+      "totalFrames": 1343,
+      "scenes": [
+        {
+          "id": "ch02_s01",
+          "title": "Kuşatılan Ev ve Yeşil Hırka",
+          "subtitleYear": "622 Yılı — Hicret Gecesi",
+          "quote": "“Korkma ya Ali, Allah seni koruyacaktır.”",
+          "quoteSource": "Ziya Şakir — Hazreti Ali",
+          "narration": "Mekke müşrikleri her kabileden seçtikleri silahlı adamlarla Resulullah’ın evini kuşattığı gece, ölümle yüz yüze gelme görevini hiç tereddüt etmeden Hazreti Ali üstlenir. Peygamber Efendimizin yeşil hırkasına bürünüp onun yatağına uzanır.",
+          "videoPrompt": "Photorealistic live-action night scene in ancient Mecca. Armed men in dark cloaks stealthily approaching a mud-brick house under moonlight, realistic walking stride, metal glinting faintly in moonlight, desert wind moving robes naturally, tense cinematic atmosphere, 35mm anamorphic lens, natural human motion.",
+          "videoFile": "videos/ch02_s01.mp4",
+          "audioFile": "audio/ch02_s01.mp3",
+          "durationSec": 19.72,
+          "leadPad": 1.6,
+          "tailPad": 1.2,
+          "subtitles": [
+            {
+              "start": 1.702,
+              "end": 6.396,
+              "text": "Mekke müşrikleri her kabileden seçtikleri silahlı adamlarla Resulullah’ın"
+            },
+            {
+              "start": 6.246,
+              "end": 9.652,
+              "text": "evini kuşattığı gece ölümle yüz yüze gelme görevini"
+            },
+            {
+              "start": 9.502,
+              "end": 14.94,
+              "text": "hiç tereddüt etmeden Hazreti Ali üstlenir Peygamber Efendimizin"
+            },
+            {
+              "start": 14.79,
+              "end": 17.54,
+              "text": "yeşil hırkasına bürünüp onun yatağına uzanır"
+            }
+          ]
+        },
+        {
+          "id": "ch02_s02",
+          "title": "Emanetlerin Teslimi ve Medine Yolu",
+          "subtitleYear": "Mekke'den Medine'ye — Kuba'da Kavuşma",
+          "quote": "“Emaneti ehline teslim etmeden bir adım dahi atmadı.”",
+          "quoteSource": "Ziya Şakir — Hazreti Ali",
+          "narration": "Sabah kapıyı kıran müşrikler yatakta Ali’yi görünce şaşkına dönerler. Hazreti Ali ise üç gün Mekke’de kalıp Peygamberimize bırakılan bütün emanetleri tek tek sahiplerine teslim eder; ardından ayakları kanlar içinde kalıncaya dek yürüyerek Medine yoluna düşer.",
+          "videoPrompt": "Photorealistic live-action wide cinematic shot of a lone traveler in a dusty cloak seen from behind walking across rocky Arabian desert terrain at sunrise, realistic tired yet determined walking gait, sand kicking up gently around leather sandals, warm golden horizon, natural cloth physics in desert wind, 24fps film quality.",
+          "videoFile": "videos/ch02_s02.mp4",
+          "audioFile": "audio/ch02_s02.mp3",
+          "durationSec": 21.036,
+          "leadPad": 1.2,
+          "tailPad": 1.5,
+          "subtitles": [
+            {
+              "start": 1.302,
+              "end": 5.202,
+              "text": "Sabah kapıyı kıran müşrikler yatakta Ali’yi görünce şaşkına"
+            },
+            {
+              "start": 5.052,
+              "end": 9.67,
+              "text": "dönerler Hazreti Ali ise üç gün Mekke’de kalıp"
+            },
+            {
+              "start": 9.559,
+              "end": 13.798,
+              "text": "Peygamberimize bırakılan bütün emanetleri tek tek sahiplerine teslim"
+            },
+            {
+              "start": 13.648,
+              "end": 17.301,
+              "text": "eder ardından ayakları kanlar içinde kalıncaya dek yürüyerek"
+            },
+            {
+              "start": 17.19,
+              "end": 18.559,
+              "text": "Medine yoluna düşer"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Bolum03-HzFatimaVeAileSaadeti",
+      "chapterNumber": 3,
+      "part": "I. BÖLÜM • HAYATI",
+      "title": "Hz. Fatıma ile Evliliği ve Mütevazı Yuva",
+      "subtitle": "Medine — Zühd, Sabır ve Ehl-i Beyt'in Temeli",
+      "description": "Hz. Ali'nin zırhını satarak kurduğu mütevazı yuva, Hz. Fatıma ile örnek hayatı, Hz. Hasan ve Hz. Hüseyin.",
+      "totalDurationSec": 49.532,
+      "totalFrames": 1486,
+      "scenes": [
+        {
+          "id": "ch03_s01",
+          "title": "Zırhın Bedeli ve Bereketli Yuva",
+          "subtitleYear": "Medine, Hicri 2. Yıl",
+          "quote": "“Dünya malı yoktu ama gönülleri cennet bahçesi gibiydi.”",
+          "quoteSource": "Ziya Şakir — Hazreti Ali",
+          "narration": "Ziya Şakir, Medine’deki en sade ama en nurlu evliliği anlatır. Hazreti Ali’nin elinde yalnızca bir zırhı vardır; onu satıp mütevazı bir çeyiz hazırlar. Resulullah’ın sevgili kızı Hazreti Fatıma ile kurduğu bu yuvada gösteriş değil, sabır, şükür ve yoksullarla paylaşılan bir lokma ekmek vardır.",
+          "videoPrompt": "Photorealistic live-action scene in 7th-century Medina courtyard under palm trees. Warm afternoon sunlight filtering through date palm fronds, a modest clay home with woven mats and earthen water jars, people in simple traditional garments walking calmly in background, natural realistic movement, peaceful historical atmosphere.",
+          "videoFile": "videos/ch03_s01.mp4",
+          "audioFile": "audio/ch03_s01.mp3",
+          "durationSec": 25.24,
+          "leadPad": 1.6,
+          "tailPad": 1.2,
+          "subtitles": [
+            {
+              "start": 1.702,
+              "end": 5.303,
+              "text": "Ziya Şakir Medine’deki en sade ama en nurlu"
+            },
+            {
+              "start": 5.153,
+              "end": 10.148,
+              "text": "evliliği anlatır Hazreti Ali’nin elinde yalnızca bir zırhı"
+            },
+            {
+              "start": 9.998,
+              "end": 15.201,
+              "text": "vardır onu satıp mütevazı bir çeyiz hazırlar Resulullah’ın"
+            },
+            {
+              "start": 15.051,
+              "end": 17.974,
+              "text": "sevgili kızı Hazreti Fatıma ile kurduğu bu yuvada"
+            },
+            {
+              "start": 17.824,
+              "end": 21.763,
+              "text": "gösteriş değil sabır şükür ve yoksullarla paylaşılan bir"
+            },
+            {
+              "start": 21.613,
+              "end": 23.048,
+              "text": "lokma ekmek vardır"
+            }
+          ]
+        },
+        {
+          "id": "ch03_s02",
+          "title": "İki Reyhan Çiçeği: Hasan ve Hüseyin",
+          "subtitleYear": "Ehl-i Beyt'in Işığı",
+          "quote": "“Kapılarına gelen yoksula kendi iftarlıklarını verdiler.”",
+          "quoteSource": "Ziya Şakir — Hazreti Ali",
+          "narration": "Bu mübarek hanede İmam Hasan ve İmam Hüseyin dünyaya gelir. Üç gün üst üste tuttukları orucun iftarında kapıya gelen yoksula, yetime ve esire kendi yemeklerini verip suyla iftar etmeleri, insanlığa bırakılmış en büyük merhamet mirasıdır.",
+          "videoPrompt": "Photorealistic live-action historical drama shot at twilight outside a humble mud-brick home in Medina. A bearded elder beggar in worn robes receiving bread and water respectfully from a doorway, warm lantern light glowing from inside, natural grateful facial expression and hand gestures, realistic cloth motion.",
+          "videoFile": "videos/ch03_s02.mp4",
+          "audioFile": "audio/ch03_s02.mp3",
+          "durationSec": 20.292,
+          "leadPad": 1.2,
+          "tailPad": 1.5,
+          "subtitles": [
+            {
+              "start": 1.302,
+              "end": 4.655,
+              "text": "Bu mübarek hanede İmam Hasan ve İmam Hüseyin"
+            },
+            {
+              "start": 4.505,
+              "end": 8.85,
+              "text": "dünyaya gelir Üç gün üst üste tuttukları orucun"
+            },
+            {
+              "start": 8.7,
+              "end": 12.17,
+              "text": "iftarında kapıya gelen yoksula yetime ve esire kendi"
+            },
+            {
+              "start": 12.02,
+              "end": 16.207,
+              "text": "yemeklerini verip suyla iftar etmeleri insanlığa bırakılmış en"
+            },
+            {
+              "start": 16.07,
+              "end": 17.817,
+              "text": "büyük merhamet mirasıdır"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Bolum04-BedirVeUhudCenkleri",
+      "chapterNumber": 4,
+      "part": "III. BÖLÜM • CENKLERİ",
+      "title": "Bedir ve Uhud Cenkleri — Allah'ın Aslanı",
+      "subtitle": "Esedullah ve Zülfikar'ın Şanlı Destanı",
+      "description": "Bedir'de ilk zafer, Uhud'un en kritik anında Hz. Ali'nin sarsılmaz müdafaası ve Zülfikar destanı.",
+      "totalDurationSec": 49.028,
+      "totalFrames": 1471,
+      "scenes": [
+        {
+          "id": "ch04_s01",
+          "title": "Bedir Meydanında İlk Mübareze",
+          "subtitleYear": "Bedir, 624 — Üç Yüz On Üç İman Eri",
+          "quote": "“Lâ fetâ illâ Ali, lâ seyfe illâ Zülfikar!”",
+          "quoteSource": "Uhud Nidası — Ziya Şakir",
+          "narration": "Ziya Şakir’in cenk sayfaları Bedir vadisinde açılır. Sayıca üç kat büyük Kureyş ordusunun karşısına çıkan genç Hazreti Ali, meydanın ortasında gerçekleşen teke tek mübarezede rakibini yere serer ve İslam ordusunun zafer kapısını aralar.",
+          "videoPrompt": "Photorealistic live-action epic historical battle preparation on dusty Arabian desert plain of Badr. Warriors in 7th-century chainmail and linen turbans holding spears and round shields, horses snorting and stamping hooves kicking up desert dust, dramatic sunlight, realistic muscle and cloth motion, 35mm cinema.",
+          "videoFile": "videos/ch04_s01.mp4",
+          "audioFile": "audio/ch04_s01.mp3",
+          "durationSec": 20.344,
+          "leadPad": 1.6,
+          "tailPad": 1.2,
+          "subtitles": [
+            {
+              "start": 1.702,
+              "end": 6.971,
+              "text": "Ziya Şakir’in cenk sayfaları Bedir vadisinde açılır Sayıca"
+            },
+            {
+              "start": 6.886,
+              "end": 10.057,
+              "text": "üç kat büyük Kureyş ordusunun karşısına çıkan genç"
+            },
+            {
+              "start": 9.907,
+              "end": 14.263,
+              "text": "Hazreti Ali meydanın ortasında gerçekleşen teke tek mübarezede"
+            },
+            {
+              "start": 14.113,
+              "end": 17.635,
+              "text": "rakibini yere serer ve İslam ordusunun zafer kapısını"
+            },
+            {
+              "start": 17.485,
+              "end": 18.165,
+              "text": "aralar"
+            }
+          ]
+        },
+        {
+          "id": "ch04_s02",
+          "title": "Uhud'da Sarsılmaz Kalkan",
+          "subtitleYear": "Uhud Dağı Etekleri, 625",
+          "quote": "“Ali’den başka yiğit, Zülfikar’dan başka kılıç yoktur.”",
+          "quoteSource": "Ziya Şakir — Hazreti Ali Cenkleri",
+          "narration": "Uhud’da okçular tepesinden gelen sarsıntıyla saflar dağıldığında, Peygamber Efendimizin etrafında bir kaya gibi duran yine Hazreti Ali’dir. On altı yerinden yara almasına rağmen kılıcı kırılana dek savaşır; işte o gün göklerden yükselen nida tarihe kazınır: Ali’den başka yiğit, Zülfikar’dan başka kılıç yoktur.",
+          "videoPrompt": "Photorealistic live-action historical combat scene at the rocky foothills of Mount Uhud. Dust swirling in intense afternoon sun, mounted cavalry and foot soldiers clashing in realistic choreographed swordplay, shield impacts, flowing desert cloaks, dramatic wide tracking camera shot, authentic historical realism.",
+          "videoFile": "videos/ch04_s02.mp4",
+          "audioFile": "audio/ch04_s02.mp3",
+          "durationSec": 24.684,
+          "leadPad": 1.2,
+          "tailPad": 1.5,
+          "subtitles": [
+            {
+              "start": 1.302,
+              "end": 6.426,
+              "text": "Uhud’da okçular tepesinden gelen sarsıntıyla saflar dağıldığında Peygamber"
+            },
+            {
+              "start": 6.276,
+              "end": 9.551,
+              "text": "Efendimizin etrafında bir kaya gibi duran yine Hazreti"
+            },
+            {
+              "start": 9.401,
+              "end": 14.045,
+              "text": "Ali’dir On altı yerinden yara almasına rağmen kılıcı"
+            },
+            {
+              "start": 13.895,
+              "end": 17.353,
+              "text": "kırılana dek savaşır işte o gün göklerden yükselen"
+            },
+            {
+              "start": 17.203,
+              "end": 21.285,
+              "text": "nida tarihe kazınır Ali’den başka yiğit Zülfikar’dan başka"
+            },
+            {
+              "start": 21.135,
+              "end": 22.179,
+              "text": "kılıç yoktur"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Bolum05-HendekCengiAmrIleMubareze",
+      "chapterNumber": 5,
+      "part": "III. BÖLÜM • CENKLERİ",
+      "title": "Hendek Cengi — Amr bin Abdüved ile Mübareze",
+      "subtitle": "Medine Savunması ve İmanın Küfre Galibiyeti",
+      "description": "Hendek'i aşan yenilmez savaşçı Amr bin Abdüved'e karşı Hz. Ali'nin tek başına çıkışı.",
+      "totalDurationSec": 51.956,
+      "totalFrames": 1559,
+      "scenes": [
+        {
+          "id": "ch05_s01",
+          "title": "Hendeği Aşan Dev ve Sessizlik",
+          "subtitleYear": "Medine, 627 — Ahzab Kuşatması",
+          "quote": "“Ali’nin bir darbesi, bütün insanların ibadetinden üstündür.”",
+          "quoteSource": "Ziya Şakir — Hazreti Ali Cenkleri",
+          "narration": "Medine’yi çevreleyen derin hendeğin karşısında on bin kişilik düşman ordusu beklemektedir. Arap yarımadasının en korkulan savaşçısı Amr bin Abdüved atını mahmuzlayıp hendeğin dar bir yerinden atlar ve İslam ordusuna meydan okur. Herkes susarken öne çıkan yine Hazreti Ali’dir.",
+          "videoPrompt": "Photorealistic live-action epic scene at a deep defensive trench in dusty Medina outskirts. An imposing armored horseman galloping and leaping across a narrow trench edge, sand and gravel flying realistically, hundreds of warriors watching tensely from behind earthen embankments, overcast dramatic sky, lifelike horse and rider physics.",
+          "videoFile": "videos/ch05_s01.mp4",
+          "audioFile": "audio/ch05_s01.mp3",
+          "durationSec": 24.448,
+          "leadPad": 1.6,
+          "tailPad": 1.2,
+          "subtitles": [
+            {
+              "start": 1.702,
+              "end": 5.823,
+              "text": "Medine’yi çevreleyen derin hendeğin karşısında on bin kişilik"
+            },
+            {
+              "start": 5.686,
+              "end": 11.737,
+              "text": "düşman ordusu beklemektedir Arap yarımadasının en korkulan savaşçısı"
+            },
+            {
+              "start": 11.743,
+              "end": 14.953,
+              "text": "Amr bin Abdüved atını mahmuzlayıp hendeğin dar bir"
+            },
+            {
+              "start": 14.803,
+              "end": 19.719,
+              "text": "yerinden atlar ve İslam ordusuna meydan okur Herkes"
+            },
+            {
+              "start": 19.569,
+              "end": 22.254,
+              "text": "susarken öne çıkan yine Hazreti Ali’dir"
+            }
+          ]
+        },
+        {
+          "id": "ch05_s02",
+          "title": "Toz Bulutunun İçindeki Zafer",
+          "subtitleYear": "Tekbir Sesleriyle Yankılanan Vadi",
+          "quote": "“İman ile kibir karşı karşıya geldi; kazanan hakikat oldu.”",
+          "quoteSource": "Ziya Şakir — Hazreti Ali Cenkleri",
+          "narration": "Ziya Şakir’in nefes kesen tasviriyle iki cengâverin çarpışmasından göğe yoğun bir toz bulutu yükselir. İki ordu nefesini tutmuş beklerken tozların arasından tek bir ses duyulur: Allahu Ekber! Hazreti Ali, kibrin karşısında imanın sarsılmaz zaferini ilan etmiştir.",
+          "videoPrompt": "Photorealistic live-action cinematic wide shot of a swirling dust cloud in the middle of a desert battlefield, silhouettes of two warriors dueling dynamically inside golden dust haze, then hundreds of watching soldiers raising their arms in unified awe, realistic sand particles and wind physics.",
+          "videoFile": "videos/ch05_s02.mp4",
+          "audioFile": "audio/ch05_s02.mp3",
+          "durationSec": 23.508,
+          "leadPad": 1.2,
+          "tailPad": 1.5,
+          "subtitles": [
+            {
+              "start": 1.302,
+              "end": 6.022,
+              "text": "Ziya Şakir’in nefes kesen tasviriyle iki cengâverin çarpışmasından"
+            },
+            {
+              "start": 5.872,
+              "end": 9.853,
+              "text": "göğe yoğun bir toz bulutu yükselir İki ordu"
+            },
+            {
+              "start": 9.703,
+              "end": 13.29,
+              "text": "nefesini tutmuş beklerken tozların arasından tek bir ses"
+            },
+            {
+              "start": 13.14,
+              "end": 18.876,
+              "text": "duyulur Allahu Ekber Hazreti Ali kibrin karşısında imanın"
+            },
+            {
+              "start": 18.726,
+              "end": 21.046,
+              "text": "sarsılmaz zaferini ilan etmiştir"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Bolum06-HayberKalesininFethi",
+      "chapterNumber": 6,
+      "part": "III. BÖLÜM • CENKLERİ",
+      "title": "Hayber Kalesi'nin Fethi — Hayber Fatihi",
+      "subtitle": "Sancağın Teslimi, Merhab ile Cenk ve Sökülen Kale Kapısı",
+      "description": "Resulullah'ın sancağı Hz. Ali'ye vermesi, Merhab'ı yenmesi ve Hayber'in demir kapısını kalkan yapışı.",
+      "totalDurationSec": 52.7,
+      "totalFrames": 1581,
+      "scenes": [
+        {
+          "id": "ch06_s01",
+          "title": "Sancağın Sahibi",
+          "subtitleYear": "Hayber Kalesi Önleri, 628",
+          "quote": "“Yarın sancağı öyle birine vereceğim ki, Allah ve Resulü onu sever.”",
+          "quoteSource": "Ziya Şakir — Hayber Cengi",
+          "narration": "Günlerdir aşılamayan sarp Hayber kaleleri önünde bekleyen orduya Resulullah şu müjdeyi verir: Yarın sancağı Allah’ı ve Resulünü seven, Allah ve Resulünün de kendisini sevdiği bir yiğide vereceğim. Sabah gözleri ağrıyan Hazreti Ali çağrılır; Resulullah’ın duasıyla gözleri şifa bulur ve sancak ona teslim edilir.",
+          "videoPrompt": "Photorealistic live-action historical epic shot of a massive ancient stone fortress on a rocky hill at sunrise. Muslim camp in foreground with banners fluttering realistically in the wind, a warrior seen from behind in dark armor and white cloak taking a heavy standard banner and striding toward the fortress, cinematic 35mm.",
+          "videoFile": "videos/ch06_s01.mp4",
+          "audioFile": "audio/ch06_s01.mp3",
+          "durationSec": 24.448,
+          "leadPad": 1.6,
+          "tailPad": 1.2,
+          "subtitles": [
+            {
+              "start": 1.702,
+              "end": 5.863,
+              "text": "Günlerdir aşılamayan sarp Hayber kaleleri önünde bekleyen orduya"
+            },
+            {
+              "start": 5.713,
+              "end": 9.144,
+              "text": "Resulullah şu müjdeyi verir Yarın sancağı Allah’ı ve"
+            },
+            {
+              "start": 8.994,
+              "end": 12.607,
+              "text": "Resulünü seven Allah ve Resulünün de kendisini sevdiği"
+            },
+            {
+              "start": 12.457,
+              "end": 17.232,
+              "text": "bir yiğide vereceğim Sabah gözleri ağrıyan Hazreti Ali"
+            },
+            {
+              "start": 17.082,
+              "end": 21.112,
+              "text": "çağrılır Resulullah’ın duasıyla gözleri şifa bulur ve sancak"
+            },
+            {
+              "start": 20.975,
+              "end": 22.28,
+              "text": "ona teslim edilir"
+            }
+          ]
+        },
+        {
+          "id": "ch06_s02",
+          "title": "Merhab'ın Yenilgisi ve Hayber Kapısı",
+          "subtitleYear": "Kamûs Kalesi — Tarihe Geçen Kuvvet",
+          "quote": "“Anam bana Haydar (Aslan) adını koydu!”",
+          "quoteSource": "Hz. Ali — Hayber Cengi",
+          "narration": "Kalenin önünden çıkan mağrur Merhab’ın karşısına dikilen Hazreti Ali, tek bir hamleyle onu yere serer. Ardından kale hendeğinin başında kalkanı elinden düşünce, sekiz kişinin zor taşıdığı demir kale kapısını yerinden söküp askerlerin geçmesi için köprü yapar. Hayber artık fethedilmiştir.",
+          "videoPrompt": "Photorealistic live-action dramatic action scene outside an ancient stone fortress gate. Warriors charging across a stone bridge through billowing smoke and dust, heavy wooden and iron fortress doors forced open, realistic human running and climbing physics, dramatic golden sunset lighting.",
+          "videoFile": "videos/ch06_s02.mp4",
+          "audioFile": "audio/ch06_s02.mp3",
+          "durationSec": 24.252,
+          "leadPad": 1.2,
+          "tailPad": 1.5,
+          "subtitles": [
+            {
+              "start": 1.302,
+              "end": 5.384,
+              "text": "Kalenin önünden çıkan mağrur Merhab’ın karşısına dikilen Hazreti"
+            },
+            {
+              "start": 5.234,
+              "end": 9.84,
+              "text": "Ali tek bir hamleyle onu yere serer Ardından"
+            },
+            {
+              "start": 9.703,
+              "end": 13.694,
+              "text": "kale hendeğinin başında kalkanı elinden düşünce sekiz kişinin"
+            },
+            {
+              "start": 13.544,
+              "end": 17.027,
+              "text": "zor taşıdığı demir kale kapısını yerinden söküp askerlerin"
+            },
+            {
+              "start": 16.877,
+              "end": 21.802,
+              "text": "geçmesi için köprü yapar Hayber artık fethedilmiştir"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Bolum07-IlimKapisiVeOgutleri",
+      "chapterNumber": 7,
+      "part": "II. BÖLÜM • ÖĞÜTLERİ",
+      "title": "İlim Kapısı ve Hikmetli Öğütleri",
+      "subtitle": "Nehcü'l-Belaga'dan Adalet, İlim, Sabır ve Ahlak Dersleri",
+      "description": "Hz. Ali'nin ilme verdiği değer, Maliki Eşter'e adalet öğütleri ve insanlığa yol gösteren hikmetli sözleri.",
+      "totalDurationSec": 51.74,
+      "totalFrames": 1553,
+      "scenes": [
+        {
+          "id": "ch07_s01",
+          "title": "Ben İlmin Şehriyim, Ali Kapısıdır",
+          "subtitleYear": "Hikmet, İrfan ve Kalemin Gücü",
+          "quote": "“Bana bir harf öğretenin kırk yıl kölesi olurum.”",
+          "quoteSource": "Hz. Ali — Öğütleri",
+          "narration": "Ziya Şakir’in kitabının en derin bölümlerinden biri Hazreti Ali’nin ilmi ve öğütleridir. Kılıcıyla meydanlara hükmeden bu büyük veli, kalemi ve hitabetiyle de gönülleri fetheder. İlim maldan hayırlıdır der; çünkü malı sen korursun, ilim ise seni korur.",
+          "videoPrompt": "Photorealistic live-action cinematic scene inside a serene 7th-century stone mosque courtyard in Kufa. A circle of students and scholars seated on woven carpets listening attentively to a wise teacher seen from behind in dignified robes, warm sunbeams cutting through arched colonnades, natural subtle hand gestures, parchment scrolls, lifelike realism.",
+          "videoFile": "videos/ch07_s01.mp4",
+          "audioFile": "audio/ch07_s01.mp3",
+          "durationSec": 22.072,
+          "leadPad": 1.6,
+          "tailPad": 1.2,
+          "subtitles": [
+            {
+              "start": 1.702,
+              "end": 5.537,
+              "text": "Ziya Şakir’in kitabının en derin bölümlerinden biri Hazreti"
+            },
+            {
+              "start": 5.387,
+              "end": 10.435,
+              "text": "Ali’nin ilmi ve öğütleridir Kılıcıyla meydanlara hükmeden bu"
+            },
+            {
+              "start": 10.285,
+              "end": 13.755,
+              "text": "büyük veli kalemi ve hitabetiyle de gönülleri fetheder"
+            },
+            {
+              "start": 14.829,
+              "end": 18.469,
+              "text": "İlim maldan hayırlıdır der çünkü malı sen korursun"
+            },
+            {
+              "start": 18.475,
+              "end": 19.923,
+              "text": "ilim ise seni korur"
+            }
+          ]
+        },
+        {
+          "id": "ch07_s02",
+          "title": "Adalet ve İnsanlık Öğüdü",
+          "subtitleYear": "Malik el-Eşter'e Tarihi Mektup",
+          "quote": "“İnsanlar iki sınıftır: Ya dinde kardeşin, ya yaratılışta eşindir.”",
+          "quoteSource": "Hz. Ali — Nehcü'l-Belaga",
+          "narration": "Mısır valisi Malik el-Eşter’e yazdığı mektupta bütün çağlara seslenir: Halkına karşı kalbinde merhamet ve sevgi besle; onlara yırtıcı bir hayvan gibi davranma. Çünkü insanlar iki sınıftır: Ya dinde kardeşin, ya da yaratılışta senin eşindir. Zulümle devlet ayakta kalmaz; mülkün temeli yalnızca adalettir.",
+          "videoPrompt": "Photorealistic live-action close-to-medium shot of a scholar's weathered hands dipping a reed pen into ink and writing Arabic calligraphy smoothly on parchment under warm candlelight, realistic ink flow and subtle hand muscle movement, shallow depth of field, peaceful atmospheric interior.",
+          "videoFile": "videos/ch07_s02.mp4",
+          "audioFile": "audio/ch07_s02.mp3",
+          "durationSec": 25.668,
+          "leadPad": 1.2,
+          "tailPad": 1.5,
+          "subtitles": [
+            {
+              "start": 1.302,
+              "end": 5.046,
+              "text": "Mısır valisi Malik el-Eşter’e yazdığı mektupta bütün çağlara"
+            },
+            {
+              "start": 4.896,
+              "end": 8.809,
+              "text": "seslenir Halkına karşı kalbinde merhamet ve sevgi besle"
+            },
+            {
+              "start": 8.841,
+              "end": 13.394,
+              "text": "onlara yırtıcı bir hayvan gibi davranma Çünkü insanlar"
+            },
+            {
+              "start": 13.27,
+              "end": 16.689,
+              "text": "iki sınıftır Ya dinde kardeşin ya da yaratılışta"
+            },
+            {
+              "start": 16.539,
+              "end": 21.832,
+              "text": "senin eşindir Zulümle devlet ayakta kalmaz mülkün temeli"
+            },
+            {
+              "start": 21.682,
+              "end": 23.195,
+              "text": "yalnızca adalettir"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Bolum08-HalifelikAdaletVeSehadeti",
+      "chapterNumber": 8,
+      "part": "I. BÖLÜM • HAYATI",
+      "title": "Halifelik Dönemi, Adalet ve Şehadeti",
+      "subtitle": "Kûfe'de Mütevazı Devlet Yönetimi ve Mihrapta Veda",
+      "description": "Hz. Ali'nin halifeliği, beytülmaldaki eşsiz hassasiyeti, iç fitnelerle imtihanı ve Kûfe Mescidi'nde şehadeti.",
+      "totalDurationSec": 52.976,
+      "totalFrames": 1590,
+      "scenes": [
+        {
+          "id": "ch08_s01",
+          "title": "Beytülmalın Işığı ve Kardeşlik",
+          "subtitleYear": "Kûfe, 656-661 — Devlet ve Hakkaniyet",
+          "quote": "“Özel işini konuşacaksan devletin mumunu söndür!”",
+          "quoteSource": "Ziya Şakir — Hazreti Ali",
+          "narration": "Halife olduğunda bile yamalı hırkasını çıkarmayan Hazreti Ali, devlet hazinesinin bir tek kuruşunu dahi ne kendi ne de akrabaları için kullanır. Kardeşi Akil şahsi bir mesele konuşmaya geldiğinde devletin mumunu söndürüp kendi mumunu yakması, tarihin gördüğü en yüksek devlet ahlakıdır.",
+          "videoPrompt": "Photorealistic live-action historical scene inside a modest 7th-century mud-brick governance room in Kufa at night. Two clay oil lamps on a simple wooden table, a hand gently extinguishing one lamp flame while the other continues casting warm golden glow, realistic smoke wisp rising naturally, authentic historical textures and human motion.",
+          "videoFile": "videos/ch08_s01.mp4",
+          "audioFile": "audio/ch08_s01.mp3",
+          "durationSec": 22.864,
+          "leadPad": 1.6,
+          "tailPad": 1.2,
+          "subtitles": [
+            {
+              "start": 1.702,
+              "end": 5.667,
+              "text": "Halife olduğunda bile yamalı hırkasını çıkarmayan Hazreti Ali"
+            },
+            {
+              "start": 5.739,
+              "end": 8.662,
+              "text": "devlet hazinesinin bir tek kuruşunu dahi ne kendi"
+            },
+            {
+              "start": 8.512,
+              "end": 13.339,
+              "text": "ne de akrabaları için kullanır Kardeşi Akil şahsi"
+            },
+            {
+              "start": 13.189,
+              "end": 16.776,
+              "text": "bir mesele konuşmaya geldiğinde devletin mumunu söndürüp kendi"
+            },
+            {
+              "start": 16.626,
+              "end": 20.591,
+              "text": "mumunu yakması tarihin gördüğü en yüksek devlet ahlakıdır"
+            }
+          ]
+        },
+        {
+          "id": "ch08_s02",
+          "title": "Mihrapta Veda — Kâbe'nin Rabbine Yemin",
+          "subtitleYear": "Ramazan 661 — Kûfe Mescidi",
+          "quote": "“Füztü bi-Rabbil-Kâbe! Kâbe’nin Rabbine andolsun ki kurtuldum!”",
+          "quoteSource": "Hz. Ali'nin Son Sözü — Ziya Şakir",
+          "narration": "Ziya Şakir, büyük destanı Kûfe Mescidi’nin seher vaktinde hüzün ve vakarla noktalar. Ramazan ayının on dokuzuncu gecesi sabah namazı için mihraba yürüyen Hazreti Ali, zehirli bir hançer darbesiyle yaralanır. Alnından akan kanlar arasında dudaklarından şu son söz dökülür: Kâbe’nin Rabbine andolsun ki kurtuldum.",
+          "videoPrompt": "Photorealistic live-action solemn pre-dawn scene inside an ancient stone mosque in Kufa. Soft blue dawn light entering through high arches, rows of quiet worshipers in prayer robes, a dignified figure in white robes seen from behind walking calmly toward the stone mihrab, peaceful spiritual atmosphere, subtle dust in morning light rays, 35mm cinema.",
+          "videoFile": "videos/ch08_s02.mp4",
+          "audioFile": "audio/ch08_s02.mp3",
+          "durationSec": 26.112,
+          "leadPad": 1.2,
+          "tailPad": 1.8,
+          "subtitles": [
+            {
+              "start": 1.302,
+              "end": 5.293,
+              "text": "Ziya Şakir büyük destanı Kûfe Mescidi’nin seher vaktinde"
+            },
+            {
+              "start": 5.143,
+              "end": 9.84,
+              "text": "hüzün ve vakarla noktalar Ramazan ayının on dokuzuncu"
+            },
+            {
+              "start": 9.69,
+              "end": 13.082,
+              "text": "gecesi sabah namazı için mihraba yürüyen Hazreti Ali"
+            },
+            {
+              "start": 13.114,
+              "end": 18.381,
+              "text": "zehirli bir hançer darbesiyle yaralanır Alnından akan kanlar"
+            },
+            {
+              "start": 18.231,
+              "end": 21.949,
+              "text": "arasında dudaklarından şu son söz dökülür Kâbe’nin Rabbine"
+            },
+            {
+              "start": 21.799,
+              "end": 23.351,
+              "text": "andolsun ki kurtuldum"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

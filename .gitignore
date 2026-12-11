@@ -1,0 +1,7 @@
+node_modules
+out
+.env
+*.log
+__pycache__
+public/videos/*.mp4
+public/audio/*.mp3

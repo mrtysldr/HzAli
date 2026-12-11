@@ -1,0 +1,35 @@
+{
+  "name": "hz-ali-remotion",
+  "version": "1.0.0",
+  "description": "Ziya Şakir'in Hazreti Ali: Hayatı, Öğütleri, Cenkleri eseri için Remotion + AI Video üretim projesi",
+  "private": true,
+  "license": "UNLICENSED",
+  "engines": {
+    "node": "^20.19.0 || ^22.13.0 || >=24"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.431",
+    "@remotion/google-fonts": "4.0.431",
+    "@remotion/media": "4.0.431",
+    "@remotion/transitions": "4.0.431",
+    "react": "19.0.0",
+    "react-dom": "19.0.0",
+    "remotion": "4.0.431"
+  },
+  "devDependencies": {
+    "@remotion/eslint-config-flat": "4.0.431",
+    "@types/react": "19.0.0",
+    "@types/web": "0.0.166",
+    "eslint": "^9.0.0",
+    "prettier": "^3.4.0",
+    "typescript": "^5.7.0"
+  },
+  "scripts": {
+    "dev": "remotion studio",
+    "build": "remotion bundle",
+    "lint": "eslint src && tsc --noEmit",
+    "generate:assets": "python3 scripts/generate_assets.py",
+    "generate:videos": "python3 scripts/generate_videos.py",
+    "render:all": "python3 scripts/render_all.py"
+  }
+}
