@@ -123,7 +123,7 @@ EPISODE = {
             ),
             "videoPrompt": (
                 "Photorealistic live-action pre-dawn scene in a serene blue-lit courtyard outside Kufa mosque. "
-                "A dignified figure in white robes seen from behind walking calmly toward arched stone doorways, "
+                "A dignified figure (matching the reference character: noble dark-bearded Middle Eastern man wearing an emerald-green wrapped turban with a long green shawl draped over his left shoulder, dark brown outer tunic, and white inner robe) walking calmly toward arched stone doorways, "
                 "soft blue dawn mist, realistic gentle stride and flowing cloak."
             ),
         },

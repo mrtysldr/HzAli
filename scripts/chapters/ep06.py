@@ -66,7 +66,7 @@ EPISODE = {
             ),
             "videoPrompt": (
                 "Photorealistic live-action sunrise scene in a desert military camp. "
-                "A warrior seen from behind rubbing his eyes stepping into warm morning sunlight, receiving a tall white-and-dark standard banner firmly with both hands, "
+                "A warrior seen from behind rubbing his eyes stepping into warm morning sunlight, receiving a tall white standard banner firmly with both hands, "
                 "realistic fabric rippling in crisp morning air, soldiers watching in reverence."
             ),
         },

@@ -166,7 +166,7 @@ EPISODE = {
                 "Ali’den başka yiğit, Zülfikar’dan başka kılıç yoktur!"
             ),
             "videoPrompt": (
-                "Photorealistic live-action dramatic slow-motion shot of a double-pronged curved steel sword gleaming in golden sunlight as a warrior's gloved hand grips its hilt firmly, "
+                "Photorealistic live-action dramatic slow-motion shot of the gleaming silver double-pronged Zulfikar sword with black Arabic calligraphy and dark ornate crossguard in golden sunlight as a warrior's gloved hand grips its hilt firmly, "
                 "dust drifting in golden beams, robes billowing behind him, epic heroic cinema framing."
             ),
         },

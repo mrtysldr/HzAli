@@ -1,6 +1,6 @@
 # Gemini Veo Video Üretim Prompt Listesi (8 Bölüm × 10 Sahne = 80 Sahne)
 
-Her sahne için Gemini (Veo) üzerinden **16:9** yatay video üretip, belirtilen dosya adıyla `public/videos/` klasörüne kaydedin.
+> **Önemli (Karakter & Zülfikar Tutarlılığı):** Gemini Pro'da video üretirken `public/references/hz_ali_live_action_ref.jpg` (gerçekçi sinema uyarlaması) veya `public/references/hz_ali_orijinal_referans.jpg` görselini **referans görsel (Image-to-Video)** olarak yükleyip aşağıdaki sahne prompt'larını yapıştırın. Böylece hem Hz. Ali'nin yüzü, zümrüt yeşili sarığı/şalı ve kahverengi-beyaz cübbesi hem de üzerinde Arapça hat yazılı çatal uçlu Zülfikar tüm bölümlerde birebir korunur.
 
 
 ## 1. Bölüm: Doğumu, Çocukluğu ve Resulullah'ın Himayesi (`Bolum01-DogumuVeCocuklugu`)
@@ -90,12 +90,12 @@ Photorealistic live-action medium wide shot in a sunlit stone courtyard. Angry t
 
 ### `ch02_s07.mp4` — Üç Gün Boyunca Emanetlerin Teslimi
 ```text
-Photorealistic live-action daytime shot in an ancient Arabian stone bazaar. A young man in dusty cloak handing small leather pouches and sealed scrolls to surprised merchants in front of stone stalls, natural realistic hand movements, warm sunlight, authentic 7th-century market background activity.
+Photorealistic live-action daytime shot in an ancient Arabian stone bazaar. A young man in dusty dark brown tunic and emerald-green turban handing small leather pouches and sealed scrolls to surprised merchants in front of stone stalls, natural realistic hand movements, warm sunlight, authentic 7th-century market background activity.
 ```
 
 ### `ch02_s08.mp4` — Gece Yürüyüşü ve Yalnız Yolculuk
 ```text
-Photorealistic live-action wide cinematic shot of a lone traveler in a dusty cloak seen from behind walking across rocky Arabian desert under starlit twilight, realistic tired yet determined stride, loose gravel shifting underfoot, gentle night breeze moving robes, 35mm film.
+Photorealistic live-action wide cinematic shot of a lone traveler in a dusty dark brown cloak and emerald-green turban walking across rocky Arabian desert under starlit twilight, realistic tired yet determined stride, loose gravel shifting underfoot, gentle night breeze moving robes, 35mm film.
 ```
 
 ### `ch02_s09.mp4` — Kuba'da Kanayan Ayaklar ve Kavuşma
@@ -201,7 +201,7 @@ Photorealistic live-action close-to-medium combat shot in swirling red dust at U
 
 ### `ch04_s08.mp4` — Kırılan Kılıç ve Zülfikar'ın Gelişi
 ```text
-Photorealistic live-action dramatic slow-motion shot of a double-pronged curved steel sword gleaming in golden sunlight as a warrior's gloved hand grips its hilt firmly, dust drifting in golden beams, robes billowing behind him, epic heroic cinema framing.
+Photorealistic live-action dramatic slow-motion shot of the gleaming silver double-pronged Zulfikar sword with black Arabic calligraphy and dark ornate crossguard in golden sunlight as a warrior's gloved hand grips its hilt firmly, dust drifting in golden beams, robes billowing behind him, epic heroic cinema framing.
 ```
 
 ### `ch04_s09.mp4` — Yaralı Peygamber'e Şifa
@@ -239,12 +239,12 @@ Photorealistic live-action dramatic shot of a massive armored horseman galloping
 
 ### `ch05_s05.mp4` — Üç Kez Tekrarlanan Sessizlik ve Tek Ses
 ```text
-Photorealistic live-action medium shot inside the Muslim camp behind the trench. Soldiers standing frozen in silence as a determined warrior in white and dark robes seen from behind steps forward decisively, an elder figure gently wrapping a white turban around his head, realistic cloth motion and solemn dignity.
+Photorealistic live-action medium shot inside the Muslim camp behind the trench. Soldiers standing frozen in silence as a determined warrior (matching the reference character: noble dark-bearded Middle Eastern man wearing an emerald-green wrapped turban with a long green shawl draped over his left shoulder, dark brown outer tunic, and white inner robe) steps forward decisively, an elder figure gently wrapping a white turban around his head, realistic cloth motion and solemn dignity.
 ```
 
 ### `ch05_s06.mp4` — Tarihin En Büyük Düellosu Başlıyor
 ```text
-Photorealistic live-action wide cinematic standoff on dusty desert ground between two armies. A towering armored warrior dismounting and drawing a broad sword facing a leaner, agile warrior in a white turban seen from behind, hundreds of soldiers watching tensely from both ridges, dramatic golden sunlight.
+Photorealistic live-action wide cinematic standoff on dusty desert ground between two armies. A towering armored warrior dismounting and drawing a broad sword facing Hazreti Ali (matching the reference character: noble dark-bearded Middle Eastern man wearing an emerald-green wrapped turban with a long green shawl draped over his left shoulder, dark brown outer tunic, and white inner robe, holding the gleaming silver double-pronged Zulfikar sword engraved with black Arabic calligraphy along the blade and a dark ornate curved crossguard) in an emerald-green wrapped turban with a draped green shawl, dark brown tunic, and white inner robe seen from behind, hundreds of soldiers watching tensely from both ridges, dramatic golden sunlight.
 ```
 
 ### `ch05_s07.mp4` — Toz Bulutunun İçindeki Çarpışma
@@ -282,7 +282,7 @@ Photorealistic live-action night camp scene outside Hayber fortress. Warriors ga
 
 ### `ch06_s03.mp4` — Gözleri Ağrıyan Kahraman ve Şifa
 ```text
-Photorealistic live-action sunrise scene in a desert military camp. A warrior seen from behind rubbing his eyes stepping into warm morning sunlight, receiving a tall white-and-dark standard banner firmly with both hands, realistic fabric rippling in crisp morning air, soldiers watching in reverence.
+Photorealistic live-action sunrise scene in a desert military camp. A warrior seen from behind rubbing his eyes stepping into warm morning sunlight, receiving a tall white standard banner firmly with both hands, realistic fabric rippling in crisp morning air, soldiers watching in reverence.
 ```
 
 ### `ch06_s04.mp4` — Kamûs Kalesi Önüne Yürüyüş
@@ -403,7 +403,7 @@ Photorealistic live-action tense night shot in a dark narrow stone alley in Kufa
 
 ### `ch08_s06.mp4` — Seher Vakti Mescide Yürüyüş
 ```text
-Photorealistic live-action pre-dawn scene in a serene blue-lit courtyard outside Kufa mosque. A dignified figure in white robes seen from behind walking calmly toward arched stone doorways, soft blue dawn mist, realistic gentle stride and flowing cloak.
+Photorealistic live-action pre-dawn scene in a serene blue-lit courtyard outside Kufa mosque. A dignified figure (matching the reference character: noble dark-bearded Middle Eastern man wearing an emerald-green wrapped turban with a long green shawl draped over his left shoulder, dark brown outer tunic, and white inner robe) walking calmly toward arched stone doorways, soft blue dawn mist, realistic gentle stride and flowing cloak.
 ```
 
 ### `ch08_s07.mp4` — Mihrapta Veda — Füztü bi-Rabbil-Kâbe

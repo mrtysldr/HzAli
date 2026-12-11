@@ -148,7 +148,7 @@ EPISODE = {
             ),
             "videoPrompt": (
                 "Photorealistic live-action daytime shot in an ancient Arabian stone bazaar. "
-                "A young man in dusty cloak handing small leather pouches and sealed scrolls to surprised merchants in front of stone stalls, "
+                "A young man in dusty dark brown tunic and emerald-green turban handing small leather pouches and sealed scrolls to surprised merchants in front of stone stalls, "
                 "natural realistic hand movements, warm sunlight, authentic 7th-century market background activity."
             ),
         },
@@ -167,7 +167,7 @@ EPISODE = {
                 "sadece Medine’ye, sevgili Peygamberlerine kavuşma aşkı onları ayakta tutar."
             ),
             "videoPrompt": (
-                "Photorealistic live-action wide cinematic shot of a lone traveler in a dusty cloak seen from behind walking across rocky Arabian desert under starlit twilight, "
+                "Photorealistic live-action wide cinematic shot of a lone traveler in a dusty dark brown cloak and emerald-green turban walking across rocky Arabian desert under starlit twilight, "
                 "realistic tired yet determined stride, loose gravel shifting underfoot, gentle night breeze moving robes, 35mm film."
             ),
         },

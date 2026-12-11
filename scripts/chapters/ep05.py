@@ -104,7 +104,7 @@ EPISODE = {
             ),
             "videoPrompt": (
                 "Photorealistic live-action medium shot inside the Muslim camp behind the trench. "
-                "Soldiers standing frozen in silence as a determined warrior in white and dark robes seen from behind steps forward decisively, "
+                "Soldiers standing frozen in silence as a determined warrior (matching the reference character: noble dark-bearded Middle Eastern man wearing an emerald-green wrapped turban with a long green shawl draped over his left shoulder, dark brown outer tunic, and white inner robe) steps forward decisively, "
                 "an elder figure gently wrapping a white turban around his head, realistic cloth motion and solemn dignity."
             ),
         },
@@ -125,7 +125,7 @@ EPISODE = {
             ),
             "videoPrompt": (
                 "Photorealistic live-action wide cinematic standoff on dusty desert ground between two armies. "
-                "A towering armored warrior dismounting and drawing a broad sword facing a leaner, agile warrior in a white turban seen from behind, "
+                "A towering armored warrior dismounting and drawing a broad sword facing Hazreti Ali (matching the reference character: noble dark-bearded Middle Eastern man wearing an emerald-green wrapped turban with a long green shawl draped over his left shoulder, dark brown outer tunic, and white inner robe, holding the gleaming silver double-pronged Zulfikar sword engraved with black Arabic calligraphy along the blade and a dark ornate curved crossguard) in an emerald-green wrapped turban with a draped green shawl, dark brown tunic, and white inner robe seen from behind, "
                 "hundreds of soldiers watching tensely from both ridges, dramatic golden sunlight."
             ),
         },
