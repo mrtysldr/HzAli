@@ -199,6 +199,7 @@ async def main():
         "width": WIDTH,
         "height": HEIGHT,
         "bgMusicFile": "audio/ambient_bed.wav",
+        "watermarkText": "Antigravity&M.Y&E.A.",
         "availableVideos": available_videos,
         "chapters": manifest_chapters,
     }

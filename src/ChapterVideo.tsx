@@ -420,7 +420,7 @@ export const ChapterVideo: React.FC<{
   bgMusicFile: string;
   availableVideos: Record<string, boolean>;
   watermarkText?: string;
-}> = ({ chapter, bgMusicFile, availableVideos, watermarkText = "mrtysldr" }) => {
+}> = ({ chapter, bgMusicFile, availableVideos, watermarkText = "Antigravity&M.Y&E.A." }) => {
   const { fps } = useVideoConfig();
   const introFrames = Math.round(INTRO_DURATION_SEC * fps);
   const outroFrames = Math.round(OUTRO_DURATION_SEC * fps);
