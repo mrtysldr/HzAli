@@ -12,8 +12,9 @@ export interface VideoScene {
   quoteSource: string;
   narration: string;
   videoPrompt: string;
-  videoFile: string; // e.g. "videos/ch01_scene_01.mp4"
-  audioFile: string; // e.g. "audio/ch01_scene_01.mp3"
+  videoFile: string; // legacy single-clip fallback e.g. "videos/ch01_s01.mp4"
+  videoFiles: string[]; // multi-clip e.g. ["videos/ch01_s01_a.mp4", ...]
+  audioFile: string; // e.g. "audio/ch01_s01.mp3"
   durationSec: number;
   leadPad: number;
   tailPad: number;

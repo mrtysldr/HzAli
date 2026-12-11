@@ -213,31 +213,55 @@ const SceneView: React.FC<{
     (c) => currentTimeSec >= c.start && currentTimeSec <= c.end,
   );
 
-  const hasVideo = availableVideos[scene.videoFile] === true;
+  const candidateClips =
+    scene.videoFiles && scene.videoFiles.length > 0
+      ? scene.videoFiles
+      : [scene.videoFile];
+  const existingClips = candidateClips.filter(
+    (f) => availableVideos[f] === true,
+  );
+  if (existingClips.length === 0 && availableVideos[scene.videoFile] === true) {
+    existingClips.push(scene.videoFile);
+  }
+  const hasVideo = existingClips.length > 0;
+  const clipFrames = hasVideo
+    ? Math.ceil(totalFrames / existingClips.length)
+    : totalFrames;
 
   return (
     <AbsoluteFill style={{ backgroundColor: "#090705", opacity: sceneOpacity }}>
-      {/* Live-action AI video layer or atmospheric fallback */}
+      {/* Live-action AI video layer (multi-clip sequence) or atmospheric fallback */}
       {hasVideo ? (
-        <div
-          style={{
-            width: "100%",
-            height: "100%",
-            transform: `scale(${videoScale})`,
-          }}
-        >
-          <Video
-            src={staticFile(scene.videoFile)}
-            muted
-            loop
-            playbackRate={0.85}
-            style={{
-              width: "100%",
-              height: "100%",
-              objectFit: "cover",
-            }}
-          />
-        </div>
+        existingClips.map((clipFile, idx) => {
+          const fromFrame = idx * clipFrames;
+          const dur =
+            idx === existingClips.length - 1
+              ? Math.max(1, totalFrames - fromFrame)
+              : clipFrames;
+          return (
+            <Sequence key={clipFile} from={fromFrame} durationInFrames={dur}>
+              <div
+                style={{
+                  width: "100%",
+                  height: "100%",
+                  transform: `scale(${videoScale})`,
+                }}
+              >
+                <Video
+                  src={staticFile(clipFile)}
+                  muted
+                  loop
+                  playbackRate={0.85}
+                  style={{
+                    width: "100%",
+                    height: "100%",
+                    objectFit: "cover",
+                  }}
+                />
+              </div>
+            </Sequence>
+          );
+        })
       ) : (
         <AbsoluteFill
           style={{
@@ -257,7 +281,7 @@ const SceneView: React.FC<{
               borderRadius: 8,
             }}
           >
-            Video klibi bekleniyor: {scene.videoFile}
+            Video klipleri bekleniyor: {scene.id}_a/b/c.mp4
           </div>
         </AbsoluteFill>
       )}

@@ -155,6 +155,11 @@ async def main():
                 "narration": sc["narration"],
                 "videoPrompt": sc["videoPrompt"],
                 "videoFile": f"videos/{sc['id']}.mp4",
+                "videoFiles": [
+                    f"videos/{sc['id']}_a.mp4",
+                    f"videos/{sc['id']}_b.mp4",
+                    f"videos/{sc['id']}_c.mp4",
+                ],
                 "audioFile": f"audio/{sc['id']}.mp3",
                 "durationSec": scene_dur,
                 "leadPad": sc["leadPad"],
