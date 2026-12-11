@@ -163,9 +163,10 @@ async def main():
             })
             print(f"  - {sc['id']}: audio={audio_dur:.2f}s -> scene={scene_dur:.2f}s")
 
-        # Add 4.0s for chapter intro title card
-        intro_sec = 4.0
-        total_chapter_sec = round(intro_sec + total_sec, 3)
+        # 5.0s series intro + 5.0s next-episode outro
+        intro_sec = 5.0
+        outro_sec = 5.0
+        total_chapter_sec = round(intro_sec + total_sec + outro_sec, 3)
         total_frames = math.ceil(total_chapter_sec * FPS)
 
         manifest_chapters.append({
@@ -175,6 +176,7 @@ async def main():
             "title": ch["title"],
             "subtitle": ch["subtitle"],
             "description": ch["description"],
+            "nextEpisodeTitle": ch.get("nextEpisodeTitle", ""),
             "totalDurationSec": total_chapter_sec,
             "totalFrames": total_frames,
             "scenes": scenes_out,

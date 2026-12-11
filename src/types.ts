@@ -27,6 +27,7 @@ export interface ChapterData {
   title: string;
   subtitle: string;
   description: string;
+  nextEpisodeTitle?: string;
   totalDurationSec: number;
   totalFrames: number;
   scenes: VideoScene[];

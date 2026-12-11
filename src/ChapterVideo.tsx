@@ -12,7 +12,8 @@ import {
 import { cinzelFamily, cormorantFamily, interFamily } from "./fonts";
 import type { ChapterData, VideoScene } from "./types";
 
-const INTRO_DURATION_SEC = 4.0;
+const INTRO_DURATION_SEC = 5.0;
+const OUTRO_DURATION_SEC = 5.0;
 
 const ChapterIntro: React.FC<{ chapter: ChapterData }> = ({ chapter }) => {
   const frame = useCurrentFrame();
@@ -21,7 +22,7 @@ const ChapterIntro: React.FC<{ chapter: ChapterData }> = ({ chapter }) => {
 
   const opacity = interpolate(
     frame,
-    [0, 18, totalFrames - 18, totalFrames],
+    [0, 20, totalFrames - 20, totalFrames],
     [0, 1, 1, 0],
     { extrapolateLeft: "clamp", extrapolateRight: "clamp" },
   );
@@ -45,12 +46,12 @@ const ChapterIntro: React.FC<{ chapter: ChapterData }> = ({ chapter }) => {
     >
       <div
         style={{
-          border: "1px solid rgba(212, 175, 55, 0.35)",
-          padding: "56px 72px",
+          border: "1px solid rgba(212, 175, 55, 0.38)",
+          padding: "58px 76px",
           borderRadius: 12,
-          backgroundColor: "rgba(10, 8, 6, 0.65)",
+          backgroundColor: "rgba(10, 8, 6, 0.68)",
           textAlign: "center",
-          maxWidth: 1280,
+          maxWidth: 1320,
           boxShadow: "0 24px 80px rgba(0,0,0,0.65)",
         }}
       >
@@ -61,7 +62,7 @@ const ChapterIntro: React.FC<{ chapter: ChapterData }> = ({ chapter }) => {
             letterSpacing: 6,
             color: "#d4af37",
             textTransform: "uppercase",
-            marginBottom: 18,
+            marginBottom: 16,
           }}
         >
           ZİYA ŞAKİR • HAZRETİ ALİ: HAYATI, ÖĞÜTLERİ, CENKLERİ
@@ -71,11 +72,11 @@ const ChapterIntro: React.FC<{ chapter: ChapterData }> = ({ chapter }) => {
             fontFamily: interFamily,
             fontSize: 20,
             letterSpacing: 3,
-            color: "rgba(255,255,255,0.72)",
+            color: "rgba(255,255,255,0.75)",
             marginBottom: 22,
           }}
         >
-          {chapter.part} • {chapter.chapterNumber}. BÖLÜM
+          DİZİ SERİSİ • {chapter.chapterNumber} / 8. BÖLÜM • {chapter.part}
         </div>
         <h1
           style={{
@@ -102,13 +103,84 @@ const ChapterIntro: React.FC<{ chapter: ChapterData }> = ({ chapter }) => {
           style={{
             fontFamily: interFamily,
             fontSize: 24,
-            color: "rgba(248, 241, 229, 0.8)",
+            color: "rgba(248, 241, 229, 0.82)",
             margin: 0,
             lineHeight: 1.45,
           }}
         >
           {chapter.subtitle}
         </p>
+      </div>
+    </AbsoluteFill>
+  );
+};
+
+const ChapterOutro: React.FC<{ chapter: ChapterData }> = ({ chapter }) => {
+  const frame = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  const totalFrames = Math.round(OUTRO_DURATION_SEC * fps);
+
+  const opacity = interpolate(
+    frame,
+    [0, 20, totalFrames - 20, totalFrames],
+    [0, 1, 1, 0],
+    { extrapolateLeft: "clamp", extrapolateRight: "clamp" },
+  );
+
+  const isFinale = chapter.chapterNumber === 8;
+
+  return (
+    <AbsoluteFill
+      style={{
+        background:
+          "radial-gradient(circle at 50% 45%, #24190e 0%, #0e0a06 65%, #050403 100%)",
+        justifyContent: "center",
+        alignItems: "center",
+        padding: "0 120px",
+        opacity,
+      }}
+    >
+      <div
+        style={{
+          border: "1px solid rgba(212, 175, 55, 0.32)",
+          padding: "52px 68px",
+          borderRadius: 12,
+          backgroundColor: "rgba(10, 8, 6, 0.72)",
+          textAlign: "center",
+          maxWidth: 1180,
+        }}
+      >
+        <div
+          style={{
+            fontFamily: cinzelFamily,
+            fontSize: 20,
+            letterSpacing: 5,
+            color: "#d4af37",
+            marginBottom: 16,
+          }}
+        >
+          {isFinale ? "DİZİ FİNALİ" : "GELECEK BÖLÜMDE"}
+        </div>
+        <h2
+          style={{
+            fontFamily: cormorantFamily,
+            fontSize: 52,
+            fontWeight: 700,
+            color: "#f8f1e5",
+            margin: "0 0 18px 0",
+          }}
+        >
+          {chapter.nextEpisodeTitle || "Ziya Şakir — Hazreti Ali"}
+        </h2>
+        <div
+          style={{
+            fontFamily: interFamily,
+            fontSize: 20,
+            color: "rgba(248, 241, 229, 0.72)",
+          }}
+        >
+          Hazreti Ali: Hayatı, Öğütleri, Cenkleri • {chapter.chapterNumber}. Bölüm Sonu
+        </div>
       </div>
     </AbsoluteFill>
   );
@@ -131,6 +203,12 @@ const SceneView: React.FC<{
     { extrapolateLeft: "clamp", extrapolateRight: "clamp" },
   );
 
+  // Subtle cinematic drift so looped live-action clips feel continuous
+  const videoScale = interpolate(frame, [0, totalFrames], [1.0, 1.05], {
+    extrapolateLeft: "clamp",
+    extrapolateRight: "clamp",
+  });
+
   const activeCue = scene.subtitles.find(
     (c) => currentTimeSec >= c.start && currentTimeSec <= c.end,
   );
@@ -141,16 +219,25 @@ const SceneView: React.FC<{
     <AbsoluteFill style={{ backgroundColor: "#090705", opacity: sceneOpacity }}>
       {/* Live-action AI video layer or atmospheric fallback */}
       {hasVideo ? (
-        <Video
-          src={staticFile(scene.videoFile)}
-          muted
-          loop
+        <div
           style={{
             width: "100%",
             height: "100%",
-            objectFit: "cover",
+            transform: `scale(${videoScale})`,
           }}
-        />
+        >
+          <Video
+            src={staticFile(scene.videoFile)}
+            muted
+            loop
+            playbackRate={0.85}
+            style={{
+              width: "100%",
+              height: "100%",
+              objectFit: "cover",
+            }}
+          />
+        </div>
       ) : (
         <AbsoluteFill
           style={{
@@ -216,7 +303,7 @@ const SceneView: React.FC<{
               color: "#d4af37",
             }}
           >
-            {chapter.part} • {scene.subtitleYear}
+            {chapter.chapterNumber}. BÖLÜM • {scene.subtitleYear}
           </div>
           <div
             style={{
@@ -238,7 +325,7 @@ const SceneView: React.FC<{
           position: "absolute",
           top: 155,
           left: 54,
-          maxWidth: 640,
+          maxWidth: 660,
           backgroundColor: "rgba(12, 9, 6, 0.68)",
           borderLeft: "3px solid #d4af37",
           padding: "16px 24px",
@@ -311,6 +398,7 @@ export const ChapterVideo: React.FC<{
 }> = ({ chapter, bgMusicFile, availableVideos }) => {
   const { fps } = useVideoConfig();
   const introFrames = Math.round(INTRO_DURATION_SEC * fps);
+  const outroFrames = Math.round(OUTRO_DURATION_SEC * fps);
 
   let cursor = introFrames;
 
@@ -340,6 +428,10 @@ export const ChapterVideo: React.FC<{
           </Sequence>
         );
       })}
+
+      <Sequence from={cursor} durationInFrames={outroFrames}>
+        <ChapterOutro chapter={chapter} />
+      </Sequence>
     </AbsoluteFill>
   );
 };
