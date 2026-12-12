@@ -61,15 +61,15 @@ Atmospheric close-to-medium cinematic angle with gentle camera push-in, subtle d
 
 - **`ch01_s04_a.mp4` (Geniş Plan / Kurucu Sahne):**
 ```text
-Wide establishing tracking shot: Photorealistic live-action historical drama shot on a dusty sunlit street in ancient Mecca. A small Arab boy seen from behind holding the hand of a tall robed figure walking calmly toward a stone courtyard doorway, warm afternoon sunlight, realistic walking gait and gentle robe movement in dry desert air, cinematic composition.
+Wide establishing tracking shot: Photorealistic live-action historical drama shot on a dusty sunlit street in ancient Mecca. A small Arab boy seen from behind holding the hand of a tall robed figure (whose face is completely veiled in a radiant sun-like golden light (nur glow) with zero facial features visible) walking calmly toward a stone courtyard doorway, warm afternoon sunlight, realistic walking gait and gentle robe movement in dry desert air, cinematic composition.
 ```
 - **`ch01_s04_b.mp4` (Orta Plan / İnsan Hareketi & Etkileşim):**
 ```text
-Medium cinematic shot focusing on natural human movement and expression: Photorealistic live-action historical drama shot on a dusty sunlit street in ancient Mecca. A small Arab boy seen from behind holding the hand of a tall robed figure walking calmly toward a stone courtyard doorway, warm afternoon sunlight, realistic walking gait and gentle robe movement in dry desert air, cinematic composition.
+Medium cinematic shot focusing on natural human movement and expression: Photorealistic live-action historical drama shot on a dusty sunlit street in ancient Mecca. A small Arab boy seen from behind holding the hand of a tall robed figure (whose face is completely veiled in a radiant sun-like golden light (nur glow) with zero facial features visible) walking calmly toward a stone courtyard doorway, warm afternoon sunlight, realistic walking gait and gentle robe movement in dry desert air, cinematic composition.
 ```
 - **`ch01_s04_c.mp4` (Yakın / Atmosfer & Detay Planı):**
 ```text
-Atmospheric close-to-medium cinematic angle with gentle camera push-in, subtle dust and natural fabric motion: Photorealistic live-action historical drama shot on a dusty sunlit street in ancient Mecca. A small Arab boy seen from behind holding the hand of a tall robed figure walking calmly toward a stone courtyard doorway, warm afternoon sunlight, realistic walking gait and gentle robe movement in dry desert air, cinematic composition.
+Atmospheric close-to-medium cinematic angle with gentle camera push-in, subtle dust and natural fabric motion: Photorealistic live-action historical drama shot on a dusty sunlit street in ancient Mecca. A small Arab boy seen from behind holding the hand of a tall robed figure (whose face is completely veiled in a radiant sun-like golden light (nur glow) with zero facial features visible) walking calmly toward a stone courtyard doorway, warm afternoon sunlight, realistic walking gait and gentle robe movement in dry desert air, cinematic composition.
 ```
 
 ### ch01_s05 — Nübüvvet Hanesinde Terbiye
@@ -77,15 +77,15 @@ Atmospheric close-to-medium cinematic angle with gentle camera push-in, subtle d
 
 - **`ch01_s05_a.mp4` (Geniş Plan / Kurucu Sahne):**
 ```text
-Wide establishing tracking shot: Photorealistic live-action shot on rocky desert hills overlooking Mecca at sunset. A young boy in simple linen robes climbing a stony path calmly behind a robed silhouette, dramatic orange and amber sky, realistic dust kicking up around leather sandals, wind blowing tunics naturally, 35mm cinema.
+Wide establishing tracking shot: Photorealistic live-action shot on rocky desert hills overlooking Mecca at sunset. A young boy in simple linen robes climbing a stony path calmly behind a tall robed figure (whose face is completely veiled in a radiant sun-like golden light (nur glow) with zero facial features visible), dramatic orange and amber sky, realistic dust kicking up around leather sandals, wind blowing tunics naturally, 35mm cinema.
 ```
 - **`ch01_s05_b.mp4` (Orta Plan / İnsan Hareketi & Etkileşim):**
 ```text
-Medium cinematic shot focusing on natural human movement and expression: Photorealistic live-action shot on rocky desert hills overlooking Mecca at sunset. A young boy in simple linen robes climbing a stony path calmly behind a robed silhouette, dramatic orange and amber sky, realistic dust kicking up around leather sandals, wind blowing tunics naturally, 35mm cinema.
+Medium cinematic shot focusing on natural human movement and expression: Photorealistic live-action shot on rocky desert hills overlooking Mecca at sunset. A young boy in simple linen robes climbing a stony path calmly behind a tall robed figure (whose face is completely veiled in a radiant sun-like golden light (nur glow) with zero facial features visible), dramatic orange and amber sky, realistic dust kicking up around leather sandals, wind blowing tunics naturally, 35mm cinema.
 ```
 - **`ch01_s05_c.mp4` (Yakın / Atmosfer & Detay Planı):**
 ```text
-Atmospheric close-to-medium cinematic angle with gentle camera push-in, subtle dust and natural fabric motion: Photorealistic live-action shot on rocky desert hills overlooking Mecca at sunset. A young boy in simple linen robes climbing a stony path calmly behind a robed silhouette, dramatic orange and amber sky, realistic dust kicking up around leather sandals, wind blowing tunics naturally, 35mm cinema.
+Atmospheric close-to-medium cinematic angle with gentle camera push-in, subtle dust and natural fabric motion: Photorealistic live-action shot on rocky desert hills overlooking Mecca at sunset. A young boy in simple linen robes climbing a stony path calmly behind a tall robed figure (whose face is completely veiled in a radiant sun-like golden light (nur glow) with zero facial features visible), dramatic orange and amber sky, realistic dust kicking up around leather sandals, wind blowing tunics naturally, 35mm cinema.
 ```
 
 ### ch01_s06 — İlk Vahiy ve İlk İman Eden Çocuk
@@ -304,15 +304,15 @@ Atmospheric close-to-medium cinematic angle with gentle camera push-in, subtle d
 
 - **`ch02_s09_a.mp4` (Geniş Plan / Kurucu Sahne):**
 ```text
-Wide establishing tracking shot: Photorealistic live-action emotional reunion shot under date palm trees in a sunlit oasis village. A weary dusty traveler limping slowly toward a welcoming robed figure in warm golden sunlight, villagers watching warmly from mud-brick doorways, realistic tired gait and heartfelt embrace from behind, 24fps. Unarmed, no sword in hand.
+Wide establishing tracking shot: Photorealistic live-action emotional reunion shot under date palm trees in a sunlit oasis village. A weary dusty traveler limping slowly toward a welcoming robed figure (whose face is completely veiled in a radiant sun-like golden light (nur glow) with zero facial features visible) in warm golden sunlight, villagers watching warmly from mud-brick doorways, realistic tired gait and heartfelt embrace from behind, 24fps. Unarmed, no sword in hand.
 ```
 - **`ch02_s09_b.mp4` (Orta Plan / İnsan Hareketi & Etkileşim):**
 ```text
-Medium cinematic shot focusing on natural human movement and expression: Photorealistic live-action emotional reunion shot under date palm trees in a sunlit oasis village. A weary dusty traveler limping slowly toward a welcoming robed figure in warm golden sunlight, villagers watching warmly from mud-brick doorways, realistic tired gait and heartfelt embrace from behind, 24fps. Unarmed, no sword in hand.
+Medium cinematic shot focusing on natural human movement and expression: Photorealistic live-action emotional reunion shot under date palm trees in a sunlit oasis village. A weary dusty traveler limping slowly toward a welcoming robed figure (whose face is completely veiled in a radiant sun-like golden light (nur glow) with zero facial features visible) in warm golden sunlight, villagers watching warmly from mud-brick doorways, realistic tired gait and heartfelt embrace from behind, 24fps. Unarmed, no sword in hand.
 ```
 - **`ch02_s09_c.mp4` (Yakın / Atmosfer & Detay Planı):**
 ```text
-Atmospheric close-to-medium cinematic angle with gentle camera push-in, subtle dust and natural fabric motion: Photorealistic live-action emotional reunion shot under date palm trees in a sunlit oasis village. A weary dusty traveler limping slowly toward a welcoming robed figure in warm golden sunlight, villagers watching warmly from mud-brick doorways, realistic tired gait and heartfelt embrace from behind, 24fps. Unarmed, no sword in hand.
+Atmospheric close-to-medium cinematic angle with gentle camera push-in, subtle dust and natural fabric motion: Photorealistic live-action emotional reunion shot under date palm trees in a sunlit oasis village. A weary dusty traveler limping slowly toward a welcoming robed figure (whose face is completely veiled in a radiant sun-like golden light (nur glow) with zero facial features visible) in warm golden sunlight, villagers watching warmly from mud-brick doorways, realistic tired gait and heartfelt embrace from behind, 24fps. Unarmed, no sword in hand.
 ```
 
 ### ch02_s10 — Medine'de Kardeşlik İlanı
@@ -355,15 +355,15 @@ Atmospheric close-to-medium cinematic angle with gentle camera push-in, subtle d
 
 - **`ch03_s02_a.mp4` (Geniş Plan / Kurucu Sahne):**
 ```text
-Wide establishing tracking shot: Photorealistic live-action medium shot inside a serene mud-brick courtyard in Medina. A young man in clean simple robes seated respectfully with head bowed in front of a robed elder silhouette, soft afternoon shadows of palm leaves moving gently on the earthen floor, calm realistic human posture. Unarmed, no sword in hand.
+Wide establishing tracking shot: Photorealistic live-action medium shot inside a serene mud-brick courtyard in Medina. A young man in clean simple robes seated respectfully with head bowed in front of a dignified robed figure (whose face is completely veiled in a radiant sun-like golden light (nur glow) with zero facial features visible), soft afternoon shadows of palm leaves moving gently on the earthen floor, calm realistic human posture. Unarmed, no sword in hand.
 ```
 - **`ch03_s02_b.mp4` (Orta Plan / İnsan Hareketi & Etkileşim):**
 ```text
-Medium cinematic shot focusing on natural human movement and expression: Photorealistic live-action medium shot inside a serene mud-brick courtyard in Medina. A young man in clean simple robes seated respectfully with head bowed in front of a robed elder silhouette, soft afternoon shadows of palm leaves moving gently on the earthen floor, calm realistic human posture. Unarmed, no sword in hand.
+Medium cinematic shot focusing on natural human movement and expression: Photorealistic live-action medium shot inside a serene mud-brick courtyard in Medina. A young man in clean simple robes seated respectfully with head bowed in front of a dignified robed figure (whose face is completely veiled in a radiant sun-like golden light (nur glow) with zero facial features visible), soft afternoon shadows of palm leaves moving gently on the earthen floor, calm realistic human posture. Unarmed, no sword in hand.
 ```
 - **`ch03_s02_c.mp4` (Yakın / Atmosfer & Detay Planı):**
 ```text
-Atmospheric close-to-medium cinematic angle with gentle camera push-in, subtle dust and natural fabric motion: Photorealistic live-action medium shot inside a serene mud-brick courtyard in Medina. A young man in clean simple robes seated respectfully with head bowed in front of a robed elder silhouette, soft afternoon shadows of palm leaves moving gently on the earthen floor, calm realistic human posture. Unarmed, no sword in hand.
+Atmospheric close-to-medium cinematic angle with gentle camera push-in, subtle dust and natural fabric motion: Photorealistic live-action medium shot inside a serene mud-brick courtyard in Medina. A young man in clean simple robes seated respectfully with head bowed in front of a dignified robed figure (whose face is completely veiled in a radiant sun-like golden light (nur glow) with zero facial features visible), soft afternoon shadows of palm leaves moving gently on the earthen floor, calm realistic human posture. Unarmed, no sword in hand.
 ```
 
 ### ch03_s03 — Satılan Zırh ve Mütevazı Mehir
@@ -419,15 +419,15 @@ Atmospheric close-to-medium cinematic angle with gentle camera push-in, subtle d
 
 - **`ch03_s06_a.mp4` (Geniş Plan / Kurucu Sahne):**
 ```text
-Wide establishing tracking shot: Photorealistic live-action warm shot in a palm-shaded courtyard in Medina. Two joyful young Arab children playing gently near woven mats while an elder robed figure watches tenderly from the side, golden afternoon sunlight, realistic natural child movement and laughter, 35mm film.
+Wide establishing tracking shot: Photorealistic live-action warm shot in a palm-shaded courtyard in Medina. Two joyful young Arab children playing gently near woven mats while a dignified robed figure (whose face is completely veiled in a radiant sun-like golden light (nur glow) with zero facial features visible) watches tenderly from the side, golden afternoon sunlight, realistic natural child movement and laughter, 35mm film.
 ```
 - **`ch03_s06_b.mp4` (Orta Plan / İnsan Hareketi & Etkileşim):**
 ```text
-Medium cinematic shot focusing on natural human movement and expression: Photorealistic live-action warm shot in a palm-shaded courtyard in Medina. Two joyful young Arab children playing gently near woven mats while an elder robed figure watches tenderly from the side, golden afternoon sunlight, realistic natural child movement and laughter, 35mm film.
+Medium cinematic shot focusing on natural human movement and expression: Photorealistic live-action warm shot in a palm-shaded courtyard in Medina. Two joyful young Arab children playing gently near woven mats while a dignified robed figure (whose face is completely veiled in a radiant sun-like golden light (nur glow) with zero facial features visible) watches tenderly from the side, golden afternoon sunlight, realistic natural child movement and laughter, 35mm film.
 ```
 - **`ch03_s06_c.mp4` (Yakın / Atmosfer & Detay Planı):**
 ```text
-Atmospheric close-to-medium cinematic angle with gentle camera push-in, subtle dust and natural fabric motion: Photorealistic live-action warm shot in a palm-shaded courtyard in Medina. Two joyful young Arab children playing gently near woven mats while an elder robed figure watches tenderly from the side, golden afternoon sunlight, realistic natural child movement and laughter, 35mm film.
+Atmospheric close-to-medium cinematic angle with gentle camera push-in, subtle dust and natural fabric motion: Photorealistic live-action warm shot in a palm-shaded courtyard in Medina. Two joyful young Arab children playing gently near woven mats while a dignified robed figure (whose face is completely veiled in a radiant sun-like golden light (nur glow) with zero facial features visible) watches tenderly from the side, golden afternoon sunlight, realistic natural child movement and laughter, 35mm film.
 ```
 
 ### ch03_s07 — Üç Günlük Oruç ve Kapıdaki Yoksullar
@@ -598,15 +598,15 @@ Atmospheric close-to-medium cinematic angle with gentle camera push-in, subtle d
 
 - **`ch04_s07_a.mp4` (Geniş Plan / Kurucu Sahne):**
 ```text
-Wide establishing tracking shot: Photorealistic live-action close-to-medium combat shot in swirling red dust at Uhud. A small tight circle of brave warriors shielding a central robed figure, deflecting incoming spears and swords, dust and sweat on weathered faces, realistic shield impacts and human grit, 35mm cinema. Unarmed, no sword in hand.
+Wide establishing tracking shot: Photorealistic live-action close-to-medium combat shot in swirling red dust at Uhud. A small tight circle of brave warriors shielding a central robed figure (whose face is completely veiled in a radiant sun-like golden light (nur glow) with zero facial features visible), deflecting incoming spears and swords, dust and sweat on weathered faces, realistic shield impacts and human grit, 35mm cinema. Unarmed, no sword in hand.
 ```
 - **`ch04_s07_b.mp4` (Orta Plan / İnsan Hareketi & Etkileşim):**
 ```text
-Medium cinematic shot focusing on natural human movement and expression: Photorealistic live-action close-to-medium combat shot in swirling red dust at Uhud. A small tight circle of brave warriors shielding a central robed figure, deflecting incoming spears and swords, dust and sweat on weathered faces, realistic shield impacts and human grit, 35mm cinema. Unarmed, no sword in hand.
+Medium cinematic shot focusing on natural human movement and expression: Photorealistic live-action close-to-medium combat shot in swirling red dust at Uhud. A small tight circle of brave warriors shielding a central robed figure (whose face is completely veiled in a radiant sun-like golden light (nur glow) with zero facial features visible), deflecting incoming spears and swords, dust and sweat on weathered faces, realistic shield impacts and human grit, 35mm cinema. Unarmed, no sword in hand.
 ```
 - **`ch04_s07_c.mp4` (Yakın / Atmosfer & Detay Planı):**
 ```text
-Atmospheric close-to-medium cinematic angle with gentle camera push-in, subtle dust and natural fabric motion: Photorealistic live-action close-to-medium combat shot in swirling red dust at Uhud. A small tight circle of brave warriors shielding a central robed figure, deflecting incoming spears and swords, dust and sweat on weathered faces, realistic shield impacts and human grit, 35mm cinema. Unarmed, no sword in hand.
+Atmospheric close-to-medium cinematic angle with gentle camera push-in, subtle dust and natural fabric motion: Photorealistic live-action close-to-medium combat shot in swirling red dust at Uhud. A small tight circle of brave warriors shielding a central robed figure (whose face is completely veiled in a radiant sun-like golden light (nur glow) with zero facial features visible), deflecting incoming spears and swords, dust and sweat on weathered faces, realistic shield impacts and human grit, 35mm cinema. Unarmed, no sword in hand.
 ```
 
 ### ch04_s08 — Kırılan Kılıç ve Zülfikar'ın Gelişi
@@ -729,15 +729,15 @@ Atmospheric close-to-medium cinematic angle with gentle camera push-in, subtle d
 
 - **`ch05_s05_a.mp4` (Geniş Plan / Kurucu Sahne):**
 ```text
-Wide establishing tracking shot: Photorealistic live-action medium shot inside the Muslim camp behind the trench. Soldiers standing frozen in silence as a determined warrior (matching the reference character: noble dark-bearded Middle Eastern man wearing an emerald-green wrapped turban with a long green shawl draped over his left shoulder, dark brown outer tunic, and white inner robe) steps forward decisively, an elder figure gently wrapping a white turban around his head, realistic cloth motion and solemn dignity.
+Wide establishing tracking shot: Photorealistic live-action medium shot inside the Muslim camp behind the trench. Soldiers standing frozen in silence as a determined warrior (matching the reference character: noble dark-bearded Middle Eastern man wearing an emerald-green wrapped turban with a long green shawl draped over his left shoulder, dark brown outer tunic, and white inner robe) steps forward decisively, a dignified robed figure (whose face is completely veiled in a radiant sun-like golden light (nur glow) with zero facial features visible) gently wrapping an emerald-green turban around his head, realistic cloth motion and solemn dignity.
 ```
 - **`ch05_s05_b.mp4` (Orta Plan / İnsan Hareketi & Etkileşim):**
 ```text
-Medium cinematic shot focusing on natural human movement and expression: Photorealistic live-action medium shot inside the Muslim camp behind the trench. Soldiers standing frozen in silence as a determined warrior (matching the reference character: noble dark-bearded Middle Eastern man wearing an emerald-green wrapped turban with a long green shawl draped over his left shoulder, dark brown outer tunic, and white inner robe) steps forward decisively, an elder figure gently wrapping a white turban around his head, realistic cloth motion and solemn dignity.
+Medium cinematic shot focusing on natural human movement and expression: Photorealistic live-action medium shot inside the Muslim camp behind the trench. Soldiers standing frozen in silence as a determined warrior (matching the reference character: noble dark-bearded Middle Eastern man wearing an emerald-green wrapped turban with a long green shawl draped over his left shoulder, dark brown outer tunic, and white inner robe) steps forward decisively, a dignified robed figure (whose face is completely veiled in a radiant sun-like golden light (nur glow) with zero facial features visible) gently wrapping an emerald-green turban around his head, realistic cloth motion and solemn dignity.
 ```
 - **`ch05_s05_c.mp4` (Yakın / Atmosfer & Detay Planı):**
 ```text
-Atmospheric close-to-medium cinematic angle with gentle camera push-in, subtle dust and natural fabric motion: Photorealistic live-action medium shot inside the Muslim camp behind the trench. Soldiers standing frozen in silence as a determined warrior (matching the reference character: noble dark-bearded Middle Eastern man wearing an emerald-green wrapped turban with a long green shawl draped over his left shoulder, dark brown outer tunic, and white inner robe) steps forward decisively, an elder figure gently wrapping a white turban around his head, realistic cloth motion and solemn dignity.
+Atmospheric close-to-medium cinematic angle with gentle camera push-in, subtle dust and natural fabric motion: Photorealistic live-action medium shot inside the Muslim camp behind the trench. Soldiers standing frozen in silence as a determined warrior (matching the reference character: noble dark-bearded Middle Eastern man wearing an emerald-green wrapped turban with a long green shawl draped over his left shoulder, dark brown outer tunic, and white inner robe) steps forward decisively, a dignified robed figure (whose face is completely veiled in a radiant sun-like golden light (nur glow) with zero facial features visible) gently wrapping an emerald-green turban around his head, realistic cloth motion and solemn dignity.
 ```
 
 ### ch05_s06 — Tarihin En Büyük Düellosu Başlıyor

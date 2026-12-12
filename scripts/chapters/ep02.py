@@ -187,7 +187,7 @@ EPISODE = {
             ),
             "videoPrompt": (
                 "Photorealistic live-action emotional reunion shot under date palm trees in a sunlit oasis village. "
-                "A weary dusty traveler limping slowly toward a welcoming robed figure in warm golden sunlight, "
+                "A weary dusty traveler limping slowly toward a welcoming robed figure (whose face is completely veiled in a radiant sun-like golden light (nur glow) with zero facial features visible) in warm golden sunlight, "
                 "villagers watching warmly from mud-brick doorways, realistic tired gait and heartfelt embrace from behind, 24fps."
             ),
         },

@@ -146,7 +146,7 @@ EPISODE = {
             ),
             "videoPrompt": (
                 "Photorealistic live-action close-to-medium combat shot in swirling red dust at Uhud. "
-                "A small tight circle of brave warriors shielding a central robed figure, deflecting incoming spears and swords, "
+                "A small tight circle of brave warriors shielding a central robed figure (whose face is completely veiled in a radiant sun-like golden light (nur glow) with zero facial features visible), deflecting incoming spears and swords, "
                 "dust and sweat on weathered faces, realistic shield impacts and human grit, 35mm cinema."
             ),
         },

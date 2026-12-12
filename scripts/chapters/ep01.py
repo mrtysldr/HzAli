@@ -89,7 +89,7 @@ EPISODE = {
             ),
             "videoPrompt": (
                 "Photorealistic live-action historical drama shot on a dusty sunlit street in ancient Mecca. "
-                "A small Arab boy seen from behind holding the hand of a tall robed figure walking calmly toward a stone courtyard doorway, "
+                "A small Arab boy seen from behind holding the hand of a tall robed figure (whose face is completely veiled in a radiant sun-like golden light (nur glow) with zero facial features visible) walking calmly toward a stone courtyard doorway, "
                 "warm afternoon sunlight, realistic walking gait and gentle robe movement in dry desert air, cinematic composition."
             ),
         },
@@ -110,7 +110,7 @@ EPISODE = {
             ),
             "videoPrompt": (
                 "Photorealistic live-action shot on rocky desert hills overlooking Mecca at sunset. "
-                "A young boy in simple linen robes climbing a stony path calmly behind a robed silhouette, "
+                "A young boy in simple linen robes climbing a stony path calmly behind a tall robed figure (whose face is completely veiled in a radiant sun-like golden light (nur glow) with zero facial features visible), "
                 "dramatic orange and amber sky, realistic dust kicking up around leather sandals, wind blowing tunics naturally, 35mm cinema."
             ),
         },
