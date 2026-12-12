@@ -81,6 +81,12 @@ Photorealistic 35mm cinema wide shot in a quiet rocky desert valley outside Mecc
 Photorealistic 35mm cinema medium shot in the sunlit rocky Meccan valley. The elder bearded patriarch (Abu Talib, traditional wrapped turban and wool cloak) stands gently speaking and asking a question to the tall adult Arab man (whose face is completely veiled in a soft, radiant sun-like golden light / nur glow with zero facial features visible) and the ONE exact same 10-year-old boy from the reference image standing beside him. The boy looks up with a radiant, sincere expression answering respectfully; Abu Talib nods warmly and places a supportive hand near the boy's shoulder. Authentic 7th-century period hair and clothing, 24fps.
 ```
 
+### `ch01_s07_c.mp4` — Ebû Tâlib'in Nasihati ("Onun Yanından Sakın Ayrılma")
+👶 **Referans Görsel KULLAN:** `public/references/hz_ali_cocukluk_ref.jpg`
+```text
+Photorealistic 35mm cinema close-to-medium emotional shot in the warm golden Meccan valley. The elder bearded patriarch (Abu Talib, traditional wrapped turban and coarse wool cloak, NO modern haircut) bends slightly toward the ONE exact same 10-year-old boy from the reference image, resting a loving fatherly hand on the boy's shoulder and speaking gently with proud, reassured eyes; the boy nods steadfastly beside the tall robed adult figure (whose face remains veiled in soft radiant golden sun-like nur light in the background). Gentle desert breeze, 24fps.
+```
+
 ---
 
 ## Sahne 8 (`ch01_s08`) — Yakın Akrabaya Davet Ziyafeti
