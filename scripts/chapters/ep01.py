@@ -145,9 +145,9 @@ EPISODE = {
             "tailPad": 1.0,
             "narration": (
                 "İlk yıllarda Müslümanlar ibadetlerini Mekke’nin tenhalarında gizlice yapmak zorundaydı. "
-                "Bir gün Ebu Talib, oğlu Ali ile yeğeni Muhammed’i vadide namaz kılarken görür. "
-                "Ne yaptıklarını sorduğunda aldığı cevap onu derinden etkiler. "
-                "Ebu Talib kendi eski inancından ayrılmasa da oğluna dönüp şöyle der: "
+                "Bir gün Ebû Tâlib, oğlu Ali ile yeğeni Muhammed’i vadide namaz kılarken gördü ve hayretle ne yaptıklarını sordu. "
+                "Resûlullah ona bunun Allah’ın gönderdiği İslam ibadeti olduğunu anlattı; Ali de iman ettiğini açıkça söyledi. "
+                "Bu içten cevap Ebû Tâlib’i derinden etkiledi. Kendi eski inancından ayrılmasa da oğluna dönüp şöyle dedi: "
                 "Amcanın oğlu seni ancak hayra çağırır, onun yanından sakın ayrılma."
             ),
             "videoPrompt": (
