@@ -50,8 +50,8 @@
       "subtitle": "Kâbe'nin Gölgesinde Doğan Nur ve İlk İman — Ziya Şakir'in Kaleminden",
       "description": "Hz. Ali'nin Kâbe'de dünyaya gelişi, Ebu Talib'in hanesi, Hz. Muhammed'in (s.a.v.) terbiyesi ve ilk iman eden çocuk oluşu.",
       "nextEpisodeTitle": "2. Bölüm: Hicret Gecesi ve Eşsiz Fedakârlık",
-      "totalDurationSec": 356.468,
-      "totalFrames": 10695,
+      "totalDurationSec": 328.005,
+      "totalFrames": 9841,
       "scenes": [
         {
           "id": "ch01_s01",
@@ -59,53 +59,63 @@
           "subtitleYear": "Mekke, 600 Yılı — Kâbe Çevresi",
           "quote": "“İnsanlık karanlık bir gecenin içindeyken, Mekke ufkunda yeni bir sabah doğmak üzereydi.”",
           "quoteSource": "Ziya Şakir — Hazreti Ali",
-          "narration": "Altıncı yüzyılın sonlarında Arap yarımadası derin bir karanlığın içindeydi. Kâbe’nin duvarları yüzlerce taş putla çevrilmiş, güçsüzler ezilirken kabile kavgaları çölün kumlarını kana bulamıştı. Ziya Şakir, Hazreti Ali’nin destansı hayatını anlatmaya işte bu çalkantılı Mekke tablosuyla başlar. Fakat bütün bu zulmün ortasında, İbrahim peygamberin duasını taşıyan asil bir ocak hâlâ nefes almaktaydı: Haşimoğullarının vakur ve merhametli reisi Ebu Talib’in hanesi.",
+          "narration": "Altıncı yüzyılın sonlarıydı. Mekke sokakları derin bir karanlığa gömülmüştü. Kâbe’nin duvarları taş putlarla dolmuş, güçsüzün sesi kısılmış, kabile kavgaları çölün kumlarını kana bulamıştı. İşte Ziya Şakir, Hazreti Ali’nin destanını tam bu karanlık tablonun içinden anlatmaya başlar. Ama bütün bu zulmün ortasında, hâlâ şerefle nefes alan asil bir ocak vardı... Haşimoğullarının vakur ve merhametli reisi Ebû Tâlib’in evi.",
           "videoPrompt": "Photorealistic live-action 35mm cinema wide shot of 6th-century Mecca at golden dawn. Ancient stone buildings and dusty market alleys around the Kaaba courtyard, merchants and travelers in authentic linen robes walking naturally, warm morning sunbeams cutting through rising desert dust, realistic cloth movement in gentle wind, historical epic film look, 24fps.",
           "videoFile": "videos/ch01_s01.mp4",
           "audioFile": "audio/ch01_s01.mp3",
-          "durationSec": 36.748,
+          "durationSec": 32.149,
           "leadPad": 1.5,
           "tailPad": 1.0,
           "subtitles": [
             {
-              "start": 1.602,
-              "end": 5.71,
-              "text": "Altıncı yüzyılın sonlarında Arap yarımadası derin bir karanlığın"
+              "start": 1.5,
+              "end": 3.51,
+              "text": "Altıncı yüzyılın sonlarıydı."
             },
             {
-              "start": 5.56,
-              "end": 11.377,
-              "text": "içindeydi Kâbe’nin duvarları yüzlerce taş putla çevrilmiş güçsüzler"
+              "start": 3.51,
+              "end": 6.884,
+              "text": "Mekke sokakları derin bir karanlığa gömülmüştü."
             },
             {
-              "start": 11.227,
-              "end": 16.22,
-              "text": "ezilirken kabile kavgaları çölün kumlarını kana bulamıştı Ziya"
+              "start": 6.884,
+              "end": 10.689,
+              "text": "Kâbe’nin duvarları taş putlarla dolmuş, güçsüzün sesi"
             },
             {
-              "start": 16.161,
-              "end": 20.166,
-              "text": "Şakir Hazreti Ali’nin destansı hayatını anlatmaya işte bu"
+              "start": 10.689,
+              "end": 14.853,
+              "text": "kısılmış, kabile kavgaları çölün kumlarını kana bulamıştı."
             },
             {
-              "start": 20.016,
-              "end": 25.074,
-              "text": "çalkantılı Mekke tablosuyla başlar Fakat bütün bu zulmün"
+              "start": 14.853,
+              "end": 18.155,
+              "text": "İşte Ziya Şakir, Hazreti Ali’nin destanını tam"
             },
             {
-              "start": 24.924,
-              "end": 29.15,
-              "text": "ortasında İbrahim peygamberin duasını taşıyan asil bir ocak"
+              "start": 18.155,
+              "end": 21.457,
+              "text": "bu karanlık tablonun içinden anlatmaya başlar."
             },
             {
-              "start": 29.0,
-              "end": 33.291,
-              "text": "hâlâ nefes almaktaydı Haşimoğullarının vakur ve merhametli reisi"
+              "start": 21.457,
+              "end": 24.544,
+              "text": "Ama bütün bu zulmün ortasında, hâlâ şerefle"
             },
             {
-              "start": 33.141,
-              "end": 34.797,
-              "text": "Ebu Talib’in hanesi"
+              "start": 24.544,
+              "end": 26.913,
+              "text": "nefes alan asil bir ocak vardı..."
+            },
+            {
+              "start": 26.913,
+              "end": 30.862,
+              "text": "Haşimoğullarının vakur ve merhametli reisi Ebû Tâlib’in"
+            },
+            {
+              "start": 30.862,
+              "end": 31.149,
+              "text": "evi."
             }
           ],
           "videoFiles": [
@@ -120,58 +130,63 @@
           "subtitleYear": "13 Receb — Kâbe-i Muazzama",
           "quote": "“Kâbe’nin duvarları sanki o mübarek doğumu selamlamak için açılmıştı.”",
           "quoteSource": "Ziya Şakir — Hazreti Ali",
-          "narration": "Fatıma binti Esed, doğum sancıları başladığında Kâbe’nin avlusuna yönelip ellerini semaya açar. Rivayetlere göre Beytullah’ın içine girer ve orada nur yüzlü bir erkek evlat dünyaya getirir. Annesi ona ilk olarak Arslan anlamına gelen Haydar adını verir; babası Ebu Talib ise yüce ve ulu manasına gelen Ali ismini koyar. Kâbe’nin içinde doğan bu çocuk, ömrü boyunca tek bir puta dahi baş eğmeyecek tertemiz bir fıtratın sahibi olacaktır.",
+          "narration": "O mübarek gece, Fâtıma binti Esed doğum sancılarıyla Kâbe’nin avlusuna yönelip ellerini göğe açtı. Rivayet odur ki Beytullah’ın içine girdi ve orada nur yüzlü bir erkek evlat dünyaya getirdi. Annesi ona, aslan anlamına gelen Haydar adını verdi. Babası Ebû Tâlib ise yüce ve ulu demek olan Ali ismini koydu. Kâbe’nin içinde gözlerini açan bu çocuk, ömrü boyunca tek bir puta bile eğilmeyecek tertemiz bir kalbin sahibi olacaktı.",
           "videoPrompt": "Photorealistic live-action cinematic shot of a tranquil ancient stone courtyard at dusk near the Kaaba. Soft warm lantern glow on weathered sandstone walls, a dignified elder Arab patriarch in traditional cloak looking up toward the twilight sky in quiet gratitude, natural realistic breathing and subtle posture shift, gentle evening breeze moving fabric, shallow depth of field.",
           "videoFile": "videos/ch01_s02.mp4",
           "audioFile": "audio/ch01_s02.mp3",
-          "durationSec": 34.312,
+          "durationSec": 33.129,
           "leadPad": 1.2,
           "tailPad": 1.0,
           "subtitles": [
             {
-              "start": 1.302,
-              "end": 5.775,
-              "text": "Fatıma binti Esed doğum sancıları başladığında Kâbe’nin avlusuna"
+              "start": 1.2,
+              "end": 4.086,
+              "text": "O mübarek gece, Fâtıma binti Esed doğum"
             },
             {
-              "start": 5.625,
-              "end": 10.907,
-              "text": "yönelip ellerini semaya açar Rivayetlere göre Beytullah’ın içine"
+              "start": 4.086,
+              "end": 8.377,
+              "text": "sancılarıyla Kâbe’nin avlusuna yönelip ellerini göğe açtı."
             },
             {
-              "start": 10.757,
-              "end": 13.564,
-              "text": "girer ve orada nur yüzlü bir erkek evlat"
+              "start": 8.377,
+              "end": 11.559,
+              "text": "Rivayet odur ki Beytullah’ın içine girdi ve"
             },
             {
-              "start": 13.427,
-              "end": 18.407,
-              "text": "dünyaya getirir Annesi ona ilk olarak Arslan anlamına"
+              "start": 11.559,
+              "end": 14.445,
+              "text": "orada nur yüzlü bir erkek evlat dünyaya"
             },
             {
-              "start": 18.257,
-              "end": 21.246,
-              "text": "gelen Haydar adını verir babası Ebu Talib ise"
+              "start": 14.445,
+              "end": 17.996,
+              "text": "getirdi. Annesi ona, aslan anlamına gelen Haydar"
             },
             {
-              "start": 21.109,
-              "end": 23.954,
-              "text": "yüce ve ulu manasına gelen Ali ismini koyar"
+              "start": 17.996,
+              "end": 20.808,
+              "text": "adını verdi. Babası Ebû Tâlib ise yüce"
             },
             {
-              "start": 25.041,
-              "end": 28.29,
-              "text": "Kâbe’nin içinde doğan bu çocuk ömrü boyunca tek"
+              "start": 20.808,
+              "end": 23.398,
+              "text": "ve ulu demek olan Ali ismini koydu."
             },
             {
-              "start": 28.153,
-              "end": 31.116,
-              "text": "bir puta dahi baş eğmeyecek tertemiz bir fıtratın"
+              "start": 23.398,
+              "end": 26.727,
+              "text": "Kâbe’nin içinde gözlerini açan bu çocuk, ömrü"
             },
             {
-              "start": 30.966,
-              "end": 32.322,
-              "text": "sahibi olacaktır"
+              "start": 26.727,
+              "end": 30.131,
+              "text": "boyunca tek bir puta bile eğilmeyecek tertemiz"
+            },
+            {
+              "start": 30.131,
+              "end": 32.129,
+              "text": "bir kalbin sahibi olacaktı."
             }
           ],
           "videoFiles": [
@@ -186,53 +201,58 @@
           "subtitleYear": "Mekke — Ebu Talib'in Hanesi",
           "quote": "“Adı Ali idi; ilmiyle de cesaretiyle de o ismin hakkını verecekti.”",
           "quoteSource": "Ziya Şakir — Hazreti Ali",
-          "narration": "Ebu Talib’in evi Mekke’de hem cömertliğin hem de şerefin kapısıdır. Daha küçüklüğünden itibaren keskin bakışları, ağırbaşlı duruşu ve olağanüstü zekâsıyla dikkat çeken küçük Ali, evdeki büyüklerin sohbetlerini sessizce dinler, her sözü hafızasına nakşeder. Ziya Şakir’in tasviriyle o, yaşıtları gibi oyun peşinde koşmaktan çok, hakikati arayan bir ruhun sessizliğini taşır. Bu evde onun en çok sevdiği, sesini duyduğunda yüzünün aydınlandığı kişi ise amcasının oğlu Muhammed’dir.",
+          "narration": "Ebû Tâlib’in hanesi, Mekke’de hem cömertliğin hem de onurun kapısıydı. Küçük Ali, daha çocuk yaşta keskin bakışları, ağırbaşlı duruşu ve duru zekâsıyla herkesin dikkatini çekerdi. Yaşıtları gibi sokaklarda koşmaktan çok, büyüklerin sohbetini sessizce dinler, her sözü gönlüne nakşederdi. O evde sesini duyduğunda yüzü gülen, peşinden bir gölge gibi ayrılmadığı tek bir kişi vardı... Amcasının oğlu Hazreti Muhammed.",
           "videoPrompt": "Photorealistic live-action medium shot inside a modest 7th-century Arabian stone house. Warm sunlight streaming through a carved wooden lattice window onto woven rugs, a young Arab boy in a simple beige tunic sitting quietly listening to elders speaking in soft gestures, natural realistic blinking and subtle head turns, authentic period clothing, 35mm film.",
           "videoFile": "videos/ch01_s03.mp4",
           "audioFile": "audio/ch01_s03.mp3",
-          "durationSec": 37.192,
+          "durationSec": 31.666,
           "leadPad": 1.2,
           "tailPad": 1.0,
           "subtitles": [
             {
-              "start": 1.302,
-              "end": 4.551,
-              "text": "Ebu Talib’in evi Mekke’de hem cömertliğin hem de"
+              "start": 1.2,
+              "end": 4.748,
+              "text": "Ebû Tâlib’in hanesi, Mekke’de hem cömertliğin hem"
             },
             {
-              "start": 4.401,
-              "end": 10.465,
-              "text": "şerefin kapısıdır Daha küçüklüğünden itibaren keskin bakışları ağırbaşlı"
+              "start": 4.748,
+              "end": 6.195,
+              "text": "de onurun kapısıydı."
             },
             {
-              "start": 10.315,
-              "end": 13.811,
-              "text": "duruşu ve olağanüstü zekâsıyla dikkat çeken küçük Ali"
+              "start": 6.195,
+              "end": 9.453,
+              "text": "Küçük Ali, daha çocuk yaşta keskin bakışları,"
             },
             {
-              "start": 13.83,
-              "end": 18.134,
-              "text": "evdeki büyüklerin sohbetlerini sessizce dinler her sözü hafızasına"
+              "start": 9.453,
+              "end": 13.29,
+              "text": "ağırbaşlı duruşu ve duru zekâsıyla herkesin dikkatini"
             },
             {
-              "start": 17.984,
-              "end": 23.16,
-              "text": "nakşeder Ziya Şakir’in tasviriyle o yaşıtları gibi oyun"
+              "start": 13.29,
+              "end": 17.634,
+              "text": "çekerdi. Yaşıtları gibi sokaklarda koşmaktan çok, büyüklerin"
             },
             {
-              "start": 23.023,
-              "end": 26.78,
-              "text": "peşinde koşmaktan çok hakikati arayan bir ruhun sessizliğini"
+              "start": 17.634,
+              "end": 21.616,
+              "text": "sohbetini sessizce dinler, her sözü gönlüne nakşederdi."
             },
             {
-              "start": 26.63,
-              "end": 31.103,
-              "text": "taşır Bu evde onun en çok sevdiği sesini"
+              "start": 21.616,
+              "end": 24.874,
+              "text": "O evde sesini duyduğunda yüzü gülen, peşinden"
             },
             {
-              "start": 30.953,
-              "end": 35.087,
-              "text": "duyduğunda yüzünün aydınlandığı kişi ise amcasının oğlu Muhammed’dir"
+              "start": 24.874,
+              "end": 27.698,
+              "text": "bir gölge gibi ayrılmadığı tek bir kişi"
+            },
+            {
+              "start": 27.698,
+              "end": 30.666,
+              "text": "vardı... Amcasının oğlu Hazreti Muhammed."
             }
           ],
           "videoFiles": [
@@ -247,58 +267,68 @@
           "subtitleYear": "Mekke — Büyük Kıtlık Dönemi",
           "quote": "“Amcam Ebu Talib’in yükünü paylaşalım; Ali’yi ben yanıma alayım.”",
           "quoteSource": "Hz. Muhammed (s.a.v.) — Ziya Şakir",
-          "narration": "Mekke’yi kasıp kavuran şiddetli bir kıtlık yılı gelir çatar. Kalabalık bir aileye bakan Ebu Talib’in yükü ağırlaşmıştır. Bunu gören Hazreti Muhammed, amcası Abbas’la birlikte Ebu Talib’in kapısını çalar ve çocuklarından birer tanesini kendi yanlarına almayı teklif eder. Henüz beş yaşındaki küçük Ali, böylece bizzat Resulullah’ın ve Hazreti Hatice’nin şefkat dolu hanesine adım atar. Bu buluşma, bir ömür sürecek eşsiz bir kardeşlik ve talebelik bağının başlangıcıdır.",
+          "narration": "Bir gün Mekke’yi kavuran ağır bir kıtlık başladı. Kalabalık bir aileye bakan Ebû Tâlib’in yükü iyice ağırlaşmıştı. Bunu gören Hazreti Muhammed, amcası Abbâs ile birlikte Ebû Tâlib’in kapısını çaldı. Yükünü hafifletmek için çocuklarından birini yanına almak istedi. Henüz beş yaşındaki küçük Ali, böylece bizzat Peygamber Efendimizin ve Hazreti Hatîce’nin şefkat dolu evine adım attı. Bu buluşma, ömür boyu sürecek eşsiz bir kardeşliğin başlangıcıydı.",
           "videoPrompt": "Photorealistic live-action historical drama shot on a dusty sunlit street in ancient Mecca. A small Arab boy seen from behind holding the hand of a tall robed figure walking calmly toward a stone courtyard doorway, warm afternoon sunlight, realistic walking gait and gentle robe movement in dry desert air, cinematic composition.",
           "videoFile": "videos/ch01_s04.mp4",
           "audioFile": "audio/ch01_s04.mp3",
-          "durationSec": 37.288,
+          "durationSec": 31.927,
           "leadPad": 1.2,
           "tailPad": 1.0,
           "subtitles": [
             {
-              "start": 1.302,
-              "end": 4.616,
-              "text": "Mekke’yi kasıp kavuran şiddetli bir kıtlık yılı gelir"
+              "start": 1.2,
+              "end": 3.902,
+              "text": "Bir gün Mekke’yi kavuran ağır bir kıtlık"
             },
             {
-              "start": 4.466,
-              "end": 8.941,
-              "text": "çatar Kalabalık bir aileye bakan Ebu Talib’in yükü"
+              "start": 3.902,
+              "end": 7.145,
+              "text": "başladı. Kalabalık bir aileye bakan Ebû Tâlib’in"
             },
             {
-              "start": 8.791,
-              "end": 14.801,
-              "text": "ağırlaşmıştır Bunu gören Hazreti Muhammed amcası Abbas’la birlikte"
+              "start": 7.145,
+              "end": 8.767,
+              "text": "yükü iyice ağırlaşmıştı."
             },
             {
-              "start": 14.664,
-              "end": 18.459,
-              "text": "Ebu Talib’in kapısını çalar ve çocuklarından birer tanesini"
+              "start": 8.767,
+              "end": 11.807,
+              "text": "Bunu gören Hazreti Muhammed, amcası Abbâs ile"
             },
             {
-              "start": 18.309,
-              "end": 22.926,
-              "text": "kendi yanlarına almayı teklif eder Henüz beş yaşındaki"
+              "start": 11.807,
+              "end": 14.307,
+              "text": "birlikte Ebû Tâlib’in kapısını çaldı."
             },
             {
-              "start": 22.776,
-              "end": 26.767,
-              "text": "küçük Ali böylece bizzat Resulullah’ın ve Hazreti Hatice’nin"
+              "start": 14.307,
+              "end": 18.158,
+              "text": "Yükünü hafifletmek için çocuklarından birini yanına almak"
             },
             {
-              "start": 26.617,
-              "end": 31.259,
-              "text": "şefkat dolu hanesine adım atar Bu buluşma bir"
+              "start": 18.158,
+              "end": 21.266,
+              "text": "istedi. Henüz beş yaşındaki küçük Ali, böylece"
             },
             {
-              "start": 31.109,
-              "end": 34.267,
-              "text": "ömür sürecek eşsiz bir kardeşlik ve talebelik bağının"
+              "start": 21.266,
+              "end": 25.117,
+              "text": "bizzat Peygamber Efendimizin ve Hazreti Hatîce’nin şefkat"
             },
             {
-              "start": 34.117,
-              "end": 35.291,
-              "text": "başlangıcıdır"
+              "start": 25.117,
+              "end": 26.536,
+              "text": "dolu evine adım attı."
+            },
+            {
+              "start": 26.536,
+              "end": 29.171,
+              "text": "Bu buluşma, ömür boyu sürecek eşsiz bir"
+            },
+            {
+              "start": 29.171,
+              "end": 30.927,
+              "text": "kardeşliğin başlangıcıydı."
             }
           ],
           "videoFiles": [
@@ -313,53 +343,58 @@
           "subtitleYear": "Hira Öncesi — Hazreti Hatice'nin Evi",
           "quote": "“Ben onu bir peygamber ahlakıyla, bir baba şefkatiyle büyüttüm.”",
           "quoteSource": "Ziya Şakir — Hazreti Ali",
-          "narration": "Küçük Ali artık gece gündüz Hazreti Muhammed’in yanındadır. Onun yürüdüğü yolda yürür, onun oturduğu sofrada oturur, onun merhametini ve doğruluğunu her nefeste içine çeker. Hira mağarasına çıkılan o tefekkür günlerinde bile Ali, Resulullah’ın gölgesi gibidir. Ziya Şakir, Hazreti Ali’nin ileride sahip olacağı eşsiz hitabetin, sarsılmaz adaletin ve derin irfanın tohumlarının işte bu nurlu çatı altında atıldığını vurgular.",
+          "narration": "Küçük Ali artık gece gündüz Resûlullah’ın yanındaydı. Onun yürüdüğü yolda yürür, onun sofrasına oturur, merhametini ve doğruluğunu her nefeste içine çekerdi. Hira’nın sessiz tepelerine çıkılan o tefekkür günlerinde bile küçük Ali, onun yanı başındaydı. Ziya Şakir’in de anlattığı gibi; Hazreti Ali’nin ileride dillere destan olacak ilmi, adaleti ve güzel sözleri işte bu nurlu çatı altında filizlenmişti.",
           "videoPrompt": "Photorealistic live-action shot on rocky desert hills overlooking Mecca at sunset. A young boy in simple linen robes climbing a stony path calmly behind a robed silhouette, dramatic orange and amber sky, realistic dust kicking up around leather sandals, wind blowing tunics naturally, 35mm cinema.",
           "videoFile": "videos/ch01_s05.mp4",
           "audioFile": "audio/ch01_s05.mp3",
-          "durationSec": 33.232,
+          "durationSec": 29.759,
           "leadPad": 1.2,
           "tailPad": 1.0,
           "subtitles": [
             {
-              "start": 1.302,
-              "end": 5.02,
-              "text": "Küçük Ali artık gece gündüz Hazreti Muhammed’in yanındadır"
+              "start": 1.2,
+              "end": 4.888,
+              "text": "Küçük Ali artık gece gündüz Resûlullah’ın yanındaydı."
             },
             {
-              "start": 6.109,
-              "end": 9.735,
-              "text": "Onun yürüdüğü yolda yürür onun oturduğu sofrada oturur"
+              "start": 4.888,
+              "end": 8.299,
+              "text": "Onun yürüdüğü yolda yürür, onun sofrasına oturur,"
             },
             {
-              "start": 9.794,
-              "end": 13.212,
-              "text": "onun merhametini ve doğruluğunu her nefeste içine çeker"
+              "start": 8.299,
+              "end": 11.987,
+              "text": "merhametini ve doğruluğunu her nefeste içine çekerdi."
             },
             {
-              "start": 14.286,
-              "end": 17.821,
-              "text": "Hira mağarasına çıkılan o tefekkür günlerinde bile Ali"
+              "start": 11.987,
+              "end": 15.884,
+              "text": "Hira’nın sessiz tepelerine çıkılan o tefekkür günlerinde"
             },
             {
-              "start": 17.828,
-              "end": 23.433,
-              "text": "Resulullah’ın gölgesi gibidir Ziya Şakir Hazreti Ali’nin ileride"
+              "start": 15.884,
+              "end": 18.459,
+              "text": "bile küçük Ali, onun yanı başındaydı."
             },
             {
-              "start": 23.283,
-              "end": 27.405,
-              "text": "sahip olacağı eşsiz hitabetin sarsılmaz adaletin ve derin"
+              "start": 18.459,
+              "end": 20.686,
+              "text": "Ziya Şakir’in de anlattığı gibi;"
             },
             {
-              "start": 27.255,
-              "end": 30.634,
-              "text": "irfanın tohumlarının işte bu nurlu çatı altında atıldığını"
+              "start": 20.686,
+              "end": 24.236,
+              "text": "Hazreti Ali’nin ileride dillere destan olacak ilmi,"
             },
             {
-              "start": 30.484,
-              "end": 31.268,
-              "text": "vurgular"
+              "start": 24.236,
+              "end": 26.88,
+              "text": "adaleti ve güzel sözleri işte bu nurlu"
+            },
+            {
+              "start": 26.88,
+              "end": 28.759,
+              "text": "çatı altında filizlenmişti."
             }
           ],
           "videoFiles": [
@@ -374,53 +409,68 @@
           "subtitleYear": "610 Yılı — İslam'ın İlk Günleri",
           "quote": "“Hatice’den sonra iman eden ilk yürek, henüz on yaşındaki Ali idi.”",
           "quoteSource": "Ziya Şakir — Hazreti Ali",
-          "narration": "Altmış yıllık bekleyişin ardından Hira’dan ilk vahiy nuru iner. Hazreti Hatice’nin hemen ardından bu ilahi davete şahit olan kişi, henüz on yaşındaki Ali’dir. Bir akşam Peygamber Efendimiz ile Hazreti Hatice’nin namaz kıldığını görünce hayretle sorar: Bu nedir? Resulullah ona tek olan Allah’ı ve vahyi anlatır. Küçük Ali hiç tereddüt etmeden, babama danışayım bile demeden o gece şehadet getirir ve İslam’a giren ilk çocuk olur.",
+          "narration": "Nihayet beklenen an geldi ve Hira’dan ilk vahiy nuru doğdu. Hazreti Hatîce’nin hemen ardından bu ilahi çağrıya şahit olan ilk kişi, henüz on yaşındaki Ali oldu. Bir akşam Efendimiz ile Hazreti Hatîce’yi namaz kılarken görünce hayretle sordu: Bu nedir? Resûlullah ona bir olan Allah’ı ve gelen vahyi anlattı. Küçük Ali bir an bile duraksamadı; babama danışayım bile demeden o gece iman etti ve İslam’a giren ilk çocuk oldu.",
           "videoPrompt": "Photorealistic live-action night interior scene lit by flickering oil lamps. A young boy standing quietly near stone arches watching prayer shadows on the wall with deep awe and reverence, warm amber light on his face in profile, realistic subtle breathing and gentle hand movement, serene spiritual atmosphere.",
           "videoFile": "videos/ch01_s06.mp4",
           "audioFile": "audio/ch01_s06.mp3",
-          "durationSec": 35.272,
+          "durationSec": 32.398,
           "leadPad": 1.2,
           "tailPad": 1.0,
           "subtitles": [
             {
-              "start": 1.302,
-              "end": 5.15,
-              "text": "Altmış yıllık bekleyişin ardından Hira’dan ilk vahiy nuru"
+              "start": 1.2,
+              "end": 4.205,
+              "text": "Nihayet beklenen an geldi ve Hira’dan ilk"
             },
             {
-              "start": 5.0,
-              "end": 10.1,
-              "text": "iner Hazreti Hatice’nin hemen ardından bu ilahi davete"
+              "start": 4.205,
+              "end": 5.451,
+              "text": "vahiy nuru doğdu."
             },
             {
-              "start": 9.95,
-              "end": 14.397,
-              "text": "şahit olan kişi henüz on yaşındaki Ali’dir Bir"
+              "start": 5.451,
+              "end": 9.116,
+              "text": "Hazreti Hatîce’nin hemen ardından bu ilahi çağrıya"
             },
             {
-              "start": 14.403,
-              "end": 18.277,
-              "text": "akşam Peygamber Efendimiz ile Hazreti Hatice’nin namaz kıldığını"
+              "start": 9.116,
+              "end": 11.974,
+              "text": "şahit olan ilk kişi, henüz on yaşındaki"
             },
             {
-              "start": 18.127,
-              "end": 22.899,
-              "text": "görünce hayretle sorar Bu nedir Resulullah ona tek"
+              "start": 11.974,
+              "end": 14.979,
+              "text": "Ali oldu. Bir akşam Efendimiz ile Hazreti"
             },
             {
-              "start": 22.749,
-              "end": 26.871,
-              "text": "olan Allah’ı ve vahyi anlatır Küçük Ali hiç"
+              "start": 14.979,
+              "end": 18.498,
+              "text": "Hatîce’yi namaz kılarken görünce hayretle sordu:"
             },
             {
-              "start": 26.721,
-              "end": 30.256,
-              "text": "tereddüt etmeden babama danışayım bile demeden o gece"
+              "start": 18.498,
+              "end": 21.503,
+              "text": "Bu nedir? Resûlullah ona bir olan Allah’ı"
             },
             {
-              "start": 30.106,
-              "end": 33.173,
-              "text": "şehadet getirir ve İslam’a giren ilk çocuk olur"
+              "start": 21.503,
+              "end": 23.188,
+              "text": "ve gelen vahyi anlattı."
+            },
+            {
+              "start": 23.188,
+              "end": 25.68,
+              "text": "Küçük Ali bir an bile duraksamadı;"
+            },
+            {
+              "start": 25.68,
+              "end": 28.686,
+              "text": "babama danışayım bile demeden o gece iman"
+            },
+            {
+              "start": 28.686,
+              "end": 31.398,
+              "text": "etti ve İslam’a giren ilk çocuk oldu."
             }
           ],
           "videoFiles": [
@@ -435,48 +485,73 @@
           "subtitleYear": "Mekke — Şi'b-i Ebi Talib Vadisi",
           "quote": "“Çocuk yaşında sırtladığı hakikat yükünü bir an bile bırakmadı.”",
           "quoteSource": "Ziya Şakir — Hazreti Ali",
-          "narration": "İlk yıllarda Müslümanlar ibadetlerini Mekke’nin tenhalarında gizlice yapmak zorundaydı. Bir gün Ebu Talib, oğlu Ali ile yeğeni Muhammed’i vadide namaz kılarken görür. Ne yaptıklarını sorduğunda aldığı cevap onu derinden etkiler. Ebu Talib kendi eski inancından ayrılmasa da oğluna dönüp şöyle der: Amcanın oğlu seni ancak hayra çağırır, onun yanından sakın ayrılma.",
+          "narration": "İlk yıllarda Müslümanlar ibadetlerini Mekke’nin tenha vadilerinde gizlice yapardı. Bir gün Ebû Tâlib, oğlu Ali ile yeğeni Muhammed’i namaz kılarken gördü ve hayretle ne yaptıklarını sordu. Resûlullah ona, bunun bir olan Allah’ın emrettiği İslam ibadeti olduğunu anlattı; küçük Ali de bu yola iman ettiğini açıkça söyledi. Bu içten cevap Ebû Tâlib’in yüreğine dokundu. Kendi yolundan dönmese de oğluna dönüp şöyle dedi: Amcanın oğlu seni yalnızca hayra ve doğruluğa çağırır; onun yanından sakın ayrılma.",
           "videoPrompt": "Photorealistic live-action wide shot of a quiet rocky desert valley outside Mecca in early morning light. Two figures seen from afar praying peacefully on a woven mat while an elder man in dark cloak watches respectfully from a ridge, realistic desert wind, soft golden sunbeams, authentic 7th-century Arabian landscape.",
           "videoFile": "videos/ch01_s07.mp4",
           "audioFile": "audio/ch01_s07.mp3",
-          "durationSec": 29.848,
+          "durationSec": 37.282,
           "leadPad": 1.2,
           "tailPad": 1.0,
           "subtitles": [
             {
-              "start": 1.302,
-              "end": 5.658,
-              "text": "İlk yıllarda Müslümanlar ibadetlerini Mekke’nin tenhalarında gizlice"
+              "start": 1.2,
+              "end": 5.844,
+              "text": "İlk yıllarda Müslümanlar ibadetlerini Mekke’nin tenha vadilerinde"
             },
             {
-              "start": 5.508,
-              "end": 10.152,
-              "text": "yapmak zorundaydı Bir gün Ebu Talib oğlu Ali"
+              "start": 5.844,
+              "end": 8.702,
+              "text": "gizlice yapardı. Bir gün Ebû Tâlib, oğlu"
             },
             {
-              "start": 10.002,
-              "end": 14.436,
-              "text": "ile yeğeni Muhammed’i vadide namaz kılarken görür Ne"
+              "start": 8.702,
+              "end": 11.989,
+              "text": "Ali ile yeğeni Muhammed’i namaz kılarken gördü"
             },
             {
-              "start": 14.546,
-              "end": 19.683,
-              "text": "yaptıklarını sorduğunda aldığı cevap onu derinden etkiler Ebu"
+              "start": 11.989,
+              "end": 14.418,
+              "text": "ve hayretle ne yaptıklarını sordu."
             },
             {
-              "start": 19.585,
-              "end": 22.886,
-              "text": "Talib kendi eski inancından ayrılmasa da oğluna dönüp"
+              "start": 14.418,
+              "end": 17.92,
+              "text": "Resûlullah ona, bunun bir olan Allah’ın emrettiği"
             },
             {
-              "start": 22.736,
-              "end": 25.972,
-              "text": "şöyle der Amcanın oğlu seni ancak hayra çağırır"
+              "start": 17.92,
+              "end": 20.135,
+              "text": "İslam ibadeti olduğunu anlattı;"
             },
             {
-              "start": 26.005,
-              "end": 27.895,
-              "text": "onun yanından sakın ayrılma"
+              "start": 20.135,
+              "end": 22.564,
+              "text": "küçük Ali de bu yola iman ettiğini"
+            },
+            {
+              "start": 22.564,
+              "end": 25.636,
+              "text": "açıkça söyledi. Bu içten cevap Ebû Tâlib’in"
+            },
+            {
+              "start": 25.636,
+              "end": 29.209,
+              "text": "yüreğine dokundu. Kendi yolundan dönmese de oğluna"
+            },
+            {
+              "start": 29.209,
+              "end": 30.423,
+              "text": "dönüp şöyle dedi:"
+            },
+            {
+              "start": 30.423,
+              "end": 33.639,
+              "text": "Amcanın oğlu seni yalnızca hayra ve doğruluğa"
+            },
+            {
+              "start": 33.639,
+              "end": 36.282,
+              "text": "çağırır; onun yanından sakın ayrılma."
             }
           ],
           "videoFiles": [
@@ -491,53 +566,68 @@
           "subtitleYear": "Mekke — Haşimoğulları Toplantısı",
           "quote": "“Ya Resulallah, yaşım küçük olsa da senin vezirin ve yardımcın benim!”",
           "quoteSource": "Hz. Ali — Ziya Şakir'in Anlatımıyla",
-          "narration": "Vahyin üzerinden üç yıl geçip yakın akrabayı uyarma emri geldiğinde, Resulullah Haşimoğullarının ileri gelenlerini yemeğe davet eder. Kırk kişilik mecliste herkes suskunluğa bürünür; kimse bu ağır daveti omuzlamaya cesaret edemez. İşte o an meclisin en küçüğü olan on üç yaşındaki Ali ayağa fırlar. Gözlerinde şimşekler çakarak haykırır: Ey Allah’ın Resulü! Boyum kısa, yaşım küçük olsa da ben senin yardımcınım!",
+          "narration": "Vahyin üzerinden üç yıl geçmişti. Resûlullah, Haşimoğullarının ileri gelenlerini evinde bir yemeğe davet etti. Kırk kişilik mecliste herkes derin bir sessizliğe gömüldü; kimse bu ağır yükü omuzlamaya cesaret edemedi. İşte o an meclisin en genci, henüz on üç yaşındaki nur yüzlü Ali ayağa kalktı. Gözleri imanla parlayarak seslendi: Ey Allah’ın Resûlü! Yaşım küçük olsa da senin yardımcın ve kardeşin benim!",
           "videoPrompt": "Photorealistic live-action cinematic medium shot inside a dimly lit 7th-century Arabian gathering room at night. Bearded tribal elders seated on carpets looking stunned as a young teenage boy seen from behind stands up boldly, flickering torchlight casting dynamic shadows, natural realistic hand gestures and posture, dramatic historical tension.",
           "videoFile": "videos/ch01_s08.mp4",
           "audioFile": "audio/ch01_s08.mp3",
-          "durationSec": 34.744,
+          "durationSec": 31.431,
           "leadPad": 1.2,
           "tailPad": 1.0,
           "subtitles": [
             {
-              "start": 1.302,
-              "end": 4.89,
-              "text": "Vahyin üzerinden üç yıl geçip yakın akrabayı uyarma"
+              "start": 1.2,
+              "end": 3.636,
+              "text": "Vahyin üzerinden üç yıl geçmişti."
             },
             {
-              "start": 4.753,
-              "end": 8.9,
-              "text": "emri geldiğinde Resulullah Haşimoğullarının ileri gelenlerini yemeğe"
+              "start": 3.636,
+              "end": 8.36,
+              "text": "Resûlullah, Haşimoğullarının ileri gelenlerini evinde bir yemeğe"
             },
             {
-              "start": 8.75,
-              "end": 13.811,
-              "text": "davet eder Kırk kişilik mecliste herkes suskunluğa bürünür"
+              "start": 8.36,
+              "end": 11.756,
+              "text": "davet etti. Kırk kişilik mecliste herkes derin"
             },
             {
-              "start": 13.882,
-              "end": 18.72,
-              "text": "kimse bu ağır daveti omuzlamaya cesaret edemez İşte"
+              "start": 11.756,
+              "end": 13.453,
+              "text": "bir sessizliğe gömüldü;"
             },
             {
-              "start": 18.661,
-              "end": 21.129,
-              "text": "o an meclisin en küçüğü olan on üç"
+              "start": 13.453,
+              "end": 16.849,
+              "text": "kimse bu ağır yükü omuzlamaya cesaret edemedi."
             },
             {
-              "start": 20.992,
-              "end": 26.48,
-              "text": "yaşındaki Ali ayağa fırlar Gözlerinde şimşekler çakarak haykırır"
+              "start": 16.849,
+              "end": 19.359,
+              "text": "İşte o an meclisin en genci, henüz"
             },
             {
-              "start": 26.552,
-              "end": 31.259,
-              "text": "Ey Allah’ın Resulü Boyum kısa yaşım küçük olsa"
+              "start": 19.359,
+              "end": 21.942,
+              "text": "on üç yaşındaki nur yüzlü Ali ayağa"
             },
             {
-              "start": 31.109,
-              "end": 32.791,
-              "text": "da ben senin yardımcınım"
+              "start": 21.942,
+              "end": 25.116,
+              "text": "kalktı. Gözleri imanla parlayarak seslendi:"
+            },
+            {
+              "start": 25.116,
+              "end": 26.519,
+              "text": "Ey Allah’ın Resûlü!"
+            },
+            {
+              "start": 26.519,
+              "end": 29.324,
+              "text": "Yaşım küçük olsa da senin yardımcın ve"
+            },
+            {
+              "start": 29.324,
+              "end": 30.431,
+              "text": "kardeşin benim!"
             }
           ],
           "videoFiles": [
@@ -552,53 +642,58 @@
           "subtitleYear": "616-619 — Ebu Talib Mahallesi Kuşatması",
           "quote": "“Üç yıl boyunca açlıkla sınandılar ama bir adım geri atmadılar.”",
           "quoteSource": "Ziya Şakir — Hazreti Ali",
-          "narration": "Mekke müşrikleri Müslümanlara ve onları koruyan Haşimoğullarına karşı acımasız bir boykot başlatır. Üç yıl boyunca Ebu Talib mahallesine ne yiyecek girer ne de ticaret izni verilir. Genç Ali, gecenin karanlığında gizlice dışarı çıkıp bulduğu azıkları mahsur kalanlara taşır; hem Resulullah’ın muhafızlığını yapar hem de yaşlıların ve çocukların imdadına koşar. Zorluklar genç Ali’yi yıldırmaz, aksine onu çelik gibi döverek geleceğin büyük kahramanına dönüştürür.",
+          "narration": "Mekke müşrikleri Müslümanlara karşı üç yıl süren acımasız bir boykot başlattı. Mahalleye ne yiyecek giriyor ne de su veriliyordu. Genç Ali, o karanlık günlerde bile yılgınlığa düşmedi. Ay ışığının aydınlattığı gecelerde bulabildiği azıkları mahsur kalan yaşlılara ve çocuklara taşıdı. Zorluklar onu yıldırmadı; aksine, o nur yüzlü genci çelik gibi yoğurup yarının büyük kahramanına hazırladı.",
           "videoPrompt": "Photorealistic live-action night scene in a narrow dusty stone alley of ancient Mecca. A young man in dark hooded cloak carrying a burlap sack quietly along moonlit mud-brick walls, realistic cautious footsteps, subtle wind moving his cloak, tense moonlight shadows, lifelike human motion.",
           "videoFile": "videos/ch01_s09.mp4",
           "audioFile": "audio/ch01_s09.mp3",
-          "durationSec": 34.96,
+          "durationSec": 28.793,
           "leadPad": 1.2,
           "tailPad": 1.0,
           "subtitles": [
             {
-              "start": 1.302,
-              "end": 5.671,
-              "text": "Mekke müşrikleri Müslümanlara ve onları koruyan Haşimoğullarına karşı"
+              "start": 1.2,
+              "end": 4.524,
+              "text": "Mekke müşrikleri Müslümanlara karşı üç yıl süren"
             },
             {
-              "start": 5.521,
-              "end": 10.061,
-              "text": "acımasız bir boykot başlatır Üç yıl boyunca Ebu"
+              "start": 4.524,
+              "end": 6.532,
+              "text": "acımasız bir boykot başlattı."
             },
             {
-              "start": 9.911,
-              "end": 12.991,
-              "text": "Talib mahallesine ne yiyecek girer ne de ticaret"
+              "start": 6.532,
+              "end": 9.095,
+              "text": "Mahalleye ne yiyecek giriyor ne de su"
             },
             {
-              "start": 12.88,
-              "end": 17.899,
-              "text": "izni verilir Genç Ali gecenin karanlığında gizlice dışarı"
+              "start": 9.095,
+              "end": 12.35,
+              "text": "veriliyordu. Genç Ali, o karanlık günlerde bile"
             },
             {
-              "start": 17.749,
-              "end": 21.623,
-              "text": "çıkıp bulduğu azıkları mahsur kalanlara taşır hem Resulullah’ın"
+              "start": 12.35,
+              "end": 16.92,
+              "text": "yılgınlığa düşmedi. Ay ışığının aydınlattığı gecelerde bulabildiği"
             },
             {
-              "start": 21.473,
-              "end": 24.983,
-              "text": "muhafızlığını yapar hem de yaşlıların ve çocukların imdadına"
+              "start": 16.92,
+              "end": 20.521,
+              "text": "azıkları mahsur kalan yaşlılara ve çocuklara taşıdı."
             },
             {
-              "start": 24.833,
-              "end": 30.191,
-              "text": "koşar Zorluklar genç Ali’yi yıldırmaz aksine onu çelik"
+              "start": 20.521,
+              "end": 22.252,
+              "text": "Zorluklar onu yıldırmadı;"
             },
             {
-              "start": 30.041,
-              "end": 32.986,
-              "text": "gibi döverek geleceğin büyük kahramanına dönüştürür"
+              "start": 22.252,
+              "end": 24.746,
+              "text": "aksine, o nur yüzlü genci çelik gibi"
+            },
+            {
+              "start": 24.746,
+              "end": 27.793,
+              "text": "yoğurup yarının büyük kahramanına hazırladı."
             }
           ],
           "videoFiles": [
@@ -613,48 +708,53 @@
           "subtitleYear": "619 Yılı — Yeni Bir Dönemin Eşiğinde",
           "quote": "“Dünya bir yana, Resulullah’ın yolu bir yana.”",
           "quoteSource": "Ziya Şakir — Hazreti Ali",
-          "narration": "Boykotun hemen ardından önce müminlerin annesi Hazreti Hatice, ardından da koruyucu çınar Ebu Talib hayata veda eder. Hem babasını hem de annesi bildiği Hatice’yi kaybeden genç Ali, artık yirmili yaşlarının eşiğindedir. Mekke’de tehlike her geçen gün büyürken, o bütün varlığıyla Peygamber Efendimizin yanında dimdik durur. Çok yakında, ölümün bile gölgeleyemeyeceği o büyük fedakârlık gecesi gelecektir.",
+          "narration": "Boykotun hemen ardından önce Hazreti Hatîce, ardından da koruyucu çınar Ebû Tâlib hayata veda etti. Hem babasını hem de annesi bildiği Hatîce’yi kaybeden genç Ali, artık yirmili yaşlarının eşiğindeydi. Mekke’de tehlike her gün biraz daha büyürken, o bütün varlığıyla Resûlullah’ın yanında dimdik durdu. Çok yakında, ölümün bile gölgeleyemeyeceği o büyük hicret gecesi gelecekti.",
           "videoPrompt": "Photorealistic live-action wide shot at twilight overlooking Mecca's desert hills. A young man in flowing dark robe seen from behind standing motionless on a rocky overlook as warm dusk fades into deep blue night, wind gently billowing his cloak, stars beginning to appear, solemn cinematic atmosphere, 35mm film.",
           "videoFile": "videos/ch01_s10.mp4",
           "audioFile": "audio/ch01_s10.mp3",
-          "durationSec": 32.872,
+          "durationSec": 29.471,
           "leadPad": 1.2,
           "tailPad": 1.6,
           "subtitles": [
             {
-              "start": 1.302,
-              "end": 5.684,
-              "text": "Boykotun hemen ardından önce müminlerin annesi Hazreti Hatice"
+              "start": 1.2,
+              "end": 5.01,
+              "text": "Boykotun hemen ardından önce Hazreti Hatîce, ardından"
             },
             {
-              "start": 5.729,
-              "end": 8.718,
-              "text": "ardından da koruyucu çınar Ebu Talib hayata veda"
+              "start": 5.01,
+              "end": 7.814,
+              "text": "da koruyucu çınar Ebû Tâlib hayata veda"
             },
             {
-              "start": 8.568,
-              "end": 13.134,
-              "text": "eder Hem babasını hem de annesi bildiği Hatice’yi"
+              "start": 7.814,
+              "end": 10.689,
+              "text": "etti. Hem babasını hem de annesi bildiği"
             },
             {
-              "start": 12.984,
-              "end": 18.446,
-              "text": "kaybeden genç Ali artık yirmili yaşlarının eşiğindedir Mekke’de"
+              "start": 10.689,
+              "end": 14.5,
+              "text": "Hatîce’yi kaybeden genç Ali, artık yirmili yaşlarının"
             },
             {
-              "start": 18.296,
-              "end": 21.48,
-              "text": "tehlike her geçen gün büyürken o bütün varlığıyla"
+              "start": 14.5,
+              "end": 17.95,
+              "text": "eşiğindeydi. Mekke’de tehlike her gün biraz daha"
             },
             {
-              "start": 21.356,
-              "end": 26.532,
-              "text": "Peygamber Efendimizin yanında dimdik durur Çok yakında ölümün"
+              "start": 17.95,
+              "end": 22.048,
+              "text": "büyürken, o bütün varlığıyla Resûlullah’ın yanında dimdik"
             },
             {
-              "start": 26.382,
-              "end": 30.304,
-              "text": "bile gölgeleyemeyeceği o büyük fedakârlık gecesi gelecektir"
+              "start": 22.048,
+              "end": 25.714,
+              "text": "durdu. Çok yakında, ölümün bile gölgeleyemeyeceği o"
+            },
+            {
+              "start": 25.714,
+              "end": 27.871,
+              "text": "büyük hicret gecesi gelecekti."
             }
           ],
           "videoFiles": [
