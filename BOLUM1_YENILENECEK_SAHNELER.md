@@ -59,13 +59,27 @@ Photorealistic 35mm cinema medium shot at the sunlit stone courtyard doorway of 
 
 ---
 
-## Sahne 5–7 (`ch01_s05`, `ch01_s06`, `ch01_s07`) — Çocukluk Devamlılığı
+## Sahne 5–6 (`ch01_s05`, `ch01_s06`) — Çocukluk Devamlılığı
 👶 **Referans Görsel KULLAN:** `public/references/hz_ali_cocukluk_ref.jpg`
-*(Mevcut `s05`, `s06`, `s07` sahnelerinde de karakterin hep aynı çocuk olması için yenilemek istediklerinde `hz_ali_cocukluk_ref.jpg` yükleyip şu eklemeyi yapın:)*
+*(Mevcut `s05` ve `s06` sahnelerinde de karakterin hep aynı çocuk olması için `hz_ali_cocukluk_ref.jpg` yükleyip şu eklemeyi yapın:)*
 ```text
 Keep the exact same boy from the reference image (same radiant face, wrapped turban, simple linen robe, strictly authentic 7th-century Arabian period hair and clothing, NO modern haircuts).
 ```
-*(Özellikle `ch01_s07_b.mp4` için: Ebû Tâlib'in vadide namaz kılan yeğeni ve oğluyla konuşması ve onların cevap vermesi sahnesi olarak üretebilirsiniz.)*
+
+---
+
+## Sahne 7 (`ch01_s07`) — Gizli İbadet ve Ebû Tâlib'e Verilen Cevap
+### `ch01_s07_a.mp4` — Vadide Yetişkin Resûlullah ile Namaz Kılan Küçük Ali
+👶 **Referans Görsel KULLAN:** `public/references/hz_ali_cocukluk_ref.jpg`
+```text
+Photorealistic 35mm cinema wide shot in a quiet rocky desert valley outside Mecca in warm early morning sunlight. Only ONE young boy (the exact same 10-year-old boy from the reference image, same face, wrapped headscarf, simple linen tunic) is praying peacefully on a woven mat slightly behind a TALL ADULT 40-year-old Arab man (strictly seen ONLY from behind, wearing a traditional wrapped turban and long earth-toned cloak, face hidden). On a nearby rocky ridge, an elder bearded Arab patriarch (Abu Talib, 60s, traditional turban and dark cloak, NO modern haircut) watches them in quiet surprise. Authentic 7th-century Hijaz realism, 24fps.
+```
+
+### `ch01_s07_b.mp4` — Ebû Tâlib'in Sorusu ve Verilen İçten Cevap
+👶 **Referans Görsel KULLAN:** `public/references/hz_ali_cocukluk_ref.jpg`
+```text
+Photorealistic 35mm cinema medium shot in the sunlit rocky Meccan valley. The elder bearded patriarch (Abu Talib, traditional wrapped turban and wool cloak) stands gently speaking and asking a question to the tall adult Arab man (seen respectfully from behind/over-the-shoulder, face not shown) and the ONE exact same 10-year-old boy from the reference image standing beside him. The boy looks up with a radiant, sincere expression answering respectfully; Abu Talib nods warmly and places a supportive hand near the boy's shoulder. Authentic 7th-century period hair and clothing, 24fps.
+```
 
 ---
 
