@@ -108,5 +108,5 @@ Photorealistic 35mm cinema medium shot on a quiet moonlit stone street in ancien
 ## Sahne 10 (`ch01_s10`) — Hüzün Yılı ve Bir Ömürlük Sadakat
 🌟 **Referans Görsel KULLAN:** `public/references/hz_ali_genclik_nurlu.jpg`
 ```text
-Photorealistic 35mm cinema wide-to-medium shot at golden twilight on a rocky overlook above Mecca. The exact same radiant, noble-faced youth from the reference image (emerald-green turban, white inner robe, dark brown cloak) standing steadfastly with a calm, resolute expression looking out toward the horizon as warm amber sunset fades into peaceful twilight, gentle desert wind rippling his cloak, deeply inspiring cinematic atmosphere, 24fps.
+Photorealistic 35mm cinema wide-to-medium shot at golden twilight on a barren rocky desert ridge overlooking an untouched 7th-century Arabian valley (strictly NO modern buildings, NO skyscrapers, NO electric city lights, NO paved roads, only empty desert dunes and a tiny distant cluster of dark mud-brick huts). The exact same radiant, noble-faced youth from the reference image (emerald-green turban, white inner robe, dark brown cloak, unarmed with NO sword, NO bow, NO arrows) standing steadfastly with a calm, resolute expression looking out toward the empty desert horizon as warm amber sunset fades into peaceful twilight, gentle desert wind rippling his cloak, 24fps.
 ```
