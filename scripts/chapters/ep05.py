@@ -105,7 +105,7 @@ EPISODE = {
             "videoPrompt": (
                 "Photorealistic live-action medium shot inside the Muslim camp behind the trench. "
                 "Soldiers standing frozen in silence as a determined warrior (matching the reference character: noble dark-bearded Middle Eastern man wearing an emerald-green wrapped turban with a long green shawl draped over his left shoulder, dark brown outer tunic, and white inner robe) steps forward decisively, "
-                "a dignified robed figure (whose face is completely veiled in a radiant sun-like golden light (nur glow) with zero facial features visible) gently wrapping an emerald-green turban around his head, realistic cloth motion and solemn dignity."
+                "a dignified robed figure (represented strictly as a pure off-camera warm golden light beam with NO human body or face shown) gently wrapping an emerald-green turban around his head, realistic cloth motion and solemn dignity."
             ),
         },
         {

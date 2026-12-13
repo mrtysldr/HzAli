@@ -46,7 +46,7 @@ EPISODE = {
             ),
             "videoPrompt": (
                 "Photorealistic live-action medium shot inside a serene mud-brick courtyard in Medina. "
-                "A young man in clean simple robes seated respectfully with head bowed in front of a dignified robed figure (whose face is completely veiled in a radiant sun-like golden light (nur glow) with zero facial features visible), "
+                "A young man in clean simple robes seated respectfully with head bowed in front of a dignified robed figure (represented strictly as a pure off-camera warm golden light beam with NO human body or face shown), "
                 "soft afternoon shadows of palm leaves moving gently on the earthen floor, calm realistic human posture."
             ),
         },
@@ -128,7 +128,7 @@ EPISODE = {
             ),
             "videoPrompt": (
                 "Photorealistic live-action warm shot in a palm-shaded courtyard in Medina. "
-                "Two joyful young Arab children playing gently near woven mats while a dignified robed figure (whose face is completely veiled in a radiant sun-like golden light (nur glow) with zero facial features visible) watches tenderly from the side, "
+                "Two joyful young Arab children playing gently near woven mats while a dignified robed figure (represented strictly as a pure off-camera warm golden light beam with NO human body or face shown) watches tenderly from the side, "
                 "golden afternoon sunlight, realistic natural child movement and laughter, 35mm film."
             ),
         },
