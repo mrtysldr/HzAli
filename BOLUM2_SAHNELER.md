@@ -2,9 +2,9 @@
 
 > **Kesin Kurallar:**
 > 1. **Peygamber Efendimiz (s.a.v.):** ASLA insan bedeni, yüzü, eli, cübbesi veya sarığı olarak görünmez; yalnızca **saf altın nur/ışık huzmesi** veya kadraj dışı ışık kullanılır.
-> 2. **Hz. Ali Tutarlılığı:** Yetişkin Hz. Ali sahnelerinde `public/references/hz_ali_live_action_ref.jpg` yükleyin (`ch02_s06_a/b/c` zaten bu görselle hazır!).
->    - **Barış/sivil sahnelerde:** Prompt sonunda `Unarmed, no sword in hand.` bulunur.
->    - **Çatışma/savunma sahnesinde (`ch02_s05`):** Elinde **Zülfikar** bulunur.
+> 2. **Hz. Ali Tutarlılığı:**
+>    - **Barış/sivil/hicret sahnelerinde (🟢):** Hazırladığın **23 yaş referans görselini** yükleyin (`Unarmed, no sword in hand.` içerir).
+>    - **Şafak baskını savunmasında (`ch02_s05_b/c` — ⚔️):** `hz_ali_live_action_ref.jpg` (Zülfikar'lı) veya 23 yaş görselini yükleyin.
 > 3. **Dönem Gerçekçiliği:** 7. yüzyıl Hicaz dönemi; modern saç tıraşı, modern bina ve elektrik ışığı kesinlikle yok. Her klip için **+ Yeni Sohbet** açın.
 
 ---
@@ -32,13 +32,13 @@ Photorealistic 35mm cinema wide atmospheric night shot of empty, narrow mud-bric
 
 ## Sahne 2 (`ch02_s02`) — İlahi Haber ve Son Hazırlık
 ### `ch02_s02_a.mp4` — Evin İçinde Yalnız Hz. Ali ve Yeşil Hırka
-🟢 **Referans Görsel KULLAN (Kılıçsız):** `public/references/hz_ali_live_action_ref.jpg`
+🟢 **Referans Görsel KULLAN (23 Yaş, Kılıçsız):** Hazırladığın **23 yaş referans görselini** yükle.
 ```text
 Photorealistic 35mm cinema medium shot inside a humble, quiet 7th-century mud-brick room in Mecca at night lit by a warm clay oil lamp. The exact same noble dark-bearded man from the reference image (emerald-green wrapped turban, dark brown tunic, white inner robe, strictly unarmed with NO sword in hand) sitting calmly beside a folded green wool cloak (burda) on a woven floor bed, looking up attentively toward a pure, warm golden light beam streaming from off-camera on the right (strictly NO second human figure, NO man, NO robe in the light). Peaceful spiritual stillness, 24fps.
 ```
 
 ### `ch02_s02_b.mp4` — İlahi Nura Kulak Veren Sarsılmaz İtaat
-🟢 **Referans Görsel KULLAN (Kılıçsız):** `public/references/hz_ali_live_action_ref.jpg`
+🟢 **Referans Görsel KULLAN (23 Yaş, Kılıçsız):** Hazırladığın **23 yaş referans görselini** yükle.
 ```text
 Photorealistic 35mm cinema close-to-medium shot inside the quiet lamp-lit Meccan room at night. The exact same noble dark-bearded man from the reference image (emerald-green turban, white inner robe, dark brown tunic, unarmed, NO sword) listening with deep reverence and calm resolve as warm golden divine light from off-camera illuminates his face, nodding gently in wholehearted acceptance. Authentic 7th-century stone and mud-brick textures, 24fps.
 ```
@@ -53,13 +53,13 @@ Photorealistic 35mm cinema close-up shot on a low wooden table lit by a single f
 
 ## Sahne 3 (`ch02_s03`) — Ölüm Döşeğinde Huzurlu Uyku
 ### `ch02_s03_a.mp4` — Şükür Secdesine Kapanan Genç Ali
-🟢 **Referans Görsel KULLAN (Kılıçsız):** `public/references/hz_ali_live_action_ref.jpg`
+🟢 **Referans Görsel KULLAN (23 Yaş, Kılıçsız):** Hazırladığın **23 yaş referans görselini** yükle.
 ```text
 Photorealistic 35mm cinema medium shot inside the dimly lit 7th-century Meccan room at night. The exact same noble dark-bearded man from the reference image (emerald-green turban, white inner robe, dark brown tunic, unarmed, NO sword) bowing down humbly in grateful prostration (sujood) on a woven palm prayer mat beside the floor bed, bathed in soft moonlight and warm oil-lamp glow. Deep spiritual serenity, 24fps.
 ```
 
 ### `ch02_s03_b.mp4` — Yeşil Hırkaya Bürünüp Yatağa Uzanış
-🟢 **Referans Görsel KULLAN (Kılıçsız):** `public/references/hz_ali_live_action_ref.jpg`
+🟢 **Referans Görsel KULLAN (23 Yaş, Kılıçsız):** Hazırladığın **23 yaş referans görselini** yükle.
 ```text
 Photorealistic 35mm cinema medium shot in the quiet moonlit Meccan bedroom. The exact same noble dark-bearded man from the reference image (unarmed, NO sword) lying down calmly on the simple woven floor bed and pulling a dark green woven wool cloak over himself peacefully, resting his head calmly on a leather cushion. Soft silver moonlight from a small high window, 24fps.
 ```
@@ -121,19 +121,19 @@ Photorealistic 35mm cinema over-the-shoulder medium shot from behind the stunned
 
 ## Sahne 7 (`ch02_s07`) — Üç Gün Boyunca Emanetlerin Teslimi
 ### `ch02_s07_a.mp4` — Mekke Çarşısında Emanetleri Dağıtan Hz. Ali
-🟢 **Referans Görsel KULLAN (Kılıçsız):** `public/references/hz_ali_live_action_ref.jpg`
+🟢 **Referans Görsel KULLAN (23 Yaş, Kılıçsız):** Hazırladığın **23 yaş referans görselini** yükle.
 ```text
 Photorealistic 35mm cinema medium-wide shot in a sunlit 7th-century Meccan stone bazaar. The exact same noble dark-bearded man from the reference image (emerald-green wrapped turban, dark brown tunic, white inner robe, strictly unarmed with NO sword in hand) walking calmly among stone market stalls carrying a woven leather satchel, handing a sealed leather coin pouch back to a surprised Meccan merchant. Authentic 7th-century market background, warm sunlight, 24fps.
 ```
 
 ### `ch02_s07_b.mp4` — Müşriklerin Bile Emanetlerini Teslim Alırkenki Şaşkınlığı
-🟢 **Referans Görsel KULLAN (Kılıçsız):** `public/references/hz_ali_live_action_ref.jpg`
+🟢 **Referans Görsel KULLAN (23 Yaş, Kılıçsız):** Hazırladığın **23 yaş referans görselini** yükle.
 ```text
 Photorealistic 35mm cinema medium shot at a stone stall in ancient Mecca. A bearded Meccan trader in traditional headcloth looking in genuine astonishment and quiet respect as the exact same noble man from the reference image (emerald-green turban, white-and-brown robes, unarmed, NO sword) places a tied parchment scroll and small pouch gently into the merchant's open hands, speaking calmly and turning to leave. Realistic facial expressions, 24fps.
 ```
 
 ### `ch02_s07_c.mp4` — Görevini Tamamlamanın Huzuruyla Ayrılış
-🟢 **Referans Görsel KULLAN (Kılıçsız):** `public/references/hz_ali_live_action_ref.jpg`
+🟢 **Referans Görsel KULLAN (23 Yaş, Kılıçsız):** Hazırladığın **23 yaş referans görselini** yükle.
 ```text
 Photorealistic 35mm cinema three-quarter back-angle tracking shot of the exact same man from the reference image (emerald-green turban with draped green shawl, dark brown tunic, unarmed, NO sword) walking calmly away through the sunlit stone alley of Mecca after returning all trusts, bystanders watching him in silent admiration. Warm afternoon sunbeams, 24fps.
 ```
@@ -142,19 +142,19 @@ Photorealistic 35mm cinema three-quarter back-angle tracking shot of the exact s
 
 ## Sahne 8 (`ch02_s08`) — Gece Yürüyüşü ve Yalnız Yolculuk
 ### `ch02_s08_a.mp4` — Gece Karanlığında Mekke'den Gizlice Çıkış
-🟢 **Referans Görsel KULLAN (Kılıçsız):** `public/references/hz_ali_live_action_ref.jpg`
+🟢 **Referans Görsel KULLAN (23 Yaş, Kılıçsız):** Hazırladığın **23 yaş referans görselini** yükle.
 ```text
 Photorealistic 35mm cinema wide night shot at the rocky outskirts of 7th-century Mecca under bright starlight and a crescent moon. The exact same man from the reference image (emerald-green turban, dark brown cloak, white inner robe, unarmed, NO sword) leading his modestly veiled elderly mother (Fatima bint Asad, loose dark robes) and two frail travelers quietly along a stony desert trail away from the city. Authentic night desert atmosphere, 24fps.
 ```
 
 ### `ch02_s08_b.mp4` — Gündüz Kayaların Gölgesinde Saklanış
-🟢 **Referans Görsel KULLAN (Kılıçsız):** `public/references/hz_ali_live_action_ref.jpg`
+🟢 **Referans Görsel KULLAN (23 Yaş, Kılıçsız):** Hazırladığın **23 yaş referans görselini** yükle.
 ```text
 Photorealistic 35mm cinema medium shot under the deep shade of large desert boulders under harsh midday sun. The exact same weary dark-bearded man from the reference image (dusty emerald-green turban and brown cloak, unarmed, NO sword) resting quietly against the cool rock, sharing a small sip of water from a leather waterskin with his elderly mother while keeping watch toward the sunlit desert valley. Realistic sweat, dust, and tired breathing, 24fps.
 ```
 
 ### `ch02_s08_c.mp4` — Yıldızlar Altında Kızgın Taşlarda Yalınayak Yürüyüş
-🟢 **Referans Görsel KULLAN (Kılıçsız):** `public/references/hz_ali_live_action_ref.jpg`
+🟢 **Referans Görsel KULLAN (23 Yaş, Kılıçsız):** Hazırladığın **23 yaş referans görselini** yükle.
 ```text
 Photorealistic 35mm cinema low-angle wide tracking shot on a barren rocky desert plateau under silver moonlight. The exact same resolute man from the reference image (dusty emerald-green turban and dark brown cloak, unarmed, NO sword) walking steadily barefoot across sharp desert stones, exhausted yet unwavering, his cloak billowing gently in the cool night wind as he presses toward Medina. 24fps.
 ```
@@ -163,13 +163,13 @@ Photorealistic 35mm cinema low-angle wide tracking shot on a barren rocky desert
 
 ## Sahne 9 (`ch02_s09`) — Kuba'da Kanayan Ayaklar ve Kavuşma
 ### `ch02_s09_a.mp4` — Kuba Hurmalıklarına Topallayarak Varış
-🟢 **Referans Görsel KULLAN (Kılıçsız):** `public/references/hz_ali_live_action_ref.jpg`
+🟢 **Referans Görsel KULLAN (23 Yaş, Kılıçsız):** Hazırladığın **23 yaş referans görselini** yükle.
 ```text
 Photorealistic 35mm cinema wide shot entering the sunlit palm-grove oasis of Quba near Medina at golden morning. The exact same weary, dusty man from the reference image (emerald-green turban, dusty brown-and-white robes, unarmed, NO sword) limping slowly and painfully along the sandy village path beneath tall date palms, exhausted from the long desert march. Warm morning light filtering through palm fronds, 24fps.
 ```
 
 ### `ch02_s09_b.mp4` — İlahi Nur Huzmesiyle Kavuşma Anı
-🟢 **Referans Görsel KULLAN (Kılıçsız):** `public/references/hz_ali_live_action_ref.jpg`
+🟢 **Referans Görsel KULLAN (23 Yaş, Kılıçsız):** Hazırladığın **23 yaş referans görselini** yükle.
 ```text
 Photorealistic 35mm cinema medium emotional shot in the sunlit Quba oasis courtyard. The exact same exhausted, dusty man from the reference image (emerald-green turban, white-and-brown robes, unarmed, NO sword) stopping with tears of joy and deep relief in his eyes as a warm, pure, radiant sun-like golden light beam (divine nur glow from off-camera on the right, strictly NO human body, NO robed figure, NO face) bathes his weary face and shoulders in comforting golden warmth. Deeply moving spiritual reunion, 24fps.
 ```
@@ -190,13 +190,13 @@ Photorealistic 35mm cinema wide shot inside the newly built, humble palm-trunk c
 ```
 
 ### `ch02_s10_b.mp4` — Kenarda Tek Başına Bekleyen Mahzun Hz. Ali
-🟢 **Referans Görsel KULLAN (Kılıçsız):** `public/references/hz_ali_live_action_ref.jpg`
+🟢 **Referans Görsel KULLAN (23 Yaş, Kılıçsız):** Hazırladığın **23 yaş referans görselini** yükle.
 ```text
 Photorealistic 35mm cinema medium shot inside the sunlit palm-trunk mosque courtyard in Medina. While men embrace in brotherhood softly out of focus in the background, the exact same noble dark-bearded man from the reference image (emerald-green wrapped turban, brown tunic, white inner robe, unarmed, NO sword) stands alone near a palm-trunk pillar looking gently and wistfully toward a warm golden light beam off-camera, asking a quiet question with sincere eyes. 24fps.
 ```
 
 ### `ch02_s10_c.mp4` — "Sen Dünyada da Ahirette de Kardeşimsin!"
-🟢 **Referans Görsel KULLAN (Kılıçsız):** `public/references/hz_ali_live_action_ref.jpg`
+🟢 **Referans Görsel KULLAN (23 Yaş, Kılıçsız):** Hazırladığın **23 yaş referans görselini** yükle.
 ```text
 Photorealistic 35mm cinema close-to-medium inspiring shot inside the sunlit Medina mosque courtyard. The exact same noble man from the reference image (emerald-green turban, white-and-brown robes, unarmed, NO sword) bathed in a brilliant, warm sun-like golden light beam descending from off-camera on the right (strictly NO second human figure, NO robe, NO hand—only pure radiant golden light), his face lighting up with profound honor, gratitude, and a serene smile as companions nearby look on in reverence. 24fps.
 ```
