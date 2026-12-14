@@ -773,8 +773,8 @@
       "subtitle": "Mekke'den Medine'ye — Ölüm Döşeğinde İman Cesareti",
       "description": "Müşriklerin suikast planı, Hz. Ali'nin Resulullah'ın yatağına yatması, emanetleri teslim edişi ve Medine'ye yürüyüşü.",
       "nextEpisodeTitle": "3. Bölüm: Hz. Fatıma ile Evliliği ve Mütevazı Yuva",
-      "totalDurationSec": 316.82,
-      "totalFrames": 9505,
+      "totalDurationSec": 295.613,
+      "totalFrames": 8869,
       "scenes": [
         {
           "id": "ch02_s01",
@@ -782,48 +782,58 @@
           "subtitleYear": "Mekke, 622 — Suikast Planı",
           "quote": "“Her kabileden birer kılıç seçilecek, kan davası dağıtacaktı.”",
           "quoteSource": "Ziya Şakir — Hazreti Ali",
-          "narration": "Hicret öncesi Mekke’de hava barut gibidir. Müslümanların birer birer Medine’ye göç ettiğini gören Kureyş liderleri, Darünnedve’de toplanıp tarihin en karanlık kararını alırlar. Her kabileden seçilecek genç savaşçılar aynı anda Hazreti Muhammed’in evini basacak ve onu öldürecektir. Böylece Haşimoğulları bütün kabilelere karşı kan davası güdemeyecektir. Ziya Şakir’in anlatımıyla o gece Mekke’nin sokaklarına ölüm sessizliği çökmüştür.",
+          "narration": "Hicret öncesi Mekke’de hava barut gibiydi. Müslümanların birer birer Medine’ye göç ettiğini gören Kureyş liderleri, Dârünnedve’de toplanıp tarihin en karanlık kararını aldı. Her kabileden seçilecek genç savaşçılar, aynı gece Hazreti Muhammed’in evini basacak ve onu öldürecekti. Böylece Haşimoğulları bütün kabilelere karşı kan davası güdemeyecekti. Ziya Şakir’in anlattığı gibi, o gece Mekke’nin taş sokaklarına ağır bir ölüm sessizliği çökmüştü.",
           "videoPrompt": "Photorealistic live-action night interior of an ancient Arabian council hall lit by blazing torches. Bearded tribal leaders in dark cloaks leaning in conspiratorially around a stone table, tense facial expressions, flickering firelight, realistic hand gestures and shadows, historical epic drama.",
           "videoFile": "videos/ch02_s01.mp4",
           "audioFile": "audio/ch02_s01.mp3",
-          "durationSec": 35.596,
+          "durationSec": 33.011,
           "leadPad": 1.5,
           "tailPad": 1.0,
           "subtitles": [
             {
-              "start": 1.602,
-              "end": 7.028,
-              "text": "Hicret öncesi Mekke’de hava barut gibidir Müslümanların birer"
+              "start": 1.5,
+              "end": 4.419,
+              "text": "Hicret öncesi Mekke’de hava barut gibiydi."
             },
             {
-              "start": 6.878,
-              "end": 10.869,
-              "text": "birer Medine’ye göç ettiğini gören Kureyş liderleri Darünnedve’de"
+              "start": 4.419,
+              "end": 8.172,
+              "text": "Müslümanların birer birer Medine’ye göç ettiğini gören"
             },
             {
-              "start": 10.719,
-              "end": 15.921,
-              "text": "toplanıp tarihin en karanlık kararını alırlar Her kabileden"
+              "start": 8.172,
+              "end": 12.342,
+              "text": "Kureyş liderleri, Dârünnedve’de toplanıp tarihin en karanlık"
             },
             {
-              "start": 15.771,
-              "end": 19.58,
-              "text": "seçilecek genç savaşçılar aynı anda Hazreti Muhammed’in evini"
+              "start": 12.342,
+              "end": 16.165,
+              "text": "kararını aldı. Her kabileden seçilecek genç savaşçılar,"
             },
             {
-              "start": 19.43,
-              "end": 24.957,
-              "text": "basacak ve onu öldürecektir Böylece Haşimoğulları bütün kabilelere"
+              "start": 16.165,
+              "end": 19.362,
+              "text": "aynı gece Hazreti Muhammed’in evini basacak ve"
             },
             {
-              "start": 24.807,
-              "end": 30.4,
-              "text": "karşı kan davası güdemeyecektir Ziya Şakir’in anlatımıyla o"
+              "start": 19.362,
+              "end": 23.601,
+              "text": "onu öldürecekti. Böylece Haşimoğulları bütün kabilelere karşı"
             },
             {
-              "start": 30.25,
-              "end": 33.625,
-              "text": "gece Mekke’nin sokaklarına ölüm sessizliği çökmüştür"
+              "start": 23.601,
+              "end": 25.339,
+              "text": "kan davası güdemeyecekti."
+            },
+            {
+              "start": 25.339,
+              "end": 28.536,
+              "text": "Ziya Şakir’in anlattığı gibi, o gece Mekke’nin"
+            },
+            {
+              "start": 28.536,
+              "end": 32.011,
+              "text": "taş sokaklarına ağır bir ölüm sessizliği çökmüştü."
             }
           ],
           "videoFiles": [
@@ -838,48 +848,58 @@
           "subtitleYear": "Mekke — Resulullah'ın Hanesi",
           "quote": "“Ya Ali, bu gece benim yatağımda yatmaya razı mısın?”",
           "quoteSource": "Ziya Şakir — Hazreti Ali",
-          "narration": "Fakat göklerin Rabbi, kurulan tuzağı Resulullah’a bildirir ve hicret izni gelir. Peygamber Efendimiz, evin içinde yanında bulunan yirmi üç yaşındaki Hazreti Ali’ye döner. Dışarıda ölüm beklerken soracağı tek bir soru vardır: Bu gece benim yeşil hırkama bürünüp yatağımda yatar mısın? Ertesi gün ise Mekkelilerin bana bıraktığı emanetleri sahiplerine geri verir misin?",
+          "narration": "Fakat göklerin Rabbi, kurulan bu karanlık tuzağı Resûlullah’a bildirdi ve hicret izni geldi. O gece evin içinde, henüz yirmi üç yaşındaki Hazreti Ali vardı. Dışarıda ölüm pusuda beklerken, o mübarek ses Ali’ye döndü ve tek bir soru sordu: Bu gece benim yeşil hırkama bürünüp yatağımda yatar mısın? Yarın da Mekkelilerin bana bıraktığı emanetleri sahiplerine geri verir misin?",
           "videoPrompt": "Photorealistic live-action cinematic shot inside a quiet mud-brick home at night illuminated by a single oil lamp. A young man in simple tunic seen from a respectful side-back angle listening intently and nodding with calm resolve, warm golden lamp light, realistic subtle breathing and cloth texture, serene atmosphere.",
           "videoFile": "videos/ch02_s02.mp4",
           "audioFile": "audio/ch02_s02.mp3",
-          "durationSec": 29.68,
+          "durationSec": 27.669,
           "leadPad": 1.2,
           "tailPad": 1.0,
           "subtitles": [
             {
-              "start": 1.302,
-              "end": 5.41,
-              "text": "Fakat göklerin Rabbi kurulan tuzağı Resulullah’a bildirir ve"
+              "start": 1.2,
+              "end": 4.531,
+              "text": "Fakat göklerin Rabbi, kurulan bu karanlık tuzağı"
             },
             {
-              "start": 5.26,
-              "end": 10.426,
-              "text": "hicret izni gelir Peygamber Efendimiz evin içinde yanında"
+              "start": 4.531,
+              "end": 7.515,
+              "text": "Resûlullah’a bildirdi ve hicret izni geldi."
             },
             {
-              "start": 10.276,
-              "end": 15.1,
-              "text": "bulunan yirmi üç yaşındaki Hazreti Ali’ye döner Dışarıda"
+              "start": 7.515,
+              "end": 9.875,
+              "text": "O gece evin içinde, henüz yirmi üç"
             },
             {
-              "start": 14.95,
-              "end": 18.316,
-              "text": "ölüm beklerken soracağı tek bir soru vardır Bu"
+              "start": 9.875,
+              "end": 11.818,
+              "text": "yaşındaki Hazreti Ali vardı."
             },
             {
-              "start": 18.166,
-              "end": 21.337,
-              "text": "gece benim yeşil hırkama bürünüp yatağımda yatar mısın"
+              "start": 11.818,
+              "end": 14.941,
+              "text": "Dışarıda ölüm pusuda beklerken, o mübarek ses"
             },
             {
-              "start": 22.372,
-              "end": 26.649,
-              "text": "Ertesi gün ise Mekkelilerin bana bıraktığı emanetleri sahiplerine"
+              "start": 14.941,
+              "end": 17.37,
+              "text": "Ali’ye döndü ve tek bir soru sordu:"
             },
             {
-              "start": 26.499,
-              "end": 27.739,
-              "text": "geri verir misin"
+              "start": 17.37,
+              "end": 20.493,
+              "text": "Bu gece benim yeşil hırkama bürünüp yatağımda"
+            },
+            {
+              "start": 20.493,
+              "end": 23.893,
+              "text": "yatar mısın? Yarın da Mekkelilerin bana bıraktığı"
+            },
+            {
+              "start": 23.893,
+              "end": 26.669,
+              "text": "emanetleri sahiplerine geri verir misin?"
             }
           ],
           "videoFiles": [
@@ -894,48 +914,58 @@
           "subtitleYear": "Hicret Gecesi — Yeşil Hırka",
           "quote": "“Siz sağ salim kurtulacaksanız, benim canım yolunuza feda olsun.”",
           "quoteSource": "Hz. Ali — Ziya Şakir",
-          "narration": "Genç Ali bir saniye bile duraksamaz. Tek sorduğu şudur: Ya Resulallah, benim burada yatmamla siz selamete erecek misiniz? Evet cevabını alınca şükür secdesine kapanır ve Peygamber Efendimizin yeşil Hadrami hırkasını üzerine çekerek yatağa uzanır. Dışarıda onlarca keskin kılıç kapıyı gözetlerken, Ali tarihin en huzurlu uykusuna dalar. Çünkü o, sevdiği uğruna canını ortaya koymanın dinginliğini yaşamaktadır.",
+          "narration": "Genç Ali bir saniye bile duraksamadı. Yalnızca şunu sordu: Siz sağ salim kurtulacak mısınız? Evet cevabını alınca şükür secdesine kapandı ve o yeşil Hadramî hırkayı üzerine çekip yatağa uzandı. Dışarıda onlarca keskin kılıç kapıyı gözetlerken, Ali tarihin en huzurlu uykusuna daldı. Çünkü o, sevdiği uğruna canını ortaya koymanın eşsiz dinginliğini yaşıyordu.",
           "videoPrompt": "Photorealistic live-action close-to-medium shot in a dimly lit 7th-century bedroom. A figure lying peacefully on a woven floor bed covered in a dark green woven wool cloak, soft moonlight filtering through a high small window, calm steady breathing visible in chest movement, peaceful night realism.",
           "videoFile": "videos/ch02_s03.mp4",
           "audioFile": "audio/ch02_s03.mp3",
-          "durationSec": 34.024,
+          "durationSec": 28.009,
           "leadPad": 1.2,
           "tailPad": 1.0,
           "subtitles": [
             {
-              "start": 1.302,
-              "end": 5.855,
-              "text": "Genç Ali bir saniye bile duraksamaz Tek sorduğu"
+              "start": 1.2,
+              "end": 3.921,
+              "text": "Genç Ali bir saniye bile duraksamadı."
             },
             {
-              "start": 5.705,
-              "end": 9.696,
-              "text": "şudur Ya Resulallah benim burada yatmamla siz selamete"
+              "start": 3.921,
+              "end": 5.391,
+              "text": "Yalnızca şunu sordu:"
             },
             {
-              "start": 9.546,
-              "end": 14.788,
-              "text": "erecek misiniz Evet cevabını alınca şükür secdesine kapanır"
+              "start": 5.391,
+              "end": 7.818,
+              "text": "Siz sağ salim kurtulacak mısınız?"
             },
             {
-              "start": 14.872,
-              "end": 18.798,
-              "text": "ve Peygamber Efendimizin yeşil Hadrami hırkasını üzerine çekerek"
+              "start": 7.818,
+              "end": 11.274,
+              "text": "Evet cevabını alınca şükür secdesine kapandı ve"
             },
             {
-              "start": 18.661,
-              "end": 24.228,
-              "text": "yatağa uzanır Dışarıda onlarca keskin kılıç kapıyı gözetlerken"
+              "start": 11.274,
+              "end": 14.509,
+              "text": "o yeşil Hadramî hırkayı üzerine çekip yatağa"
             },
             {
-              "start": 24.247,
-              "end": 28.394,
-              "text": "Ali tarihin en huzurlu uykusuna dalar Çünkü o"
+              "start": 14.509,
+              "end": 18.7,
+              "text": "uzandı. Dışarıda onlarca keskin kılıç kapıyı gözetlerken,"
             },
             {
-              "start": 28.374,
-              "end": 32.036,
-              "text": "sevdiği uğruna canını ortaya koymanın dinginliğini yaşamaktadır"
+              "start": 18.7,
+              "end": 21.494,
+              "text": "Ali tarihin en huzurlu uykusuna daldı."
+            },
+            {
+              "start": 21.494,
+              "end": 24.877,
+              "text": "Çünkü o, sevdiği uğruna canını ortaya koymanın"
+            },
+            {
+              "start": 24.877,
+              "end": 27.009,
+              "text": "eşsiz dinginliğini yaşıyordu."
             }
           ],
           "videoFiles": [
@@ -950,48 +980,58 @@
           "subtitleYear": "Gece Yarısı — Mekke Sokakları",
           "quote": "“Kılıçlı adamların arasından yürüyüp geçti ama hiçbiri onu göremedi.”",
           "quoteSource": "Ziya Şakir — Hazreti Ali",
-          "narration": "Gece yarısına doğru Kureyş’in silahlı gençleri evin etrafını sarar. Kapı aralığından içeri baktıklarında yatakta yeşil hırkalı birinin uyuduğunu görür ve avlarının içeride olduğundan emin olurlar. Tam o sırada Resulullah, Yasin suresinin ayetlerini okuyarak kapıdan çıkar ve bekleyen suikastçıların arasından yürüyüp gider. Gözlerine gaflet perdesi inen müşrikler ise sabahı beklemektedir.",
+          "narration": "Gece yarısına doğru Kureyş’in silahlı adamları evin etrafını sardı. Kapı aralığından içeri baktıklarında yatakta yeşil hırkalı birinin uyuduğunu görüp avlarının içeride olduğundan emin oldular. Tam o anda evin içinden süzülen ilahi bir nur, kapıdan çıkıp bekleyen suikastçıların arasından sessizce geçip gitti. Gözlerine gaflet perdesi inen müşrikler ise hâlâ sabahı bekliyordu.",
           "videoPrompt": "Photorealistic live-action night scene outside an ancient stone house in Mecca. Armed men in dark cloaks holding swords and spears standing guard under pale moonlight, shifting feet nervously, wind blowing dust across cobblestones, realistic human posture and tension, 35mm cinema.",
           "videoFile": "videos/ch02_s04.mp4",
           "audioFile": "audio/ch02_s04.mp3",
-          "durationSec": 30.424,
+          "durationSec": 27.826,
           "leadPad": 1.2,
           "tailPad": 1.0,
           "subtitles": [
             {
-              "start": 1.302,
-              "end": 5.085,
-              "text": "Gece yarısına doğru Kureyş’in silahlı gençleri evin etrafını"
+              "start": 1.2,
+              "end": 4.732,
+              "text": "Gece yarısına doğru Kureyş’in silahlı adamları evin"
             },
             {
-              "start": 4.935,
-              "end": 9.944,
-              "text": "sarar Kapı aralığından içeri baktıklarında yatakta yeşil hırkalı"
+              "start": 4.732,
+              "end": 8.888,
+              "text": "etrafını sardı. Kapı aralığından içeri baktıklarında yatakta"
             },
             {
-              "start": 9.794,
-              "end": 13.095,
-              "text": "birinin uyuduğunu görür ve avlarının içeride olduğundan emin"
+              "start": 8.888,
+              "end": 12.697,
+              "text": "yeşil hırkalı birinin uyuduğunu görüp avlarının içeride"
             },
             {
-              "start": 12.945,
-              "end": 18.381,
-              "text": "olurlar Tam o sırada Resulullah Yasin suresinin ayetlerini"
+              "start": 12.697,
+              "end": 14.359,
+              "text": "olduğundan emin oldular."
             },
             {
-              "start": 18.231,
-              "end": 22.327,
-              "text": "okuyarak kapıdan çıkar ve bekleyen suikastçıların arasından yürüyüp"
+              "start": 14.359,
+              "end": 16.922,
+              "text": "Tam o anda evin içinden süzülen ilahi"
             },
             {
-              "start": 22.19,
-              "end": 27.457,
-              "text": "gider Gözlerine gaflet perdesi inen müşrikler ise sabahı"
+              "start": 16.922,
+              "end": 20.8,
+              "text": "bir nur, kapıdan çıkıp bekleyen suikastçıların arasından"
             },
             {
-              "start": 27.307,
-              "end": 28.416,
-              "text": "beklemektedir"
+              "start": 20.8,
+              "end": 22.255,
+              "text": "sessizce geçip gitti."
+            },
+            {
+              "start": 22.255,
+              "end": 25.579,
+              "text": "Gözlerine gaflet perdesi inen müşrikler ise hâlâ"
+            },
+            {
+              "start": 25.579,
+              "end": 26.826,
+              "text": "sabahı bekliyordu."
             }
           ],
           "videoFiles": [
@@ -1006,43 +1046,53 @@
           "subtitleYear": "Sabahın İlk Işıkları",
           "quote": "“Yataktan kalkan Muhammed değil, Allah’ın aslanı Ali idi!”",
           "quoteSource": "Ziya Şakir — Hazreti Ali",
-          "narration": "Şafak sökerken müşrikler kılıçlarını çekip büyük bir gürültüyle içeri dalarlar. Tam yatağa saldıracakları sırada hırkanın altından dimdik doğrulup kılıcını kavrayan kişi Hazreti Ali’dir. Karşılarında peygamber yerine korkusuz Ali’yi görünce donakalırlar. Nerede Muhammed diye haykırdıklarında Ali soğukkanlılıkla cevap verir: Beni onun bekçisi mi sandınız? Çıktı gitti.",
+          "narration": "Şafak sökerken müşrikler kılıçlarını çekip büyük bir gürültüyle içeri daldı. Tam yatağa saldıracakları sırada, hırkanın altından dimdik doğrulup elinde Zülfikar’ıyla karşılarına dikilen kişi Hazreti Ali’ydi. Karşılarında bekledikleri yerine korkusuz Ali’yi görünce donakaldılar. Nerede Muhammed diye haykırdıklarında Ali soğukkanlılıkla cevap verdi: Beni onun bekçisi mi sandınız? Çıktı, gitti.",
           "videoPrompt": "Photorealistic live-action dramatic dawn shot inside a mud-brick doorway as armed men burst in with swords drawn, stopping abruptly in shock as a tall cloaked figure stands up calmly facing them in golden morning light rays, dust particles swirling in doorway light, realistic human reactions and motion.",
           "videoFile": "videos/ch02_s05.mp4",
           "audioFile": "audio/ch02_s05.mp3",
-          "durationSec": 30.496,
+          "durationSec": 29.289,
           "leadPad": 1.2,
           "tailPad": 1.0,
           "subtitles": [
             {
-              "start": 1.302,
-              "end": 5.384,
-              "text": "Şafak sökerken müşrikler kılıçlarını çekip büyük bir gürültüyle"
+              "start": 1.2,
+              "end": 4.84,
+              "text": "Şafak sökerken müşrikler kılıçlarını çekip büyük bir"
             },
             {
-              "start": 5.234,
-              "end": 10.829,
-              "text": "içeri dalarlar Tam yatağa saldıracakları sırada hırkanın altından"
+              "start": 4.84,
+              "end": 6.45,
+              "text": "gürültüyle içeri daldı."
             },
             {
-              "start": 10.835,
-              "end": 16.051,
-              "text": "dimdik doğrulup kılıcını kavrayan kişi Hazreti Ali’dir Karşılarında"
+              "start": 6.45,
+              "end": 10.51,
+              "text": "Tam yatağa saldıracakları sırada, hırkanın altından dimdik"
             },
             {
-              "start": 15.914,
-              "end": 21.454,
-              "text": "peygamber yerine korkusuz Ali’yi görünce donakalırlar Nerede Muhammed"
+              "start": 10.51,
+              "end": 14.849,
+              "text": "doğrulup elinde Zülfikar’ıyla karşılarına dikilen kişi Hazreti"
             },
             {
-              "start": 21.304,
-              "end": 25.36,
-              "text": "diye haykırdıklarında Ali soğukkanlılıkla cevap verir Beni onun"
+              "start": 14.849,
+              "end": 19.399,
+              "text": "Ali’ydi. Karşılarında bekledikleri yerine korkusuz Ali’yi görünce"
             },
             {
-              "start": 25.21,
-              "end": 28.677,
-              "text": "bekçisi mi sandınız Çıktı gitti"
+              "start": 19.399,
+              "end": 24.369,
+              "text": "donakaldılar. Nerede Muhammed diye haykırdıklarında Ali soğukkanlılıkla"
+            },
+            {
+              "start": 24.369,
+              "end": 27.379,
+              "text": "cevap verdi: Beni onun bekçisi mi sandınız?"
+            },
+            {
+              "start": 27.379,
+              "end": 28.289,
+              "text": "Çıktı, gitti."
             }
           ],
           "videoFiles": [
@@ -1057,43 +1107,58 @@
           "subtitleYear": "Mekke — Kâbe Avlusu",
           "quote": "“Onu Kâbe’de sıkıştırdılar ama yüreğine korku salamadılar.”",
           "quoteSource": "Ziya Şakir — Hazreti Ali",
-          "narration": "Öfkeden deliye dönen müşrikler Ali’yi yakalayıp Kâbe avlusuna sürükler ve bir süre hapsederler. Peygamberin izini bulabilmek için tehditler savururlar; fakat genç Ali tek bir kelime dahi vermez. Sonunda Resulullah’ın izini Sevr mağarası civarında kaybeden Kureyşliler, elleri boş kalınca Ali’yi serbest bırakmak zorunda kalırlar.",
+          "narration": "Öfkeden deliye dönen müşrikler, Hazreti Ali’yi yakalayıp Kâbe avlusuna sürükledi. Peygamberin izini bulabilmek için etrafını sarıp tehditler savurdular; fakat genç Ali’nin yüzünde en ufak bir korku belirmemişti. Tek bir kelime dahi vermedi. Sonunda Sevr mağarası civarında izi kaybeden Kureyşliler, elleri boş kalınca Ali’yi serbest bırakmak zorunda kaldı.",
           "videoPrompt": "Photorealistic live-action medium wide shot in a sunlit stone courtyard. Angry tribal men surrounding a calm young man in dusty robes seen from a three-quarter back angle, heated gestures contrasted with his unshakeable stillness, realistic sun glare and desert wind.",
           "videoFile": "videos/ch02_s06.mp4",
           "audioFile": "audio/ch02_s06.mp3",
-          "durationSec": 25.816,
+          "durationSec": 25.606,
           "leadPad": 1.2,
           "tailPad": 1.0,
           "subtitles": [
             {
-              "start": 1.302,
-              "end": 5.176,
-              "text": "Öfkeden deliye dönen müşrikler Ali’yi yakalayıp Kâbe avlusuna"
+              "start": 1.2,
+              "end": 4.966,
+              "text": "Öfkeden deliye dönen müşrikler, Hazreti Ali’yi yakalayıp"
             },
             {
-              "start": 5.026,
-              "end": 10.334,
-              "text": "sürükler ve bir süre hapsederler Peygamberin izini bulabilmek"
+              "start": 4.966,
+              "end": 6.581,
+              "text": "Kâbe avlusuna sürükledi."
             },
             {
-              "start": 10.184,
-              "end": 13.381,
-              "text": "için tehditler savururlar fakat genç Ali tek bir"
+              "start": 6.581,
+              "end": 10.482,
+              "text": "Peygamberin izini bulabilmek için etrafını sarıp tehditler"
             },
             {
-              "start": 13.231,
-              "end": 18.225,
-              "text": "kelime dahi vermez Sonunda Resulullah’ın izini Sevr mağarası"
+              "start": 10.482,
+              "end": 13.575,
+              "text": "savurdular; fakat genç Ali’nin yüzünde en ufak"
             },
             {
-              "start": 18.075,
-              "end": 22.288,
-              "text": "civarında kaybeden Kureyşliler elleri boş kalınca Ali’yi serbest"
+              "start": 13.575,
+              "end": 15.122,
+              "text": "bir korku belirmemişti."
             },
             {
-              "start": 22.151,
-              "end": 23.833,
-              "text": "bırakmak zorunda kalırlar"
+              "start": 15.122,
+              "end": 17.006,
+              "text": "Tek bir kelime dahi vermedi."
+            },
+            {
+              "start": 17.006,
+              "end": 20.839,
+              "text": "Sonunda Sevr mağarası civarında izi kaybeden Kureyşliler,"
+            },
+            {
+              "start": 20.839,
+              "end": 24.202,
+              "text": "elleri boş kalınca Ali’yi serbest bırakmak zorunda"
+            },
+            {
+              "start": 24.202,
+              "end": 24.606,
+              "text": "kaldı."
             }
           ],
           "videoFiles": [
@@ -1108,43 +1173,53 @@
           "subtitleYear": "Mekke Çarşısı — Eşsiz Güvenilirlik",
           "quote": "“Düşmanlarının bile mallarını emanet ettiği bir doğruluk abidesi.”",
           "quoteSource": "Ziya Şakir — Hazreti Ali",
-          "narration": "Hazreti Ali istese o gün hemen Mekke’den kaçabilirdi. Ancak o, Resulullah’ın kendisine bıraktığı emanetleri unutmaz. Üç gün boyunca ölüm tehlikesine rağmen Mekke sokaklarında dolaşır ve kendisine düşmanlık eden müşriklerin bile altınlarını, keselerini ve senetlerini tek tek sahiplerine teslim eder. Mekke halkı bu dürüstlük karşısında hayretler içinde kalır.",
+          "narration": "Hazreti Ali istese o gün hemen Mekke’den ayrılabilirdi. Ama o, kendisine bırakılan emanetleri unutmadı. Ölüm tehlikesine rağmen üç gün boyunca Mekke çarşılarında dolaştı; hatta kendisine düşmanlık eden müşriklerin bile altınlarını, keselerini ve senetlerini tek tek sahiplerine teslim etti. Mekke halkı, bu eşsiz dürüstlük karşısında hayretler içinde kaldı.",
           "videoPrompt": "Photorealistic live-action daytime shot in an ancient Arabian stone bazaar. A young man in dusty cloak handing small leather pouches and sealed scrolls to surprised merchants in front of stone stalls, natural realistic hand movements, warm sunlight, authentic 7th-century market background activity.",
           "videoFile": "videos/ch02_s07.mp4",
           "audioFile": "audio/ch02_s07.mp3",
-          "durationSec": 29.392,
+          "durationSec": 26.807,
           "leadPad": 1.2,
           "tailPad": 1.0,
           "subtitles": [
             {
-              "start": 1.302,
-              "end": 4.981,
-              "text": "Hazreti Ali istese o gün hemen Mekke’den kaçabilirdi"
+              "start": 1.2,
+              "end": 4.012,
+              "text": "Hazreti Ali istese o gün hemen Mekke’den"
             },
             {
-              "start": 6.057,
-              "end": 11.636,
-              "text": "Ancak o Resulullah’ın kendisine bıraktığı emanetleri unutmaz Üç"
+              "start": 4.012,
+              "end": 8.371,
+              "text": "ayrılabilirdi. Ama o, kendisine bırakılan emanetleri unutmadı."
             },
             {
-              "start": 11.786,
-              "end": 15.582,
-              "text": "gün boyunca ölüm tehlikesine rağmen Mekke sokaklarında dolaşır"
+              "start": 8.371,
+              "end": 11.465,
+              "text": "Ölüm tehlikesine rağmen üç gün boyunca Mekke"
             },
             {
-              "start": 15.614,
-              "end": 19.866,
-              "text": "ve kendisine düşmanlık eden müşriklerin bile altınlarını keselerini"
+              "start": 11.465,
+              "end": 15.964,
+              "text": "çarşılarında dolaştı; hatta kendisine düşmanlık eden müşriklerin"
             },
             {
-              "start": 19.755,
-              "end": 24.306,
-              "text": "ve senetlerini tek tek sahiplerine teslim eder Mekke"
+              "start": 15.964,
+              "end": 19.55,
+              "text": "bile altınlarını, keselerini ve senetlerini tek tek"
             },
             {
-              "start": 24.221,
-              "end": 27.427,
-              "text": "halkı bu dürüstlük karşısında hayretler içinde kalır"
+              "start": 19.55,
+              "end": 21.237,
+              "text": "sahiplerine teslim etti."
+            },
+            {
+              "start": 21.237,
+              "end": 24.893,
+              "text": "Mekke halkı, bu eşsiz dürüstlük karşısında hayretler"
+            },
+            {
+              "start": 24.893,
+              "end": 25.807,
+              "text": "içinde kaldı."
             }
           ],
           "videoFiles": [
@@ -1159,48 +1234,53 @@
           "subtitleYear": "Mekke'den Medine'ye — Kızgın Çöl",
           "quote": "“Gündüzleri kayaların gölgesinde gizlendi, geceleri yıldızları takip etti.”",
           "quoteSource": "Ziya Şakir — Hazreti Ali",
-          "narration": "Tüm emanetler sahiplerine ulaşınca Hazreti Ali, annesi Fatıma binti Esed ve yanındaki birkaç zayıf müminle Mekke’den ayrılır. Takipçilerden kurtulmak için gündüzleri dağ kovuklarında saklanır, geceleri ise kızgın çöl taşlarının üzerinde yalınayak yürür. Yüzlerce kilometrelik bu çetin yolculukta ne binitleri vardır ne de bol erzakları; sadece Medine’ye, sevgili Peygamberlerine kavuşma aşkı onları ayakta tutar.",
+          "narration": "Bütün emanetler sahiplerine ulaşınca, Hazreti Ali yanına annesi Fâtıma binti Esed’i ve birkaç zayıf mümini alarak Mekke’den ayrıldı. Takipçilerden gizlenmek için gündüzleri kayaların gölgesinde saklandı; geceleri ise kızgın çöl taşlarının üzerinde yalınayak yürüdü. Yüzlerce kilometrelik bu çetin yolculukta ne bir binitleri vardı ne de bol azıkları... Onları yalnızca Medine’ye kavuşma aşkı ayakta tutuyordu.",
           "videoPrompt": "Photorealistic live-action wide cinematic shot of a lone traveler in a dusty cloak seen from behind walking across rocky Arabian desert under starlit twilight, realistic tired yet determined stride, loose gravel shifting underfoot, gentle night breeze moving robes, 35mm film.",
           "videoFile": "videos/ch02_s08.mp4",
           "audioFile": "audio/ch02_s08.mp3",
-          "durationSec": 31.408,
+          "durationSec": 30.386,
           "leadPad": 1.2,
           "tailPad": 1.0,
           "subtitles": [
             {
-              "start": 1.302,
-              "end": 5.645,
-              "text": "Tüm emanetler sahiplerine ulaşınca Hazreti Ali annesi Fatıma"
+              "start": 1.2,
+              "end": 5.126,
+              "text": "Bütün emanetler sahiplerine ulaşınca, Hazreti Ali yanına"
             },
             {
-              "start": 5.495,
-              "end": 8.848,
-              "text": "binti Esed ve yanındaki birkaç zayıf müminle Mekke’den"
+              "start": 5.126,
+              "end": 8.071,
+              "text": "annesi Fâtıma binti Esed’i ve birkaç zayıf"
             },
             {
-              "start": 8.698,
-              "end": 14.553,
-              "text": "ayrılır Takipçilerden kurtulmak için gündüzleri dağ kovuklarında saklanır"
+              "start": 8.071,
+              "end": 10.315,
+              "text": "mümini alarak Mekke’den ayrıldı."
             },
             {
-              "start": 14.624,
-              "end": 18.134,
-              "text": "geceleri ise kızgın çöl taşlarının üzerinde yalınayak yürür"
+              "start": 10.315,
+              "end": 15.223,
+              "text": "Takipçilerden gizlenmek için gündüzleri kayaların gölgesinde saklandı;"
             },
             {
-              "start": 19.208,
-              "end": 23.225,
-              "text": "Yüzlerce kilometrelik bu çetin yolculukta ne binitleri vardır"
+              "start": 15.223,
+              "end": 18.939,
+              "text": "geceleri ise kızgın çöl taşlarının üzerinde yalınayak"
             },
             {
-              "start": 23.088,
-              "end": 27.366,
-              "text": "ne de bol erzakları sadece Medine’ye sevgili Peygamberlerine"
+              "start": 18.939,
+              "end": 22.585,
+              "text": "yürüdü. Yüzlerce kilometrelik bu çetin yolculukta ne"
             },
             {
-              "start": 27.216,
-              "end": 29.458,
-              "text": "kavuşma aşkı onları ayakta tutar"
+              "start": 22.585,
+              "end": 25.46,
+              "text": "bir binitleri vardı ne de bol azıkları..."
+            },
+            {
+              "start": 25.46,
+              "end": 29.386,
+              "text": "Onları yalnızca Medine’ye kavuşma aşkı ayakta tutuyordu."
             }
           ],
           "videoFiles": [
@@ -1215,43 +1295,53 @@
           "subtitleYear": "Kuba Köyü — Medine Kapısı",
           "quote": "“Ayakları şişmiş ve yarılmıştı ama gözleri kavuşma sevinciyle parlıyordu.”",
           "quoteSource": "Ziya Şakir — Hazreti Ali",
-          "narration": "Nihayet günler süren yürüyüşün ardından Medine yakınlarındaki Kuba köyüne ulaşır. Uzun çöl yolunda ayakları paramparça olmuş, topallayarak yürümektedir. Onu bu halde gören Resulullah’ın gözleri dolar; hemen yanına koşup kucaklar, elleriyle ayaklarının tozunu silip dua eder. O an çekilen bütün çileler, yorgunluklar ve yaralar bir anda unutulur.",
+          "narration": "Günler süren yürüyüşün ardından nihayet Medine kapısındaki Kuba köyüne ulaştı. Uzun çöl yolunda ayakları şişip yarılmış, topallayarak yürüyordu. Onu bu halde gören ilahi nurun kalbi hüzünle doldu; o kutlu kavuşma anında bütün çileler, yorgunluklar ve yaralar bir anda unutuldu. Kuba hurmalıklarının gölgesinde sevinç gözyaşları birbirine karıştı.",
           "videoPrompt": "Photorealistic live-action emotional reunion shot under date palm trees in a sunlit oasis village. A weary dusty traveler limping slowly toward a welcoming robed figure in warm golden sunlight, villagers watching warmly from mud-brick doorways, realistic tired gait and heartfelt embrace from behind, 24fps.",
           "videoFile": "videos/ch02_s09.mp4",
           "audioFile": "audio/ch02_s09.mp3",
-          "durationSec": 28.648,
+          "durationSec": 26.651,
           "leadPad": 1.2,
           "tailPad": 1.0,
           "subtitles": [
             {
-              "start": 1.302,
-              "end": 5.684,
-              "text": "Nihayet günler süren yürüyüşün ardından Medine yakınlarındaki Kuba"
+              "start": 1.2,
+              "end": 5.383,
+              "text": "Günler süren yürüyüşün ardından nihayet Medine kapısındaki"
             },
             {
-              "start": 5.534,
-              "end": 10.66,
-              "text": "köyüne ulaşır Uzun çöl yolunda ayakları paramparça olmuş"
+              "start": 5.383,
+              "end": 6.754,
+              "text": "Kuba köyüne ulaştı."
             },
             {
-              "start": 10.705,
-              "end": 15.946,
-              "text": "topallayarak yürümektedir Onu bu halde gören Resulullah’ın gözleri"
+              "start": 6.754,
+              "end": 10.648,
+              "text": "Uzun çöl yolunda ayakları şişip yarılmış, topallayarak"
             },
             {
-              "start": 15.796,
-              "end": 19.996,
-              "text": "dolar hemen yanına koşup kucaklar elleriyle ayaklarının tozunu"
+              "start": 10.648,
+              "end": 13.606,
+              "text": "yürüyordu. Onu bu halde gören ilahi nurun"
             },
             {
-              "start": 19.846,
-              "end": 23.98,
-              "text": "silip dua eder O an çekilen bütün çileler"
+              "start": 13.606,
+              "end": 15.048,
+              "text": "kalbi hüzünle doldu;"
             },
             {
-              "start": 23.999,
-              "end": 26.645,
-              "text": "yorgunluklar ve yaralar bir anda unutulur"
+              "start": 15.048,
+              "end": 18.654,
+              "text": "o kutlu kavuşma anında bütün çileler, yorgunluklar"
+            },
+            {
+              "start": 18.654,
+              "end": 20.746,
+              "text": "ve yaralar bir anda unutuldu."
+            },
+            {
+              "start": 20.746,
+              "end": 25.651,
+              "text": "Kuba hurmalıklarının gölgesinde sevinç gözyaşları birbirine karıştı."
             }
           ],
           "videoFiles": [
@@ -1266,48 +1356,58 @@
           "subtitleYear": "Medine, 622 — Mescid-i Nebevi",
           "quote": "“Sen dünyada da ahirette de benim kardeşimsin ya Ali!”",
           "quoteSource": "Hz. Muhammed (s.a.v.) — Ziya Şakir",
-          "narration": "Medine’ye girildiğinde Resulullah, Mekke’den gelen muhacirler ile Medineli ensarı birbirine kardeş ilan eder. Herkes bir kardeşle eşleşirken Hazreti Ali tek başına kalır ve mahzun bir şekilde sorar: Beni kimseyle kardeş yapmadın mı ya Resulallah? Peygamber Efendimiz tebessüm ederek elini onun omzuna koyar ve bütün ümmetin duyacağı o sözü söyler: Sen benim dünyadaki ve ahiretteki kardeşimsin!",
+          "narration": "Medine’ye girildiğinde, Mekke’den gelen muhacirler ile Medineli ensar birer birer kardeş ilan edildi. Herkes bir kardeşle kucaklaşırken Hazreti Ali tek başına kaldı ve mahzun bir sesle sordu: Beni kimseyle kardeş yapmadın mı? O an gökten iner gibi yankılanan nurlu ses, elini onun omzuna koyup bütün ümmetin duyacağı o sözü söyledi: Sen dünyada da, ahirette de benim kardeşimsin.",
           "videoPrompt": "Photorealistic live-action wide shot inside a sunlit palm-trunk courtyard mosque in early Medina. Men in simple woven robes greeting each other warmly in brotherhood, sunlight filtering through palm-frond roof beams, authentic historical gestures, peaceful dust motes floating in golden air, 35mm cinema.",
           "videoFile": "videos/ch02_s10.mp4",
           "audioFile": "audio/ch02_s10.mp3",
-          "durationSec": 31.336,
+          "durationSec": 30.359,
           "leadPad": 1.2,
           "tailPad": 1.6,
           "subtitles": [
             {
-              "start": 1.302,
-              "end": 6.022,
-              "text": "Medine’ye girildiğinde Resulullah Mekke’den gelen muhacirler ile Medineli"
+              "start": 1.2,
+              "end": 5.88,
+              "text": "Medine’ye girildiğinde, Mekke’den gelen muhacirler ile Medineli"
             },
             {
-              "start": 5.872,
-              "end": 10.725,
-              "text": "ensarı birbirine kardeş ilan eder Herkes bir kardeşle"
+              "start": 5.88,
+              "end": 8.628,
+              "text": "ensar birer birer kardeş ilan edildi."
             },
             {
-              "start": 10.575,
-              "end": 13.863,
-              "text": "eşleşirken Hazreti Ali tek başına kalır ve mahzun"
+              "start": 8.628,
+              "end": 12.268,
+              "text": "Herkes bir kardeşle kucaklaşırken Hazreti Ali tek"
             },
             {
-              "start": 13.713,
-              "end": 17.157,
-              "text": "bir şekilde sorar Beni kimseyle kardeş yapmadın mı"
+              "start": 12.268,
+              "end": 15.165,
+              "text": "başına kaldı ve mahzun bir sesle sordu:"
             },
             {
-              "start": 17.007,
-              "end": 22.144,
-              "text": "ya Resulallah Peygamber Efendimiz tebessüm ederek elini onun"
+              "start": 15.165,
+              "end": 17.617,
+              "text": "Beni kimseyle kardeş yapmadın mı?"
             },
             {
-              "start": 21.994,
-              "end": 25.1,
-              "text": "omzuna koyar ve bütün ümmetin duyacağı o sözü"
+              "start": 17.617,
+              "end": 20.439,
+              "text": "O an gökten iner gibi yankılanan nurlu"
             },
             {
-              "start": 24.95,
-              "end": 28.768,
-              "text": "söyler Sen benim dünyadaki ve ahiretteki kardeşimsin"
+              "start": 20.439,
+              "end": 23.559,
+              "text": "ses, elini onun omzuna koyup bütün ümmetin"
+            },
+            {
+              "start": 23.559,
+              "end": 25.342,
+              "text": "duyacağı o sözü söyledi:"
+            },
+            {
+              "start": 25.342,
+              "end": 28.759,
+              "text": "Sen dünyada da, ahirette de benim kardeşimsin."
             }
           ],
           "videoFiles": [
