@@ -19,11 +19,7 @@ EPISODE = {
             "leadPad": 1.5,
             "tailPad": 1.0,
             "narration": (
-                "Hicret öncesi Mekke’de hava barut gibidir. "
-                "Müslümanların birer birer Medine’ye göç ettiğini gören Kureyş liderleri, Darünnedve’de toplanıp tarihin en karanlık kararını alırlar. "
-                "Her kabileden seçilecek genç savaşçılar aynı anda Hazreti Muhammed’in evini basacak ve onu öldürecektir. "
-                "Böylece Haşimoğulları bütün kabilelere karşı kan davası güdemeyecektir. "
-                "Ziya Şakir’in anlatımıyla o gece Mekke’nin sokaklarına ölüm sessizliği çökmüştür."
+                "Hicret öncesi Mekke’de hava barut gibiydi. Müslümanların birer birer Medine’ye göç ettiğini gören Kureyş liderleri, Dârünnedve’de toplanıp tarihin en karanlık kararını aldı. Her kabileden seçilecek genç savaşçılar, aynı gece Hazreti Muhammed’in evini basacak ve onu öldürecekti. Böylece Haşimoğulları bütün kabilelere karşı kan davası güdemeyecekti. Ziya Şakir’in anlattığı gibi, o gece Mekke’nin taş sokaklarına ağır bir ölüm sessizliği çökmüştü."
             ),
             "videoPrompt": (
                 "Photorealistic live-action night interior of an ancient Arabian council hall lit by blazing torches. "
@@ -40,10 +36,7 @@ EPISODE = {
             "leadPad": 1.2,
             "tailPad": 1.0,
             "narration": (
-                "Fakat göklerin Rabbi, kurulan tuzağı Resulullah’a bildirir ve hicret izni gelir. "
-                "Peygamber Efendimiz, evin içinde yanında bulunan yirmi üç yaşındaki Hazreti Ali’ye döner. "
-                "Dışarıda ölüm beklerken soracağı tek bir soru vardır: Bu gece benim yeşil hırkama bürünüp yatağımda yatar mısın? "
-                "Ertesi gün ise Mekkelilerin bana bıraktığı emanetleri sahiplerine geri verir misin?"
+                "Fakat göklerin Rabbi, kurulan bu karanlık tuzağı Resûlullah’a bildirdi ve hicret izni geldi. O gece evin içinde, henüz yirmi üç yaşındaki Hazreti Ali vardı. Dışarıda ölüm pusuda beklerken, o mübarek ses Ali’ye döndü ve tek bir soru sordu: Bu gece benim yeşil hırkama bürünüp yatağımda yatar mısın? Yarın da Mekkelilerin bana bıraktığı emanetleri sahiplerine geri verir misin?"
             ),
             "videoPrompt": (
                 "Photorealistic live-action cinematic shot inside a quiet mud-brick home at night illuminated by a single oil lamp. "
@@ -60,11 +53,7 @@ EPISODE = {
             "leadPad": 1.2,
             "tailPad": 1.0,
             "narration": (
-                "Genç Ali bir saniye bile duraksamaz. "
-                "Tek sorduğu şudur: Ya Resulallah, benim burada yatmamla siz selamete erecek misiniz? "
-                "Evet cevabını alınca şükür secdesine kapanır ve Peygamber Efendimizin yeşil Hadrami hırkasını üzerine çekerek yatağa uzanır. "
-                "Dışarıda onlarca keskin kılıç kapıyı gözetlerken, Ali tarihin en huzurlu uykusuna dalar. "
-                "Çünkü o, sevdiği uğruna canını ortaya koymanın dinginliğini yaşamaktadır."
+                "Genç Ali bir saniye bile duraksamadı. Yalnızca şunu sordu: Siz sağ salim kurtulacak mısınız? Evet cevabını alınca şükür secdesine kapandı ve o yeşil Hadramî hırkayı üzerine çekip yatağa uzandı. Dışarıda onlarca keskin kılıç kapıyı gözetlerken, Ali tarihin en huzurlu uykusuna daldı. Çünkü o, sevdiği uğruna canını ortaya koymanın eşsiz dinginliğini yaşıyordu."
             ),
             "videoPrompt": (
                 "Photorealistic live-action close-to-medium shot in a dimly lit 7th-century bedroom. "
@@ -81,10 +70,7 @@ EPISODE = {
             "leadPad": 1.2,
             "tailPad": 1.0,
             "narration": (
-                "Gece yarısına doğru Kureyş’in silahlı gençleri evin etrafını sarar. "
-                "Kapı aralığından içeri baktıklarında yatakta yeşil hırkalı birinin uyuduğunu görür ve avlarının içeride olduğundan emin olurlar. "
-                "Tam o sırada Resulullah, Yasin suresinin ayetlerini okuyarak kapıdan çıkar ve bekleyen suikastçıların arasından yürüyüp gider. "
-                "Gözlerine gaflet perdesi inen müşrikler ise sabahı beklemektedir."
+                "Gece yarısına doğru Kureyş’in silahlı adamları evin etrafını sardı. Kapı aralığından içeri baktıklarında yatakta yeşil hırkalı birinin uyuduğunu görüp avlarının içeride olduğundan emin oldular. Tam o anda evin içinden süzülen ilahi bir nur, kapıdan çıkıp bekleyen suikastçıların arasından sessizce geçip gitti. Gözlerine gaflet perdesi inen müşrikler ise hâlâ sabahı bekliyordu."
             ),
             "videoPrompt": (
                 "Photorealistic live-action night scene outside an ancient stone house in Mecca. "
@@ -101,10 +87,7 @@ EPISODE = {
             "leadPad": 1.2,
             "tailPad": 1.0,
             "narration": (
-                "Şafak sökerken müşrikler kılıçlarını çekip büyük bir gürültüyle içeri dalarlar. "
-                "Tam yatağa saldıracakları sırada hırkanın altından dimdik doğrulup kılıcını kavrayan kişi Hazreti Ali’dir. "
-                "Karşılarında peygamber yerine korkusuz Ali’yi görünce donakalırlar. "
-                "Nerede Muhammed diye haykırdıklarında Ali soğukkanlılıkla cevap verir: Beni onun bekçisi mi sandınız? Çıktı gitti."
+                "Şafak sökerken müşrikler kılıçlarını çekip büyük bir gürültüyle içeri daldı. Tam yatağa saldıracakları sırada, hırkanın altından dimdik doğrulup elinde Zülfikar’ıyla karşılarına dikilen kişi Hazreti Ali’ydi. Karşılarında bekledikleri yerine korkusuz Ali’yi görünce donakaldılar. Nerede Muhammed diye haykırdıklarında Ali soğukkanlılıkla cevap verdi: Beni onun bekçisi mi sandınız? Çıktı, gitti."
             ),
             "videoPrompt": (
                 "Photorealistic live-action dramatic dawn shot inside a mud-brick doorway as armed men burst in with swords drawn, "
@@ -121,9 +104,7 @@ EPISODE = {
             "leadPad": 1.2,
             "tailPad": 1.0,
             "narration": (
-                "Öfkeden deliye dönen müşrikler Ali’yi yakalayıp Kâbe avlusuna sürükler ve bir süre hapsederler. "
-                "Peygamberin izini bulabilmek için tehditler savururlar; fakat genç Ali tek bir kelime dahi vermez. "
-                "Sonunda Resulullah’ın izini Sevr mağarası civarında kaybeden Kureyşliler, elleri boş kalınca Ali’yi serbest bırakmak zorunda kalırlar."
+                "Öfkeden deliye dönen müşrikler, Hazreti Ali’yi yakalayıp Kâbe avlusuna sürükledi. Peygamberin izini bulabilmek için etrafını sarıp tehditler savurdular; fakat genç Ali’nin yüzünde en ufak bir korku belirmemişti. Tek bir kelime dahi vermedi. Sonunda Sevr mağarası civarında izi kaybeden Kureyşliler, elleri boş kalınca Ali’yi serbest bırakmak zorunda kaldı."
             ),
             "videoPrompt": (
                 "Photorealistic live-action medium wide shot in a sunlit stone courtyard. "
@@ -140,11 +121,7 @@ EPISODE = {
             "leadPad": 1.2,
             "tailPad": 1.0,
             "narration": (
-                "Hazreti Ali istese o gün hemen Mekke’den kaçabilirdi. "
-                "Ancak o, Resulullah’ın kendisine bıraktığı emanetleri unutmaz. "
-                "Üç gün boyunca ölüm tehlikesine rağmen Mekke sokaklarında dolaşır ve kendisine düşmanlık eden müşriklerin bile "
-                "altınlarını, keselerini ve senetlerini tek tek sahiplerine teslim eder. "
-                "Mekke halkı bu dürüstlük karşısında hayretler içinde kalır."
+                "Hazreti Ali istese o gün hemen Mekke’den ayrılabilirdi. Ama o, kendisine bırakılan emanetleri unutmadı. Ölüm tehlikesine rağmen üç gün boyunca Mekke çarşılarında dolaştı; hatta kendisine düşmanlık eden müşriklerin bile altınlarını, keselerini ve senetlerini tek tek sahiplerine teslim etti. Mekke halkı, bu eşsiz dürüstlük karşısında hayretler içinde kaldı."
             ),
             "videoPrompt": (
                 "Photorealistic live-action daytime shot in an ancient Arabian stone bazaar. "
@@ -161,10 +138,7 @@ EPISODE = {
             "leadPad": 1.2,
             "tailPad": 1.0,
             "narration": (
-                "Tüm emanetler sahiplerine ulaşınca Hazreti Ali, annesi Fatıma binti Esed ve yanındaki birkaç zayıf müminle Mekke’den ayrılır. "
-                "Takipçilerden kurtulmak için gündüzleri dağ kovuklarında saklanır, geceleri ise kızgın çöl taşlarının üzerinde yalınayak yürür. "
-                "Yüzlerce kilometrelik bu çetin yolculukta ne binitleri vardır ne de bol erzakları; "
-                "sadece Medine’ye, sevgili Peygamberlerine kavuşma aşkı onları ayakta tutar."
+                "Bütün emanetler sahiplerine ulaşınca, Hazreti Ali yanına annesi Fâtıma binti Esed’i ve birkaç zayıf mümini alarak Mekke’den ayrıldı. Takipçilerden gizlenmek için gündüzleri kayaların gölgesinde saklandı; geceleri ise kızgın çöl taşlarının üzerinde yalınayak yürüdü. Yüzlerce kilometrelik bu çetin yolculukta ne bir binitleri vardı ne de bol azıkları... Onları yalnızca Medine’ye kavuşma aşkı ayakta tutuyordu."
             ),
             "videoPrompt": (
                 "Photorealistic live-action wide cinematic shot of a lone traveler in a dusty dark brown cloak and emerald-green turban walking across rocky Arabian desert under starlit twilight, "
@@ -180,10 +154,7 @@ EPISODE = {
             "leadPad": 1.2,
             "tailPad": 1.0,
             "narration": (
-                "Nihayet günler süren yürüyüşün ardından Medine yakınlarındaki Kuba köyüne ulaşır. "
-                "Uzun çöl yolunda ayakları paramparça olmuş, topallayarak yürümektedir. "
-                "Onu bu halde gören Resulullah’ın gözleri dolar; hemen yanına koşup kucaklar, elleriyle ayaklarının tozunu silip dua eder. "
-                "O an çekilen bütün çileler, yorgunluklar ve yaralar bir anda unutulur."
+                "Günler süren yürüyüşün ardından nihayet Medine kapısındaki Kuba köyüne ulaştı. Uzun çöl yolunda ayakları şişip yarılmış, topallayarak yürüyordu. Onu bu halde gören ilahi nurun kalbi hüzünle doldu; o kutlu kavuşma anında bütün çileler, yorgunluklar ve yaralar bir anda unutuldu. Kuba hurmalıklarının gölgesinde sevinç gözyaşları birbirine karıştı."
             ),
             "videoPrompt": (
                 "Photorealistic live-action emotional reunion shot under date palm trees in a sunlit oasis village. "
@@ -200,11 +171,7 @@ EPISODE = {
             "leadPad": 1.2,
             "tailPad": 1.6,
             "narration": (
-                "Medine’ye girildiğinde Resulullah, Mekke’den gelen muhacirler ile Medineli ensarı birbirine kardeş ilan eder. "
-                "Herkes bir kardeşle eşleşirken Hazreti Ali tek başına kalır ve mahzun bir şekilde sorar: "
-                "Beni kimseyle kardeş yapmadın mı ya Resulallah? "
-                "Peygamber Efendimiz tebessüm ederek elini onun omzuna koyar ve bütün ümmetin duyacağı o sözü söyler: "
-                "Sen benim dünyadaki ve ahiretteki kardeşimsin!"
+                "Medine’ye girildiğinde, Mekke’den gelen muhacirler ile Medineli ensar birer birer kardeş ilan edildi. Herkes bir kardeşle kucaklaşırken Hazreti Ali tek başına kaldı ve mahzun bir sesle sordu: Beni kimseyle kardeş yapmadın mı? O an gökten iner gibi yankılanan nurlu ses, elini onun omzuna koyup bütün ümmetin duyacağı o sözü söyledi: Sen dünyada da, ahirette de benim kardeşimsin."
             ),
             "videoPrompt": (
                 "Photorealistic live-action wide shot inside a sunlit palm-trunk courtyard mosque in early Medina. "
