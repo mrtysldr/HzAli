@@ -85,10 +85,10 @@ Photorealistic 35mm cinema wide night shot outside a mud-brick house in 7th-cent
 Photorealistic 35mm cinema close-to-medium night shot outside the mud-brick house. Two bearded armed Meccan assassins in dark cloaks peering tensely through a narrow crack in the wooden door/window shutter, whispering softly to one another with grim confidence as they see the green-cloaked shape sleeping inside. Moonlight on weathered wood and steel blades, 24fps.
 ```
 
-### `ch02_s04_c.mp4` — Suikastçıların Arasından Süzülen Saf İlahi Nur
+### `ch02_s04_c.mp4` — Suikastçıların Arasından Geçen Beyaz Nurdan Silüet
 ⚪ **Referans Görsel KULLANMA**
 ```text
-Photorealistic 35mm cinema wide night shot outside the surrounded mud-brick doorway. While the armed Meccan guards stand frozen and drowsy leaning against the walls under moonlight, a pure, radiant, ethereal shaft of warm golden light (divine nur glow, strictly NO human body, NO silhouette, NO robe) glides silently out through the doorway and passes softly down the moonlit stone street unseen by the guards. Magical spiritual realism, 24fps.
+Photorealistic 35mm cinema wide night shot outside the surrounded mud-brick doorway in Mecca under cool moonlight. While the armed Meccan guards stand frozen and drowsy leaning against the walls, a serene, luminous pure-white radiant human silhouette made entirely of glowing white divine light (beyaz nurdan insan silüeti—pure glowing white light figure with zero facial features, zero skin, zero clothing details visible) walks calmly and silently out through the doorway and glides peacefully down the moonlit stone street completely unseen by the guards. Spiritual, dignified atmosphere, 24fps.
 ```
 
 ---
