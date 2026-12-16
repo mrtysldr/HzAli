@@ -19,10 +19,7 @@ EPISODE = {
             "leadPad": 1.5,
             "tailPad": 1.0,
             "narration": (
-                "Medine günleri başladığında Hazreti Ali artık yirmili yaşlarının ortasında, vakur ve çalışkan bir gençtir. "
-                "Geçimini sağlamak için Medine’nin hurma bahçelerinde su çeker, alın teriyle kazandığını da yoksullarla paylaşır. "
-                "Ziya Şakir, onun bu dönemde bile ne bir konağa ne de bir servete heves ettiğini vurgular. "
-                "Kalbinde ise tek bir mukaddes arzu vardır: Resulullah’ın sevgili kızı Hazreti Fatıma ile bir yuva kurmak."
+                "Medine günleri başladığında Hazreti Ali artık yirmili yaşlarının ortasında, vakur ve çalışkan bir delikanlıydı. Geçimini sağlamak için Medine’nin hurma bahçelerinde su çeker, alın teriyle kazandığını da yoksullarla paylaşırdı. Ziya Şakir, onun bu dönemde bile ne bir konağa ne de bir servete heves ettiğini vurgular. Kalbinde ise tek bir mukaddes arzu vardı... Resûlullah’ın sevgili kızı Hazreti Fâtıma ile bir yuva kurmak."
             ),
             "videoPrompt": (
                 "Photorealistic live-action daytime shot in a lush 7th-century date palm orchard in Medina. "
@@ -39,10 +36,7 @@ EPISODE = {
             "leadPad": 1.2,
             "tailPad": 1.0,
             "narration": (
-                "Birçok varlıklı sahabe Hazreti Fatıma’ya talip olmuş ama Resulullah ilahi bir işaret beklediği için kabul etmemişti. "
-                "Nihayet Hazreti Ali cesaretini toplayıp Resulullah’ın huzuruna varır; ancak edebinden başını eğip tek kelime edemez. "
-                "Peygamber Efendimiz onun ne söylemek istediğini anlayıp gülümser: Fatıma’yı istemeye mi geldin ya Ali? "
-                "Evet cevabını alınca, kızının da rızasını sorar ve bu mübarek evliliğe sevinçle onay verir."
+                "Birçok varlıklı sahâbî Hazreti Fâtıma’ya talip olmuş, fakat ilâhî bir işaret beklendiği için kabul edilmemişti. Nihayet Hazreti Ali cesaretini toplayıp huzura vardı; ancak edebinden başını eğip tek kelime edemedi. O mübarek ses, gönlünden geçeni hemen anlayıp tebessümle sordu: Fâtıma’yı istemeye mi geldin yâ Ali? Evet cevabını alınca kızının da rızasını sordu ve bu kutlu evliliğe sevinçle onay verdi."
             ),
             "videoPrompt": (
                 "Photorealistic live-action medium shot inside a serene mud-brick courtyard in Medina. "
@@ -59,11 +53,7 @@ EPISODE = {
             "leadPad": 1.2,
             "tailPad": 1.0,
             "narration": (
-                "Peygamber Efendimiz mehir olarak neyin var diye sorduğunda Hazreti Ali’nin cevabı sadedir: "
-                "Bir kılıcım, bir devem ve bir de Hutamiyye zırhım var. "
-                "Resulullah, kılıç ve devenin kendisine lazım olduğunu söyleyip yalnızca zırhını satmasını ister. "
-                "Hazreti Osman o zırhı dört yüz seksen dirheme satın alır, ardından da düğün hediyesi olarak zırhı tekrar Ali’ye geri bağışlar. "
-                "Tarihin en asil yuvası işte bu helal ve mütevazı mehirle kurulur."
+                "Mehir olarak neyin var diye sorulduğunda Hazreti Ali’nin cevabı son derece sadeydi: Bir kılıcım, bir devem ve bir de Hutamiyye zırhım var. Kılıç ve devenin kendisine lazım olduğu söylenip yalnızca zırhını satması istendi. Hazreti Osman o zırhı dört yüz seksen dirheme satın aldı; ardından da düğün hediyesi olarak zırhı tekrar Ali’ye geri bağışladı. Tarihin en asil yuvası işte bu helâl ve mütevazı mehirle kuruldu."
             ),
             "videoPrompt": (
                 "Photorealistic live-action shot in a sunlit 7th-century Medina market stall. "
@@ -80,11 +70,7 @@ EPISODE = {
             "leadPad": 1.2,
             "tailPad": 1.0,
             "narration": (
-                "Hazreti Fatıma’nın çeyizi bugün bile insanın içini titretir: "
-                "İçi hurma lifiyle doldurulmuş deri bir minder, bir yün örtü, bir el değirmeni, iki su testisi ve bir bakır tas. "
-                "Resulullah bu sade odaya girip ellerini semaya kaldırır: "
-                "Allah’ım, onların yuvasını bereketli kıl ve soylarını mübarek eyle! "
-                "Bu evde altın ve ipek yoktu ama gönülleri cennet bahçesi gibiydi."
+                "Hazreti Fâtıma’nın çeyizi bugün bile insanın içini titretir: İçi hurma lifiyle doldurulmuş deri bir minder, bir yün örtü, bir el değirmeni, iki su testisi ve bir bakır tas. O sade odaya giren ilâhî nur, bu mübarek yuvanın üzerine rahmet gibi doğdu ve şöyle dua etti: Allah’ım, onların yuvasını bereketli kıl, soylarını mübarek eyle! Bu evde altın ve ipek yoktu ama gönülleri cennet bahçesi gibiydi."
             ),
             "videoPrompt": (
                 "Photorealistic live-action interior shot of a humble, spotless 7th-century mud-brick room in Medina. "
@@ -101,11 +87,7 @@ EPISODE = {
             "leadPad": 1.2,
             "tailPad": 1.0,
             "narration": (
-                "Ziya Şakir, bu kutlu evin günlük hayatını büyük bir hayranlıkla anlatır. "
-                "Hazreti Fatıma el değirmeniyle arpa öğütmekten avuçları nasır tutarken, "
-                "Hazreti Ali de sırtında su kırbaları taşıyarak eve rızık getirir. "
-                "Ne bir şikâyet ne de bir kırgınlık duyulur o kapının ardından. "
-                "Sıkıntıya düştüklerinde ise Resulullah’ın öğrettiği tesbihle kalplerini ferahlatırlar."
+                "Ziya Şakir, bu kutlu evin günlük hayatını büyük bir hayranlıkla anlatır. Hazreti Fâtıma el değirmeniyle arpa öğütmekten avuçları nasır tutarken, Hazreti Ali de sırtında su kırbaları taşıyarak eve rızık getirirdi. Ne bir şikâyet ne de bir kırgınlık duyulurdu o kapının ardından. Sıkıntıya düştüklerinde ise, kendilerine öğretilen o güzel tesbihlerle kalplerini ferahlatırlardı."
             ),
             "videoPrompt": (
                 "Photorealistic live-action medium shot of hands grinding golden barley grain in a traditional stone hand-mill inside a warm clay courtyard, "
@@ -121,10 +103,7 @@ EPISODE = {
             "leadPad": 1.2,
             "tailPad": 1.0,
             "narration": (
-                "Çok geçmeden bu mütevazı yuvaya iki büyük neşe doğar: Önce İmam Hasan, ardından İmam Hüseyin. "
-                "Peygamber Efendimiz torunlarını kucağına alıp kulaklarına ezan okur, "
-                "onları dünyanın iki fesleğen çiçeği diye sever. "
-                "Hazreti Ali’nin yüreği bu iki evlatla dolsa da o, çocuklarına servet değil, onur ve merhamet bırakmayı hedefler."
+                "Çok geçmeden bu mütevazı yuvaya iki büyük neşe doğdu: Önce İmam Hasan, ardından İmam Hüseyin. Bu iki mübarek evlat, dünyanın iki fesleğen çiçeği diye sevildi; kulaklarına ezan okunup dualarla kutsandılar. Hazreti Ali’nin yüreği bu iki yavruyla dolsa da, o çocuklarına servet değil; onur, ilim ve merhamet bırakmayı hedefledi."
             ),
             "videoPrompt": (
                 "Photorealistic live-action warm shot in a palm-shaded courtyard in Medina. "
@@ -141,10 +120,7 @@ EPISODE = {
             "leadPad": 1.2,
             "tailPad": 1.0,
             "narration": (
-                "Hasan ve Hüseyin hastalanınca anne ve babaları iyileşmeleri için üç gün oruç tutmayı adarlar. "
-                "İlk günün iftarında önlerinde yalnızca birkaç arpa ekmeği varken kapı çalınır: Aç bir yoksul ekmek ister. "
-                "Hepsini ona verip suyla iftar ederler. İkinci gün bir yetime, üçüncü gün ise bir esire tüm yemeklerini bağışlarlar. "
-                "Bu eşsiz fedakârlık üzerine Kur’an’da onları öven ayetler nazil olur."
+                "Hasan ve Hüseyin hastalanınca anne ve babaları iyileşmeleri için üç gün oruç tutmayı adadılar. İlk günün iftarında önlerinde yalnızca birkaç arpa ekmeği varken kapı çalındı: Aç bir yoksul ekmek istedi. Hepsini ona verip suyla iftar ettiler. İkinci gün bir yetime, üçüncü gün ise bir esire tüm yemeklerini bağışladılar. Bu eşsiz fedakârlık üzerine Kur’an’da onları öven ayetler nazil oldu."
             ),
             "videoPrompt": (
                 "Photorealistic live-action twilight shot outside a humble mud-brick doorway in Medina. "
@@ -161,9 +137,7 @@ EPISODE = {
             "leadPad": 1.2,
             "tailPad": 1.0,
             "narration": (
-                "Hazreti Ali’nin hanesi yalnızca kendi evlatlarına değil, Medine’nin bütün kimsesizlerine açık bir sığınaktır. "
-                "Geceleri sırtında un çuvallarıyla kimsesiz dulların ve yetimlerin kapısına yiyecek bırakır, kim olduğunu söylemeden uzaklaşırdı. "
-                "İnsanlar sabah uyandıklarında kapılarının önündeki azığı bulur ama o gizli hayır sahibinin kim olduğunu ancak yıllar sonra öğrenirlerdi."
+                "Hazreti Ali’nin hanesi yalnızca kendi evlatlarına değil, Medine’nin bütün kimsesizlerine açık bir sığınaktı. Geceleri sırtında un çuvallarıyla kimsesiz dulların ve yetimlerin kapısına yiyecek bırakır, kim olduğunu söylemeden uzaklaşırdı. İnsanlar sabah uyandıklarında kapılarının önündeki azığı bulur; ama o gizli hayır sahibinin kim olduğunu ancak yıllar sonra öğrenirlerdi."
             ),
             "videoPrompt": (
                 "Photorealistic live-action night scene on a quiet moonlit street of mud-brick houses in Medina. "
@@ -180,10 +154,7 @@ EPISODE = {
             "leadPad": 1.2,
             "tailPad": 1.0,
             "narration": (
-                "Ziya Şakir’in en çok üzerinde durduğu inceliklerden biri de Hazreti Ali’nin evindeki nezaketidir. "
-                "Cenk meydanlarında düşman saflarını yaran o büyük yiğit, evinin kapısından girdiğinde sesini alçaltır, "
-                "Hazreti Fatıma’ya ev işlerinde yardım eder ve çocuklarıyla diz dize oturup oynardı. "
-                "Çünkü gerçek kahramanlık, yalnızca kılıç tutmakta değil, gönül kırmamaktaydı."
+                "Ziya Şakir’in en çok üzerinde durduğu inceliklerden biri de Hazreti Ali’nin evindeki nezaketidir. Cenk meydanlarında düşman saflarını yaran o büyük yiğit, evinin kapısından girdiğinde sesini alçaltır, Hazreti Fâtıma’ya ev işlerinde yardım eder ve çocuklarıyla diz dize oturup oynardı. Çünkü gerçek kahramanlık, yalnızca kılıç tutmakta değil, gönül kırmamaktaydı."
             ),
             "videoPrompt": (
                 "Photorealistic live-action interior shot in warm golden afternoon light. "
@@ -200,10 +171,7 @@ EPISODE = {
             "leadPad": 1.2,
             "tailPad": 1.6,
             "narration": (
-                "Huzur ve kanaatle yoğrulmuş bu mübarek yuva, Hazreti Ali’nin en büyük güç kaynağıdır. "
-                "Ne var ki Mekke müşrikleri Medine’deki bu yükselişi hazmedememektedir. "
-                "Çok yakında İslam tarihinin kaderini belirleyecek büyük cenkler başlayacak; "
-                "ve Hazreti Ali, Allah’ın Aslanı unvanını alacağı meydanlara yürüyecektir."
+                "Huzur ve kanaatle yoğrulmuş bu mübarek yuva, Hazreti Ali’nin en büyük güç kaynağıydı. Ne var ki Mekke müşrikleri Medine’deki bu yükselişi bir türlü hazmedemiyordu. Çok yakında İslam tarihinin kaderini belirleyecek büyük cenkler başlayacak; ve Hazreti Ali, Allah’ın Aslanı unvanını alacağı meydanlara yürüyecekti."
             ),
             "videoPrompt": (
                 "Photorealistic live-action wide shot at golden sunset over Medina's palm groves and distant desert mountains. "
