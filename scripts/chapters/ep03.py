@@ -19,7 +19,7 @@ EPISODE = {
             "leadPad": 1.5,
             "tailPad": 1.0,
             "narration": (
-                "Medine günleri başladığında Hazreti Ali artık yirmili yaşlarının ortasında, vakur ve çalışkan bir delikanlıydı. Geçimini sağlamak için Medine’nin hurma bahçelerinde su çeker, alın teriyle kazandığını da yoksullarla paylaşırdı. Ziya Şakir, onun bu dönemde bile ne bir konağa ne de bir servete heves ettiğini vurgular. Kalbinde ise tek bir mukaddes arzu vardı... Resûlullah’ın sevgili kızı Hazreti Fâtıma ile bir yuva kurmak."
+                "Medine günleri başladığında Hazreti Ali artık yirmili yaşlarının ortasında, vakur ve çalışkan bir delikanlıydı. Geçimini sağlamak için Medine’nin hurma bahçelerinde su çeker, alın teriyle kazandığını da yoksullarla paylaşırdı. Ziya Şakir, onun bu dönemde bile ne bir konağa ne de bir servete heves ettiğini vurgular. Dünya malı şöyle dursun, elinde hiçbir imkânı olmadığı için evlenmeyi bile aklından geçirmiyordu."
             ),
             "videoPrompt": (
                 "Photorealistic live-action daytime shot in a lush 7th-century date palm orchard in Medina. "
@@ -36,7 +36,7 @@ EPISODE = {
             "leadPad": 1.2,
             "tailPad": 1.0,
             "narration": (
-                "Birçok varlıklı sahâbî Hazreti Fâtıma’ya talip olmuş, fakat ilâhî bir işaret beklendiği için kabul edilmemişti. Nihayet Hazreti Ali cesaretini toplayıp huzura vardı; ancak edebinden başını eğip tek kelime edemedi. O mübarek ses, gönlünden geçeni hemen anlayıp tebessümle sordu: Fâtıma’yı istemeye mi geldin yâ Ali? Evet cevabını alınca kızının da rızasını sordu ve bu kutlu evliliğe sevinçle onay verdi."
+                "Birçok varlıklı sahâbî Hazreti Fâtıma’ya talip olmuş, fakat ilâhî bir işaret beklendiği için kabul edilmemişti. Bunun üzerine sahâbîler Hazreti Ali’ye gelip, Resûlullah’a en yakın kişi sensin diyerek onu teşvik ettiler. Ali ise fakirliğinden çekinerek, edebinden başını eğip huzura vardı ve tek kelime edemedi. O mübarek ses, gönlünden geçeni hemen anlayıp tebessümle sordu: Fâtıma’yı istemeye mi geldin yâ Ali? Evet cevabını alınca kızının da rızasını sordu ve bu kutlu evliliğe sevinçle onay verdi."
             ),
             "videoPrompt": (
                 "Photorealistic live-action medium shot inside a serene mud-brick courtyard in Medina. "

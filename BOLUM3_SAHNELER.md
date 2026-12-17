@@ -20,10 +20,10 @@ Photorealistic 35mm cinema wide shot in a sunlit 7th-century date palm orchard i
 Photorealistic 35mm cinema medium shot at the edge of a dusty palm-lined street in Medina. The exact same noble young man from the reference image (emerald-green turban, white-and-brown robes, unarmed, NO sword) smiling gently and placing a handful of fresh dates and small silver coins into the weathered hands of an elderly poor Medinan man in worn period robes. Warm afternoon light, genuine human warmth, 24fps.
 ```
 
-### `ch03_s01_c.mp4` — Gönlündeki Mukaddes Arzu ve Tefekkür
+### `ch03_s01_c.mp4` — Sahâbîlerin Teşviki ve Tevazu
 🟢 **Referans Görsel KULLAN (Kılıçsız):** Hazırladığın **23 yaş referans görselini** yükle.
 ```text
-Photorealistic 35mm cinema close-to-medium shot in a quiet shaded palm courtyard at golden hour. The exact same noble young man from the reference image (emerald-green turban, brown-and-white robes, unarmed, NO sword) looking thoughtfully toward the warm golden light in the distance with a serene, hopeful expression. Gentle evening breeze moving palm shadows, 24fps.
+Photorealistic 35mm cinema medium shot in a quiet shaded palm courtyard at golden hour. Two kindly bearded companions in simple 7th-century linen robes and turbans (NO modern haircuts) speaking warmly and encouragingly to the exact same humble young man from the reference image (emerald-green turban, brown-and-white robes, unarmed, NO sword), who listens modestly with downcast eyes and a gentle, hesitant smile. 24fps.
 ```
 
 ---

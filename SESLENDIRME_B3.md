@@ -10,10 +10,10 @@
 ---
 
 ### `ch03_s01.mp3` — Medine'de Sade Bir Delikanlı
-Medine günleri başladığında Hazreti Ali artık yirmili yaşlarının ortasında, vakur ve çalışkan bir delikanlıydı. Geçimini sağlamak için Medine’nin hurma bahçelerinde su çeker, alın teriyle kazandığını da yoksullarla paylaşırdı. Ziya Şakir, onun bu dönemde bile ne bir konağa ne de bir servete heves ettiğini vurgular. Kalbinde ise tek bir mukaddes arzu vardı... Resûlullah’ın sevgili kızı Hazreti Fâtıma ile bir yuva kurmak.
+Medine günleri başladığında Hazreti Ali artık yirmili yaşlarının ortasında, vakur ve çalışkan bir delikanlıydı. Geçimini sağlamak için Medine’nin hurma bahçelerinde su çeker, alın teriyle kazandığını da yoksullarla paylaşırdı. Ziya Şakir, onun bu dönemde bile ne bir konağa ne de bir servete heves ettiğini vurgular. Dünya malı şöyle dursun, elinde hiçbir imkânı olmadığı için evlenmeyi bile aklından geçirmiyordu.
 
-### `ch03_s02.mp3` — Utangaç Talip ve İlâhî Rıza
-Birçok varlıklı sahâbî Hazreti Fâtıma’ya talip olmuş, fakat ilâhî bir işaret beklendiği için kabul edilmemişti. Nihayet Hazreti Ali cesaretini toplayıp huzura vardı; ancak edebinden başını eğip tek kelime edemedi. O mübarek ses, gönlünden geçeni hemen anlayıp tebessümle sordu: Fâtıma’yı istemeye mi geldin yâ Ali? Evet cevabını alınca kızının da rızasını sordu ve bu kutlu evliliğe sevinçle onay verdi.
+### `ch03_s02.mp3` — Sahâbenin Teşviki ve İlâhî Rıza
+Birçok varlıklı sahâbî Hazreti Fâtıma’ya talip olmuş, fakat ilâhî bir işaret beklendiği için kabul edilmemişti. Bunun üzerine sahâbîler Hazreti Ali’ye gelip, Resûlullah’a en yakın kişi sensin diyerek onu teşvik ettiler. Ali ise fakirliğinden çekinerek, edebinden başını eğip huzura vardı ve tek kelime edemedi. O mübarek ses, gönlünden geçeni hemen anlayıp tebessümle sordu: Fâtıma’yı istemeye mi geldin yâ Ali? Evet cevabını alınca kızının da rızasını sordu ve bu kutlu evliliğe sevinçle onay verdi.
 
 ### `ch03_s03.mp3` — Satılan Zırh ve Mütevazı Mehir
 Mehir olarak neyin var diye sorulduğunda Hazreti Ali’nin cevabı son derece sadeydi: Bir kılıcım, bir devem ve bir de Hutamiyye zırhım var. Kılıç ve devenin kendisine lazım olduğu söylenip yalnızca zırhını satması istendi. Hazreti Osman o zırhı dört yüz seksen dirheme satın aldı; ardından da düğün hediyesi olarak zırhı tekrar Ali’ye geri bağışladı. Tarihin en asil yuvası işte bu helâl ve mütevazı mehirle kuruldu.
