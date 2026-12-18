@@ -1,211 +1,173 @@
 # -*- coding: utf-8 -*-
-"""5. Bölüm: Hendek Cengi — Amr bin Abdüved ile Mübareze (~5 Dakika)"""
+"""5. Bölüm: Vefa, İlim ve Büyük Ayrılık (~5 Dakika) — Ziya Şakir Metnine %100 Sadık"""
 
 EPISODE = {
-    "id": "Bolum05-HendekCengiAmrIleMubareze",
+    "id": "Bolum05-VefaIlimVeBuyukAyrilik",
     "chapterNumber": 5,
-    "part": "III. BÖLÜM • CENKLERİ",
-    "title": "Hendek Cengi — Amr bin Abdüved ile Mübareze",
-    "subtitle": "Medine Savunması ve İmanın Küfre Galibiyeti — Ziya Şakir'in Anlatımıyla",
-    "description": "On bin kişilik Ahzab ordusu, Selman-ı Farisi'nin hendek fikri ve Amr bin Abdüved ile tarihi düello.",
-    "nextEpisodeTitle": "6. Bölüm: Hayber Kalesi'nin Fethi — Hayber Fatihi",
+    "part": "I. BÖLÜM • HAYATI",
+    "title": "Vefa, İlim ve Büyük Ayrılık",
+    "subtitle": "Veda Haccı, Gadir-i Hum, İrtihal, Hz. Fâtıma'nın Vefatı ve Kur'ân'ın Cem'i",
+    "description": "Veda Haccı ve Ehl-i Beyt emaneti, Resulullah'ın hastalığı ve irtihali, gasl vazifesi, Kur'ân'ın cem'i, Hz. Fatıma'nın vefatı ve Medine Medresesi.",
+    "nextEpisodeTitle": "6. Bölüm: Medine Medresesi ve Adalet Güneşi",
     "scenes": [
         {
             "id": "ch05_s01",
-            "title": "On Bin Kişilik Dev Ordu",
-            "subtitleYear": "Medine, 627 — Ahzab Kuşatması",
-            "quote": "“Bütün düşman kabileler Medine’yi boğmak için birleşmişti.”",
-            "quoteSource": "Ziya Şakir — Hazreti Ali Cenkleri",
+            "title": "Veda Haccı ve Yüz Yirmi Dört Bin Mümin",
+            "subtitleYear": "Mekke ve Arafat, Hicri 10",
+            "quote": "“Etrafında yüz yirmi dört bin mümin, artık ayrılık vaktinin yaklaştığını seziyordu.”",
+            "quoteSource": "Ziya Şakir — Hazreti Ali",
             "leadPad": 1.5,
             "tailPad": 1.0,
             "narration": (
-                "Hicretin beşinci yılında Medine en büyük varoluş sınavıyla karşı karşıya kalır. "
-                "Kureyş, Gatafan ve diğer düşman kabileler birleşerek tam on bin kişilik devasa bir orduyla Medine üzerine yürür. "
-                "İslam ordusu ise ancak üç bin kişidir. "
-                "Şehir içinde büyük bir endişe hakimken Selman-ı Farisi’nin tavsiyesiyle Medine’nin açık kuzey yakasına derin ve geniş bir hendek kazılmasına karar verilir."
+                "Hicretin onuncu senesinde Resûlullah Efendimiz, etrafında yüz yirmi dört bin müminle Veda Haccı’na çıktı. Kâbe yedi defa tavaf edildi, Arafat dağına çıkıldı. Yemen’den dönerek bu kutlu kafileye yetişen Hazreti Ali de o mahşerî kalabalığın içindeydi. İnen ayetler ve söylenen veda sözleri, artık büyük ayrılık saatinin yaklaştığını haber veriyordu."
             ),
             "videoPrompt": (
-                "Photorealistic live-action epic wide shot of a massive ancient Arabian army marching across rocky desert plains toward Medina, "
-                "hundreds of dark banners, dust clouds rising behind thousands of footsteps and horses, dramatic overcast sky, 35mm cinema."
+                "Photorealistic 35mm cinema wide panoramic shot of the plain of Arafat in 7th-century Arabia bathed in golden afternoon sun. "
+                "Tens of thousands of pilgrims in simple white ihram garments gathered peacefully in silent reverence around a radiant golden-white light rising softly from the center (NO Prophet figure shown), 24fps."
             ),
         },
         {
             "id": "ch05_s02",
-            "title": "Kazma Kürekle Kazılan Savunma Hattı",
-            "subtitleYear": "Medine Sınırları — Altı Günlük Çetin Emek",
-            "quote": "“Açlıktan karınlarına taş bağlamışlardı ama umutları diriydi.”",
-            "quoteSource": "Ziya Şakir — Hazreti Ali Cenkleri",
+            "title": "Gadir-i Hum ve Ehl-i Beyt Emaneti",
+            "subtitleYear": "Gadir-i Hum — Tarihe Kazınan Hitabe",
+            "quote": "“Ben kimin mevlâsı isem, Ali de onun mevlâsıdır.”",
+            "quoteSource": "Ziya Şakir — Hazreti Ali",
             "leadPad": 1.2,
             "tailPad": 1.0,
             "narration": (
-                "Kış soğuğu ve kıtlık altında bütün sahabe gece gündüz demeden hendek kazar. "
-                "Hazreti Ali de elinde kazmasıyla en ön safta çalışır; kayaları parçalar, toprak taşır. "
-                "Müslümanlar açlıktan karınlarına taş bağlayacak kadar zorlansa da imanları onları ayakta tutar. "
-                "Düşman ordusu Medine önlerine geldiğinde karşılarında daha önce Arap yarımadasında hiç görmedikleri derin bir hendek bulur."
+                "Veda Haccı dönüşünde Gadir-i Hum mevkiinde konaklandı. Resûlullah, ümmetine iki büyük emanet bıraktığını hatırlattı: Allah’ın kitabı Kur’ân ve kendi Ehl-i Beyt’i. Ardından Hazreti Ali’nin faziletini bütün ashaba ilan ederek ‘Ben kimin mevlâsı, yani dostu ve yardımcısı isem, Ali de onun mevlâsıdır’ buyurdu. Oradaki müminlerin gözleri sevinç ve hürmet yaşlarıyla doldu."
             ),
             "videoPrompt": (
-                "Photorealistic live-action historical shot of dozens of 7th-century men in dusty tunics digging a deep defensive trench with iron pickaxes and wooden shovels, "
-                "sweat and dust on faces, realistic rhythmic digging motion, lifting baskets of earth, cold morning mist."
+                "Photorealistic 35mm cinema wide shot at a desert oasis stop in Ghadir Khumm under palm trees. "
+                "A large attentive gathering of companions in white travel robes looking respectfully toward a raised platform illuminated by a pure radiant golden light beam (NO Prophet body shown), with a noble bearded man standing humbly beside the light, 24fps."
             ),
         },
         {
             "id": "ch05_s03",
-            "title": "Kuşatma ve Sinir Harbi",
-            "subtitleYear": "Hendek Boyu — Haftalar Süren Bekleyiş",
-            "quote": "“Ok yağmuru altında gece gündüz nöbet tuttular.”",
-            "quoteSource": "Ziya Şakir — Hazreti Ali Cenkleri",
+            "title": "Hastalık Günlerinde Başucundaki Vefa",
+            "subtitleYear": "Medine, Rebiülevvel Hicri 11",
+            "quote": "“Gece ve gündüz uyumadı; sessiz sedasız gözyaşı döktü.”",
+            "quoteSource": "Ziya Şakir — Hazreti Ali",
             "leadPad": 1.2,
             "tailPad": 1.0,
             "narration": (
-                "Günler ve haftalar boyunca iki ordu hendeğin iki yakasında bekler. "
-                "Soğuk rüzgarlar eserken düşman okçuları durmaksızın ok yağdırır; öte yandan şehir içindeki ihanet haberleri yürekleri daraltır. "
-                "Müslümanlar yorgunluk ve korkuyla sınanırken, Kureyş’in sabrı taşmaya başlar. "
-                "Düşman komutanları hendeği aşabilecekleri dar bir nokta aramaya koyulur."
+                "Medine’ye dönüşten kısa bir süre sonra Resûlullah şiddetli bir humma hastalığına tutuldu. Hazreti Ali sarsılsa da derhâl kendini toparladı; gece gündüz yatağının başucundan ayrılmayarak büyük bir fedakârlıkla hizmet etti. Dışarıda merakla bekleyen ashaba ise kalbindeki ateşi belli etmemeye çalışır, amcası Abbas’ın halifelik sorma teklifini bile derin edebinden dolayı kabul etmezdi."
             ),
             "videoPrompt": (
-                "Photorealistic live-action night camp scene along a deep earthen trench. "
-                "Small flickering campfires, muffled guards in heavy wool cloaks peering across the dark trench, "
-                "cold desert wind blowing sparks and dust, tense atmospheric realism."
+                "Photorealistic 35mm cinema medium shot inside a quiet, dimly lit mud-brick room at night illuminated by a single warm oil lamp. "
+                "A noble bearded man in simple robes sitting vigilantly beside a low woven floor bed bathed in soft pure golden-white light (NO human body shown on the bed), wiping a silent tear with deep devotion, 24fps."
             ),
         },
         {
             "id": "ch05_s04",
-            "title": "Hendeği Aşan Dev: Amr bin Abdüved",
-            "subtitleYear": "Hendek'in En Dar Noktası",
-            "quote": "“Bin atlıya bedel sayılan Amr, atını hendeğin öte yakasına sıçrattı.”",
-            "quoteSource": "Ziya Şakir — Hazreti Ali Cenkleri",
+            "title": "Mescide Son Çıkış ve Gözyaşları",
+            "subtitleYear": "Mescid-i Nebevî — Son Bakış",
+            "quote": "“Ashab, mescidin içinde sevinçle karışık bir heyecan içindeydi.”",
+            "quoteSource": "Ziya Şakir — Hazreti Ali",
             "leadPad": 1.2,
             "tailPad": 1.0,
             "narration": (
-                "Nihayet Kureyş’in en korkulan savaşçısı, Arap yarımadasında tek başına bin atlıya denk sayılan dev cüsseli Amr bin Abdüved öne çıkar. "
-                "Yanında birkaç süvariyle hendeğin en dar yerini bulur ve atını mahmuzlayarak İslam ordusunun tarafına atlar. "
-                "Zırhının içinde heybetle dolaşırken gür sesiyle haykırır: "
-                "Cennete gideceğini söyleyenlerden karşıma çıkacak tek bir yiğit yok mu?"
+                "Hastalığın ağırlaştığı günlerde Resûlullah bir ara mescide çıkmak istedi. Hazreti Ali’nin ve Abbas’ın oğlu Fazl’ın kollarına yaslanarak mescide geldi. Cemaat o mübarek nuru görünce sevinçle dalgalandı. Fakat Ziya Şakir’in anlattığı gibi, bu mescitteki son buluşmaydı; artık vuslat saati gelmişti."
             ),
             "videoPrompt": (
-                "Photorealistic live-action dramatic shot of a massive armored horseman galloping and leaping across a narrow rocky trench edge, "
-                "clods of earth and dust flying under heavy hooves, warriors on the far bank stepping back in awe, lifelike horse physics."
+                "Photorealistic 35mm cinema medium-wide shot inside the sunlit palm-pillar courtyard of early Masjid al-Nabawi. "
+                "Rows of bearded companions turning around with tearful joy and reverence as a pure, luminous golden-white light glides slowly into the mosque doorway supported on the left by a devoted noble companion (NO Prophet body shown), 24fps."
             ),
         },
         {
             "id": "ch05_s05",
-            "title": "Üç Kez Tekrarlanan Sessizlik ve Tek Ses",
-            "subtitleYear": "İslam Safı — İzin İsteyen Ali",
-            "quote": "“O Amr’dır ya Ali, otur!” — “Amr da olsa ben çıkarım ya Resulallah!”",
-            "quoteSource": "Ziya Şakir — Hazreti Ali Cenkleri",
+            "title": "Büyük İrtihal ve Kâinatın Yası",
+            "subtitleYear": "Medine, Hicri 11 — Veda Vakti",
+            "quote": "“Namazlarınızı unutmayınız, kölelerinize iyi bakınız...”",
+            "quoteSource": "Ziya Şakir — Hazreti Ali",
             "leadPad": 1.2,
             "tailPad": 1.0,
             "narration": (
-                "Amr’ın heybeti karşısında bütün orduya derin bir sessizlik çöker. "
-                "Ama o sessizliği yırtan yine Hazreti Ali olur: İzin ver ya Resulallah, ben çıkayım! "
-                "Resulullah, karşındakinin Amr olduğunu hatırlatıp beklemesini söyler. "
-                "Amr ikinci ve üçüncü kez alaycı bir dille meydan okuduğunda da kimseden ses çıkmaz. "
-                "Sonunda Resulullah kendi sarığını Ali’nin başına sarar, kılıcını kuşatır ve onun çıkmasına izin verir."
+                "Son anlarında ümmetine ‘Namazlarınızı unutmayınız, kölelerinize iyi bakınız’ diye vasiyet eden Resûlullah, öğle vakti ruhunu Rabbine teslim etti. Haber yayılınca Hazreti Ali felâketin ağırlığı altında yıkılmamak için bir duvara dayandı. Hazreti Fâtıma ise yanan kalbiyle ‘Ey Rabbinin davetine icabet eden babam!’ diyerek tarihin en dokunaklı mersiyesini söyledi."
             ),
             "videoPrompt": (
-                "Photorealistic live-action medium shot inside the Muslim camp behind the trench. "
-                "Soldiers standing frozen in silence as a determined warrior (matching the reference character: noble dark-bearded Middle Eastern man wearing an emerald-green wrapped turban with a long green shawl draped over his left shoulder, dark brown outer tunic, and white inner robe) steps forward decisively, "
-                "a dignified robed figure (represented strictly as a pure off-camera warm golden light beam with NO human body or face shown) gently wrapping an emerald-green turban around his head, realistic cloth motion and solemn dignity."
+                "Photorealistic 35mm cinema medium shot in a hushed, shadowed mud-brick courtyard in Medina. "
+                "A noble bearded man leaning heavily against an earthen wall in overwhelming silent grief, eyes closed and hand pressed to his chest, while soft evening light fades slowly over the courtyard, 24fps."
             ),
         },
         {
             "id": "ch05_s06",
-            "title": "Tarihin En Büyük Düellosu Başlıyor",
-            "subtitleYear": "Hendek Meydanı — İman ve Küfür",
-            "quote": "“İmanın tamamı, küfrün tamamının karşısına çıktı.”",
-            "quoteSource": "Hz. Muhammed (s.a.v.) — Ziya Şakir",
+            "title": "Son Vazife: “Hayatında Nasıl Tâhir İsen...”",
+            "subtitleYear": "Hâne-i Saadet — Gasl Hizmeti",
+            "quote": "“Hayatında nasıl tâhir isen, mematında da öylece pâk ve tâhirsin.”",
+            "quoteSource": "Hz. Ali — Ziya Şakir",
             "leadPad": 1.2,
             "tailPad": 1.0,
             "narration": (
-                "Hazreti Ali meydana yürürken Resulullah arkasından ellerini açıp dua eder ve o tarihi sözü söyler: "
-                "İşte imanın tamamı, küfrün tamamının karşısına çıktı! "
-                "Ziya Şakir, iki cengâverin karşılaşmasını nefes kesen satırlarla anlatır. "
-                "Hazreti Ali, Amr’a önce İslam’ı, kabul etmezse geri dönmeyi teklif eder. "
-                "Kibirli Amr ise öfkeyle atından inip kendi atının ayaklarını keser ve kılıcını çeker."
+                "Hazreti Ali’yi en ağır ve en şerefli vazife bekliyordu. Resûlullah’ın mübarek naaşını yıkama hizmetini bizzat Ali üstlendi. Metanetini güçlükle koruyarak, boğazında düğümlenen kelimelerle şöyle seslendi: ‘Anam babam sana feda olsun; hayatında nasıl tâhir isen, mematında da öylece pâk ve tâhirsin.’ Ardından vefat ettiği yerde hazırlanan kabre bizzat indirdi."
             ),
             "videoPrompt": (
-                "Photorealistic live-action wide cinematic standoff on dusty desert ground between two armies. "
-                "A towering armored warrior dismounting and drawing a broad sword facing Hazreti Ali (matching the reference character: noble dark-bearded Middle Eastern man wearing an emerald-green wrapped turban with a long green shawl draped over his left shoulder, dark brown outer tunic, and white inner robe, holding the gleaming silver double-pronged Zulfikar sword engraved with black Arabic calligraphy along the blade and a dark ornate curved crossguard) in an emerald-green wrapped turban with a draped green shawl, dark brown tunic, and white inner robe seen from behind, "
-                "hundreds of soldiers watching tensely from both ridges, dramatic golden sunlight."
+                "Photorealistic 35mm cinema respectful medium shot inside a quiet mud-brick room bathed in sacred golden-white light. "
+                "The noble bearded man dipping a clean white linen cloth into a copper basin of warm water with trembling, reverent hands while looking toward a luminous pure white light (NO Prophet body visible), 24fps."
             ),
         },
         {
             "id": "ch05_s07",
-            "title": "Toz Bulutunun İçindeki Çarpışma",
-            "subtitleYear": "Nefeslerin Tutulduğu An",
-            "quote": "“İki kılıcın şakırtısı, gökyüzünü kaplayan toz bulutunun içinden geliyordu.”",
-            "quoteSource": "Ziya Şakir — Hazreti Ali Cenkleri",
+            "title": "Altı Aylık İnziva ve Kur’ân’ın Cem’i",
+            "subtitleYear": "Medine — İlim ve İnziva",
+            "quote": "“Altı ay çalışarak bütün ayetleri nüzul sırasına göre tanzim etti.”",
+            "quoteSource": "Ziya Şakir — Hazreti Ali",
             "leadPad": 1.2,
             "tailPad": 1.0,
             "narration": (
-                "Amr bütün gücüyle Hazreti Ali’nin üzerine atılır ve kalkanını ikiye bölen ağır bir darbe indirir; "
-                "hatta Ali’nin alnında bir yara açılır. "
-                "Ancak çarpışmanın şiddetiyle yerden öylesine yoğun bir toz bulutu yükselir ki iki ordu da göz gözü görmez olur. "
-                "İki taraf da korku ve merak içinde yalnızca birbirine çarpan çeliklerin sesini dinlemektedir."
+                "Bu büyük ayrılığın ardından Hazreti Ali dünya işleriyle alâkasını kesti; bir yandan kederli eşi Hazreti Fâtıma’yı teselli ederken, diğer yandan evinin inziva köşesine çekildi. Ziya Şakir’in belirttiğine göre altı ay boyunca gece gündüz çalışarak Kur’ân-ı Kerim’in bütün ayetlerini nüzul sırasına göre ilk kez bir araya getirip tertip etti."
             ),
             "videoPrompt": (
-                "Photorealistic live-action intense sword duel enveloped in a swirling golden desert dust storm. "
-                "Silhouettes of two warriors clashing shields and blades swiftly, sparks and sand bursts, "
-                "realistic rapid dodging and counter-strikes, 24fps epic battle cinematography."
+                "Photorealistic 35mm cinema medium shot inside a peaceful, dimly lit mud-brick study room at night. "
+                "The noble bearded man seated cross-legged beside a flickering clay oil lamp, carefully arranging and writing Arabic verses on stacked parchment scrolls with deep scholarly focus, 24fps."
             ),
         },
         {
             "id": "ch05_s08",
-            "title": "Tozların Arasından Yükselen Tekbir",
-            "subtitleYear": "Zafer Nidası — Allahu Ekber!",
-            "quote": "“Ali’nin Hendek günü vurduğu bir darbe, bütün insanların ibadetinden hayırlıdır.”",
-            "quoteSource": "Ziya Şakir — Hazreti Ali Cenkleri",
+            "title": "Fedek Hüznü ve Hazreti Fâtıma’nın Hasreti",
+            "subtitleYear": "Medine — Babaya Hasret",
+            "quote": "“Bütün hayatı mahrumiyetler içinde geçtiği hâlde şikâyet etmemişti.”",
+            "quoteSource": "Ziya Şakir — Hazreti Ali",
             "leadPad": 1.2,
             "tailPad": 1.0,
             "narration": (
-                "Tam o gerilim anında toz bulutunun içinden gökleri titreten gür bir ses yükselir: Allahu Ekber! "
-                "Tozlar dağıldığında, yenilmez sanılan Amr bin Abdüved’in yerde cansız yattığı, "
-                "Hazreti Ali’nin ise Zülfikar’ı elinde dimdik ayakta durduğu görülür. "
-                "Ali, yenilen rakibinin zırhına bile dokunmadan geri döner; çünkü o ganimet için değil, Allah rızası için savaşmıştır."
+                "Fedek hurmalığı meselesinin ardından kalbi büsbütün kırılan Hazreti Fâtıma, babasının hasretine dayanamıyordu. Sık sık Resûlullah’ın kabrini ziyaret eder, gözyaşları içinde mersiyeler söylerdi. Ailesinin geçimi için çalışmaya giden Hazreti Ali bile, her an eşini kaybetme korkusuyla evinden uzaklaşamaz hâle gelmişti."
             ),
             "videoPrompt": (
-                "Photorealistic live-action dramatic reveal as thick golden dust clears slowly on the desert floor. "
-                "One victorious warrior seen from behind standing upright with sword lowered, while watching Muslim soldiers raise their arms in triumphant awe, "
-                "natural light breaking through haze, realistic emotion."
+                "Photorealistic 35mm cinema medium shot inside a quiet, shaded mud-brick courtyard near a simple earthen grave mound. "
+                "A modest 7th-century Arabian woman in a loose dark cloak and full headscarf seen strictly from behind (no face shown), kneeling in silent sorrow with bowed head under soft golden twilight, 24fps."
             ),
         },
         {
             "id": "ch05_s09",
-            "title": "Düşman Saflarında Panik ve Fırtına",
-            "subtitleYear": "Ahzab Ordusunun Çözülüşü",
-            "quote": "“Amr’ın düşüşüyle on bin kişilik ordunun beli kırıldı.”",
-            "quoteSource": "Ziya Şakir — Hazreti Ali Cenkleri",
+            "title": "Hazreti Fâtıma’nın Vefatı ve Baki’ye Veda",
+            "subtitleYear": "Medine, Baki Kabristanı",
+            "quote": "“Beni bizzat sen al, götür; Baki’ kabristanına defnet yâ Ali.”",
+            "quoteSource": "Hz. Fâtıma — Ziya Şakir",
             "leadPad": 1.2,
             "tailPad": 1.0,
             "narration": (
-                "Amr’ın öldürülmesiyle Kureyş ordusunun bütün morali çöker; yanındaki diğer süvariler arkalarına bakmadan hendeğin gerisine kaçarlar. "
-                "O gece çölden çıkan şiddetli bir kasırga müşriklerin çadırlarını söker, kazanlarını devirir. "
-                "İçlerine düşen korku ve soğuğun etkisiyle on bin kişilik ordu sabah olmadan kuşatmayı kaldırıp dağılır."
+                "Çok geçmeden o ince ruhlu, vefalı eş de son saatine erişti. Kendi elleriyle yıkanıp temiz bir gömlek giyen Hazreti Fâtıma, Hazreti Ali’yi yanına çağırdı: ‘Artık son dakikalarım yaklaştı; öldükten sonra naaşıma kimsenin elini sürdürme, beni bizzat sen götürüp Baki’ kabristanına defnet.’ Gece sessizliğinde iki cihan çiçeği toprağa emanet edildi."
             ),
             "videoPrompt": (
-                "Photorealistic live-action night storm in a desert military camp. "
-                "Fierce wind whipping canvas tents, blowing sand and embers across the ground, soldiers scrambling in darkness to pack horses and retreat, "
-                "realistic wind physics and dramatic storm lighting."
+                "Photorealistic 35mm cinema wide night shot under a starry sky at Baqi cemetery outside Medina. "
+                "The noble bearded man standing quietly beside a freshly covered humble earthen grave lit only by a single distant lantern, head bowed in deep, dignified sorrow, 24fps."
             ),
         },
         {
             "id": "ch05_s10",
-            "title": "Savunmadan Taarruza Geçiş",
-            "subtitleYear": "Medine'nin Kurtuluşu",
-            "quote": "“Artık biz onların üzerine gideceğiz, onlar bizim üzerimize gelemeyecek!”",
-            "quoteSource": "Hz. Muhammed (s.a.v.) — Ziya Şakir",
-            "leadPad": 1.2,
-            "tailPad": 1.6,
+            "title": "Medine Medresesi: İlk İlim Müessesesi",
+            "subtitleYear": "Medine Mescitleri — İlim Işığı",
+            "quote": "“Sonraları Medine Medresesi adını alan ilk dinî ilimler müessesesini kurdu.”",
+            "quoteSource": "Ziya Şakir — Hazreti Ali",
+            "leadPad": 1.5,
+            "tailPad": 1.5,
             "narration": (
-                "Hendek zaferiyle birlikte Medine üzerindeki ölüm tehdidi tamamen ortadan kalkar. "
-                "Ziya Şakir’in belirttiği gibi bu savaş, Müslümanların savunma döneminin sonu, fetih döneminin ise başlangıcıdır. "
-                "Şimdi sırada, Arap yarımadasının en aşılmaz taş kaleleriyle çevrili Hayber vardır. "
-                "Ve Hayber’in demir kapılarını sökecek el, yine Hazreti Ali’nin eli olacaktır."
+                "İki büyük kaybın acısını içine gömen Hazreti Ali, kendini tamamen ilme ve ümmeti aydınlatmaya adadı. Yalnızca namaz vakitlerinde evinden çıkar, Medine camilerinde halka vaaz ve dersler verirdi. Ziya Şakir’in kaydettiği gibi, onun etrafında toplanan talebeler sonraları ‘Medine Medresesi’ adını alacak olan İslâm’ın ilk ilim müessesesini meydana getirdiler."
             ),
             "videoPrompt": (
-                "Photorealistic live-action sunrise wide shot over the now-quiet defensive trench outside Medina. "
-                "Morning sun illuminating victorious warriors standing calmly along the earthen ridge looking toward the open horizon, "
-                "banners waving steadily in morning breeze, hopeful epic tone."
+                "Photorealistic 35mm cinema wide shot inside a sunlit 7th-century mosque courtyard in Medina. "
+                "The exact same noble bearded scholar seated beside a palm-trunk pillar, teaching a circle of attentive young students holding wooden writing boards and parchment scrolls, warm morning sunbeams illuminating the gathering, 24fps."
             ),
         },
     ],

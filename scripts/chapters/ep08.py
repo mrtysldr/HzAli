@@ -1,207 +1,171 @@
 # -*- coding: utf-8 -*-
-"""8. Bölüm: Halifelik Dönemi, Adalet ve Şehadeti (~5 Dakika)"""
+"""8. Bölüm: Hazreti Ali'nin Öğütleri ve Ölümsüz Mirası (~5 Dakika) — Ziya Şakir Metnine %100 Sadık"""
 
 EPISODE = {
-    "id": "Bolum08-HalifelikAdaletVeSehadeti",
+    "id": "Bolum08-OgutleriVeOlumsuzMirasi",
     "chapterNumber": 8,
-    "part": "I. BÖLÜM • HAYATI",
-    "title": "Halifelik Dönemi, Adalet ve Şehadeti",
-    "subtitle": "Kûfe'de Mütevazı Devlet Yönetimi ve Mihrapta Veda — Büyük Final",
-    "description": "Hz. Ali'nin halifeliği, beytülmaldaki eşsiz hassasiyeti, iç fitnelerle imtihanı ve Kûfe Mescidi'nde şehadeti.",
-    "nextEpisodeTitle": "Dizi Finali — Ziya Şakir'in Eserinin Tamamı",
+    "part": "II. BÖLÜM • ÖĞÜTLERİ VE MİRASI",
+    "title": "Hazreti Ali’nin Öğütleri ve Ölümsüz Mirası",
+    "subtitle": "Ebû Türâb, Adalet Ahitnamesi ve Asırları Aşan Hikmet",
+    "description": "Ebû Türâb künyesi, Kadı huzurunda eşitlik, Mâlik el-Eşter'e ahitnamesi, ilmi ve Ziya Şakir'in derlediği ölümsüz öğütleriyle büyük final.",
+    "nextEpisodeTitle": None,
     "scenes": [
         {
             "id": "ch08_s01",
-            "title": "Zor Zamanların Halifesi",
-            "subtitleYear": "Medine ve Kûfe, 656 — Ağır Sorumluluk",
-            "quote": "“Makam için değil, bozulan adaleti yeniden kurmak için kabul etti.”",
+            "title": "En Sevdiği Künye: Ebû Türâb",
+            "subtitleYear": "Ziya Şakir — Sima ve Tevazu",
+            "quote": "“Çok mütevazı olmasına rağmen, şahane bir simaya ve düzgün bir endama malikti.”",
             "quoteSource": "Ziya Şakir — Hazreti Ali",
             "leadPad": 1.5,
             "tailPad": 1.0,
             "narration": (
-                "Hicretin otuz beşinci yılında İslam toplumu derin bir sarsıntının içine sürüklenmişti. "
-                "Medine halkı ve sahabenin ileri gelenleri Hazreti Ali’nin kapısına gelip halifelik görevini üstlenmesini istediğinde, "
-                "o bu ağır yükü istemeyerek de olsa yalnızca adaleti yeniden tesis etmek için kabul etti. "
-                "Ve ilk iş olarak, idari merkezi daha stratejik bir nokta olan Kûfe şehrine taşıdı."
+                "Ziya Şakir, Hazreti Ali’nin şahsiyetini anlatırken onun tevazusunu öne çıkarır. Pek çok unvanı vardı ama en çok Resûlullah’ın kendisine verdiği ‘Ebû Türâb’, yani ‘Toprağın Babası’ künyesini severdi. Buğday tenli, kara gözlü, vakur ve şahane simalı bu büyük insan, dünyaya bir an bile meyletmeden halkın arasında sade bir kul olarak yaşadı."
             ),
             "videoPrompt": (
-                "Photorealistic live-action wide shot of 7th-century Kufa city gates and palm-lined mud-brick avenues at golden afternoon, "
-                "citizens and mounted riders moving through dusty streets, banners waving gently, authentic historical epic atmosphere."
+                "Photorealistic 35mm cinema medium shot inside a quiet, sunlit mud-brick courtyard in Medina. "
+                "The noble mature bearded scholar in simple clean linen robes smiling gently with serene humility as warm morning sunlight falls across his face, 24fps."
             ),
         },
         {
             "id": "ch08_s02",
-            "title": "Yamalı Hırka ve Halkla İç İçe",
-            "subtitleYear": "Kûfe Çarşısı — Saraysız Bir Lider",
-            "quote": "“Halife olmuştu ama hâlâ kendi yamalı hırkasını giyiyordu.”",
+            "title": "Kadı Önünde Eşitlik",
+            "subtitleYear": "Kûfe — Hukukun Üstünlüğü",
+            "quote": "“Devletin bir akçesini dahi alıp nefsine sarf etmemiş, pek cüzi bir maaşla geçinmişti.”",
             "quoteSource": "Ziya Şakir — Hazreti Ali",
             "leadPad": 1.2,
             "tailPad": 1.0,
             "narration": (
-                "Dünyanın en büyük devletlerinden birinin başkanı olmasına rağmen Hazreti Ali ne bir saraya yerleşti ne de etrafına muhafız ordusu dizdi. "
-                "Yamalı hırkasıyla Kûfe çarşısında tek başına yürür, esnafı dolaşıp ölçü ve tartıda hile yapılmaması için öğüt verirdi. "
-                "Elinde yalnızca bir kırbaç değil, halkının yüreğine dokunan baba şefkati vardı."
+                "Hazreti Ali, devlet hazinesinden tek bir akçe bile şahsına harcamamış, en küçük adaletsizliğe dahi geçit vermemişti. Bir gün sıradan bir vatandaşla yaşadığı hukuki ihtilafta Kadı’nın huzuruna davet edilince, Emirü’l-Mü’minin sıfatını bir kenara bırakıp herkes gibi eşit şartlarda yargılandı. Çünkü ona göre adalet, halife ile halkı aynı terazide tutmaktı."
             ),
             "videoPrompt": (
-                "Photorealistic live-action daytime tracking shot in a bustling 7th-century Kufa market. "
-                "A dignified leader in simple patched linen robes seen from behind walking calmly among spice and grain merchants, "
-                "stopping briefly to greet an elder vendor, natural crowd movement and warm sunlight."
+                "Photorealistic 35mm cinema medium shot inside a modest 7th-century Kufa court room. "
+                "The mature grey-bearded Caliph in simple patched robes sitting humbly side by side on the same level as an ordinary townsman before a seated judge, respectful legal dignity, 24fps."
             ),
         },
         {
             "id": "ch08_s03",
-            "title": "Beytülmalın Mumu ve Kardeşi Akil",
-            "subtitleYear": "Kûfe — Devlet Malında Eşsiz Hassasiyet",
-            "quote": "“Özel işini konuşacaksan devletin mumunu söndür!”",
-            "quoteSource": "Ziya Şakir — Hazreti Ali",
+            "title": "Mâlik el-Eşter’e Ahitname — I",
+            "subtitleYear": "Yönetim ve Merhamet Düsturu",
+            "quote": "“İdarende bulunan halka iyi davran; üzerlerindeki yükleri hafiflet.”",
+            "quoteSource": "Hz. Ali — Ziya Şakir",
             "leadPad": 1.2,
             "tailPad": 1.0,
             "narration": (
-                "Hazreti Ali’nin devlet hazinesi yani beytülmal konusundaki titizliği tarihe altın harflerle yazılmıştır. "
-                "Bir gece devlet işlerini görürken öz kardeşi Akil yanına gelip geçim sıkıntısından bahsetmek ister. "
-                "Hazreti Ali hemen masadaki devletin mumunu söndürür ve kendi parasıyla aldığı mumu yakar. "
-                "Şaşıran kardeşine şu cevabı verir: Az önce milletin işini görüyordum, şimdi şahsi meselemizi konuşacağız; devletin yağıyla özel sohbet edilmez."
+                "Mısır valisi Mâlik el-Eşter’e gönderdiği emirname, insanlık tarihinin en büyük adalet belgelerinden biridir. Şöyle yazar Hazreti Ali: ‘Yâ Mâlik! Birinci emrim şeriatın ahkâmına riayet etmektir. Nefsine uyma. Halkı hoş tut, muhabbetlerini kazanmak istersen haklarında iyi zan besle ve üzerlerindeki ağır yükleri hafiflet.’"
             ),
             "videoPrompt": (
-                "Photorealistic live-action night interior shot inside a humble governance room. "
-                "Two clay oil lamps on a simple wooden desk, a hand gently snuffing out one flame with a thin wisp of smoke rising naturally, "
-                "while the second lamp casts warm golden light, lifelike realism."
+                "Photorealistic 35mm cinema medium shot inside a quiet mud-brick study lit by warm morning sunbeams. "
+                "The mature grey-bearded Caliph writing intently with a reed pen on a long parchment scroll, handing the sealed decree thoughtfully to a loyal commander standing respectfully, 24fps."
             ),
         },
         {
             "id": "ch08_s04",
-            "title": "İç Fitnelerle İmtihan",
-            "subtitleYear": "Cemel, Sıffin ve Nehrevan",
-            "quote": "“Müslüman kanı dökülmesin diye son ana kadar barış için çırpındı.”",
-            "quoteSource": "Ziya Şakir — Hazreti Ali",
+            "title": "Mâlik el-Eşter’e Ahitname — II",
+            "subtitleYear": "Adalet ve Ahde Vefa",
+            "quote": "“Zinhar nahak yere kan dökme; zâlimin hasmı ise Cenâb-ı Allah’tır.”",
+            "quoteSource": "Hz. Ali — Ziya Şakir",
             "leadPad": 1.2,
             "tailPad": 1.0,
             "narration": (
-                "Ne var ki onun bu katıksız adaletinden ve ayrıcalıkları kaldırmasından rahatsız olanlar boş durmadı. "
-                "Dört yıl boyunca Cemel, Sıffin ve Nehrevan gibi acı iç savaşlarla sınandı. "
-                "Ziya Şakir’in vurguladığı gibi Hazreti Ali, her seferinde önce barış elçileri gönderdi; "
-                "kardeş kanı dökülmemesi için elinden geleni yaptı ama hak bildiği yoldan zerre kadar taviz vermedi."
+                "Ahitnamenin devamında şu tarihî uyarı yer alır: ‘Verdiğin sözden ve ahitten dönme! Zinhar haksız yere kan dökme; çünkü beyhude yere kan dökmek büyük zulüm ve günahtır. Zâlimin hasmı ise Cenâb-ı Allah’tır.’ Ziya Şakir, bin üç yüz küsur sene önce yazılan bu satırların her cümlesinin ayrı bir hikmet hazinesi olduğunu vurgular."
             ),
             "videoPrompt": (
-                "Photorealistic live-action dramatic wide shot of a dusty desert horizon at dusk with distant campfires of opposing camps, "
-                "a lone messenger on horseback galloping calmly across the no-man's-land carrying a white peace banner, somber epic tone."
+                "Photorealistic 35mm cinema close-to-medium shot of an open parchment scroll with crisp classical Arabic calligraphy resting beside a brass inkwell on a wooden desk, bathed in warm golden afternoon light, 24fps."
             ),
         },
         {
             "id": "ch08_s05",
-            "title": "Haricilerin Karanlık Pususu",
-            "subtitleYear": "Mekke ve Kûfe — Suikast Kararı",
-            "quote": "“Hakikati göremeyen gözler, adaletin güneşiyle savaşa tutuştu.”",
+            "title": "İlmin Kapısı ve Fesahat",
+            "subtitleYear": "586 Hadis ve Kur’ân Tefsiri",
+            "quote": "“Bütün ömrünce İslâm’ın ilim ve ahlâk ile kaim olduğunu telkin etmişti.”",
             "quoteSource": "Ziya Şakir — Hazreti Ali",
             "leadPad": 1.2,
             "tailPad": 1.0,
             "narration": (
-                "Nehrevan’da yenilgiye uğrayan Haricilerden üç kişi Mekke’de gizlice bir araya gelip karanlık bir suikast planı hazırlar. "
-                "İçlerinden İbn-i Mülcem adlı gözü dönmüş kişi, zehirli bir hançer hazırlayarak Kûfe’ye doğru yola çıkar. "
-                "On dokuzuncu Ramazan gecesi geldiğinde Kûfe sokaklarına derin bir sessizlik çöker. "
-                "Hazreti Ali ise o gece yıldızlara bakıp vaktin yaklaştığını hissetmiş gibidir."
+                "Hazreti Ali, İslâm’ın en kuvvetli ilim ve fikir cephesiydi. Ayetleri en açık manalarıyla tefsir eder, Resûlullah’tan rivayet ettiği beş yüz seksen altı hadis-i şerifle ümmete ışık tutardı. En ağır mahrumiyetler içinde bile ilmini asla dünyevî kazanç ihtirasına alet etmemişti."
             ),
             "videoPrompt": (
-                "Photorealistic live-action tense night shot in a dark narrow stone alley in Kufa. "
-                "A shadowy hooded figure wrapping a cloth around a curved dagger under pale moonlight, "
-                "cold night wind blowing dust, ominous cinematic shadows."
+                "Photorealistic 35mm cinema wide shot inside a sunlit 7th-century mosque courtyard. "
+                "The noble grey-bearded scholar surrounded by attentive students holding parchment scrolls and wooden tablets, speaking with serene wisdom as golden light filters through palm fronds, 24fps."
             ),
         },
         {
             "id": "ch08_s06",
-            "title": "Seher Vakti Mescide Yürüyüş",
-            "subtitleYear": "19 Ramazan 661 — Sabah Ezanı",
-            "quote": "“Ey insanlar, namaza! Namaza!”",
-            "quoteSource": "Hz. Ali — Kûfe Mescidi",
+            "title": "Sabır, Tahammül ve Kalp Temizliği",
+            "subtitleYear": "Hazreti Ali’nin Öğütlerinden",
+            "quote": "“Kimseye karşı kalbinde buğz besleme; kimseye hiddet ve şiddet gösterme.”",
+            "quoteSource": "Ziya Şakir — Hazreti Ali ve Öğütleri",
             "leadPad": 1.2,
             "tailPad": 1.0,
             "narration": (
-                "Ramazan ayının on dokuzuncu gecesi, seher vakti yaklaşırken Hazreti Ali abdestini alıp evinden çıkar. "
-                "Yol boyunca uyuyanları namaza uyandırarak Kûfe Mescidi’ne doğru yürür: Ey insanlar, namaza! "
-                "Avludaki kazların bile kanat çırpıp feryat etmesi üzerine yanındakilere döner ve sakin bir sesle şöyle der: "
-                "Onları bırakın, bunlar ağlaşanlardır."
+                "Ziya Şakir’in derlediği öğütlerde Hazreti Ali insan ruhuna şöyle seslenir: ‘Hayatın karşına çıkardığı müşkül hadiselere sabır ve tahammül et. Onları hiç kimseden bilme. Kimseye karşı kalbinde kin ve düşmanlık besleme; kimseye hiddet ve şiddet gösterme. Böyle hareket edersen en büyük güçlükleri bile yenersin.’"
             ),
             "videoPrompt": (
-                "Photorealistic live-action pre-dawn scene in a serene blue-lit courtyard outside Kufa mosque. "
-                "A dignified figure (matching the reference character: noble dark-bearded Middle Eastern man wearing an emerald-green wrapped turban with a long green shawl draped over his left shoulder, dark brown outer tunic, and white inner robe) walking calmly toward arched stone doorways, "
-                "soft blue dawn mist, realistic gentle stride and flowing cloak."
+                "Photorealistic 35mm cinema serene wide shot of a tranquil desert oasis at dawn, clear water reflecting soft pink and golden morning sky while palm leaves sway gently in a calm breeze, peaceful spiritual symbolism, 24fps."
             ),
         },
         {
             "id": "ch08_s07",
-            "title": "Mihrapta Veda — Füztü bi-Rabbil-Kâbe",
-            "subtitleYear": "Kûfe Mescidi — Mihrap",
-            "quote": "“Füztü bi-Rabbil-Kâbe! Kâbe’nin Rabbine andolsun ki kurtuldum!”",
-            "quoteSource": "Hz. Ali'nin Son Sözü — Ziya Şakir",
+            "title": "İhtiras, Fazilet ve Gerçek Dostluk",
+            "subtitleYear": "Hikmetli Vecizeler",
+            "quote": "“Açık kalp ile konuşan düşman, içten pazarlıklı dosttan çok iyidir.”",
+            "quoteSource": "Ziya Şakir — Hazreti Ali ve Öğütleri",
             "leadPad": 1.2,
             "tailPad": 1.0,
             "narration": (
-                "Sabah namazının ilk rekâtında secdeye vardığı anda, karanlıkta pusuya yatan İbn-i Mülcem zehirli hançerini Hazreti Ali’nin başına indirir. "
-                "Mübarek alnından süzülen kanlar sakalını boyarken, Kâbe’nin içinde başlayan o büyük ömrün dudaklarından şu ölümsüz söz dökülür: "
-                "Füztü bi-Rabbil-Kâbe! Yani Kâbe’nin Rabbine andolsun ki kurtuldum!"
+                "Asırları aşan şu vecizeler hâlâ kulaklarda çınlar: ‘Açık kalp ile konuşan düşman, içten pazarlıklı dosttan çok iyidir. İhtiras, feyiz ve kemalin en büyük düşmanıdır. Fazilet sahibinin kıymetini ancak fazilet sahibi olanlar bilir. Akıllı bir insan fakir olabilir; fakat o, hiç kimsenin sadakasına muhtaç değildir.’"
             ),
             "videoPrompt": (
-                "Photorealistic live-action solemn interior shot inside Kufa stone mosque at dawn. "
-                "Shafts of soft morning light piercing high arched windows onto prayer mats, "
-                "worshippers turning swiftly in shock and rushing toward the stone mihrab, respectful silhouette framing, 35mm film."
+                "Photorealistic 35mm cinema medium shot in a shaded stone courtyard. "
+                "The mature grey-bearded scholar sitting calmly beside a clay water jar, speaking thoughtfully with quiet dignity to a young seeker seated respectfully across from him, 24fps."
             ),
         },
         {
             "id": "ch08_s08",
-            "title": "Katiline Bile Adalet ve Merhamet",
-            "subtitleYear": "Son Günleri — Evdeki Vasiyet",
-            "quote": "“Yediklerinizden ona da yedirin; eğer ölürsem ona tek darbeden fazla vurmayın.”",
-            "quoteSource": "Hz. Ali — Son Vasiyeti",
+            "title": "Haksızlık Önünde Eğilmemek",
+            "subtitleYear": "İzzet ve Şeref Öğüdü",
+            "quote": "“Haksızlık önünde eğilmeyiniz; yoksa şerefinizi de kaybedersiniz.”",
+            "quoteSource": "Ziya Şakir — Hazreti Ali ve Öğütleri",
             "leadPad": 1.2,
             "tailPad": 1.0,
             "narration": (
-                "Zehir bütün vücuduna yayılırken evine getirilen Hazreti Ali, son nefeslerinde bile adalet dersinden vazgeçmez. "
-                "Katili yakalanıp getirildiğinde oğulları Hasan ve Hüseyin’e döner: "
-                "Ona iyi davranın, yediğinizden yedirin, içtiğinizden içirin. "
-                "Eğer yaşarsam hakkımda ne yapacağıma ben karar veririm; eğer vefat edersem ona yalnızca tek bir kısas darbesi vurun, sakın işkence etmeyin."
+                "Hazreti Ali’nin haysiyet ölçüleri berraktır: ‘Hayatı azaltan âfetlerden biri de hasettir. İyilik ediniz; onun mukabilinde fenalık göreceğinizi katiyen aklınıza getirmeyiniz. Ve haksızlık önünde asla eğilmeyiniz; çünkü haksızla beraber şerefinizi de kaybedersiniz.’"
             ),
             "videoPrompt": (
-                "Photorealistic live-action quiet, emotional interior scene in warm amber lamp light. "
-                "Close companions and sons gathered silently around a woven floor bed in deep sorrow, listening intently, "
-                "natural tears and subtle breathing, respectful historical drama."
+                "Photorealistic 35mm cinema dramatic medium-wide shot on a sunlit rocky plateau overlooking the desert. "
+                "The noble grey-bearded scholar standing tall and unyielding against strong desert winds, his cloak billowing around him with quiet moral strength, 24fps."
             ),
         },
         {
             "id": "ch08_s09",
-            "title": "21 Ramazan: Yıldızların Söndüğü Gece",
-            "subtitleYear": "21 Ramazan 661 — Necef'e Doğru",
-            "quote": "“Dünya bir gölgeydi, o ise ebedi nura kavuştu.”",
-            "quoteSource": "Ziya Şakir — Hazreti Ali",
+            "title": "Öldükten Sonra da Yaşamak",
+            "subtitleYear": "Ölümsüz Eser Bırakmak",
+            "quote": "“Öldükten sonra da yaşamak isterseniz, ölmez bir eser bırakınız.”",
+            "quoteSource": "Ziya Şakir — Hazreti Ali ve Öğütleri",
             "leadPad": 1.2,
             "tailPad": 1.0,
             "narration": (
-                "Hicretin kırkıncı yılı, Ramazan’ın yirmi birinci gecesi, altmış üç yaşındaki Allah’ın Aslanı ruhunu teslim eder. "
-                "Kûfe sokakları yetimlerin ve yoksulların feryatlarıyla yankılanır; çünkü geceleri kapılarına gizlice ekmek bırakan o görünmez el artık yoktur. "
-                "Cenazesi oğulları tarafından gece karanlığında sessizce Kûfe dışındaki Necef topraklarına defnedilir."
+                "Ve işte onun bütün ömrünü özetleyen o ölümsüz öğüt: ‘Öldükten sonra da yaşamak isterseniz, ölmez bir eser bırakınız.’ Hazreti Ali geride yalnızca fetihler değil; ilim, merhamet, adalet, doğruluk ve sarsılmaz bir ahlâk abidesi bırakarak gönüllerde yaşamaya devam etti."
             ),
             "videoPrompt": (
-                "Photorealistic live-action solemn night procession across the quiet desert outside Kufa under a vast starry sky. "
-                "A small group of mourners in dark cloaks carrying a simple bier calmly by faint lantern light, "
-                "gentle desert breeze, deeply moving spiritual atmosphere."
+                "Photorealistic 35mm cinema artistic medium shot inside an ancient sunlit library room. "
+                "Warm golden sunbeams illuminating stacked leather-bound manuscripts and parchment scrolls on carved wooden shelves, timeless legacy of knowledge and wisdom, 24fps."
             ),
         },
         {
             "id": "ch08_s10",
-            "title": "Sonsuza Dek Yaşayan Destan",
-            "subtitleYear": "Ziya Şakir'in Eserinden İnsanlığa",
-            "quote": "“Cesareti, ilmi ve adaletiyle gönüllerin ebedi sultanı Hazreti Ali...”",
-            "quoteSource": "Ziya Şakir — Hazreti Ali: Hayatı, Öğütleri, Cenkleri",
-            "leadPad": 1.2,
+            "title": "Allah’ın Aslanı’na Veda",
+            "subtitleYear": "Mekke’den Kûfe’ye — Ebedî İman Destanı",
+            "quote": "“İslâmiyet’in hem kılıcı hem kalemi; Allah’ın Aslanı Hazreti Ali...”",
+            "quoteSource": "Ziya Şakir — Hazreti Ali",
+            "leadPad": 1.5,
             "tailPad": 2.0,
             "narration": (
-                "Kâbe’nin içinde başlayıp Kûfe’nin mihrabında son bulan bu altmış üç yıllık mübarek ömür; "
-                "bize cesaretin merhametle, ilmin tevazuuyla ve yönetimin adaletle birleştiğinde bir insanın nasıl ölümsüzleştiğini gösterdi. "
-                "Ziya Şakir’in kaleminden Hazreti Ali’nin hayatı, öğütleri ve cenkleri, hakikat yolunda yürüyen her gönülde yaşamaya devam edecektir."
+                "Mekke’de Resûlullah’ın dizinin dibinde başlayan o nurlu yolculuk; Hicret gecesinin fedakârlığıyla, Medine’nin mütevazı yuvasıyla, Bedir’den Hayber’e cenk meydanlarıyla, ilim meclisleriyle ve Kûfe’deki şehadetle tamamlandı. Ziya Şakir’in kaleminden dökülen bu hayat, asırlar geçse de hakikati arayan her gönle yol göstermeye devam edecektir."
             ),
             "videoPrompt": (
-                "Photorealistic live-action grand finale wide shot at golden sunrise over the tranquil Arabian desert. "
-                "Warm radiant sunbeams breaking over distant hills and date palms, peaceful wind sweeping golden sand gently, "
-                "timeless majestic cinema look, 35mm film."
+                "Photorealistic 35mm cinema sweeping wide shot at golden sunset over the tranquil Arabian desert horizon. "
+                "Warm radiant golden sunlight breaking through soft clouds over ancient palm groves and distant minarets, peaceful eternal serenity, 24fps."
             ),
         },
     ],

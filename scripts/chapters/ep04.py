@@ -1,212 +1,174 @@
 # -*- coding: utf-8 -*-
-"""4. Bölüm: Bedir ve Uhud Cenkleri — Allah'ın Aslanı (~5 Dakika)"""
+"""4. Bölüm: Allah'ın Aslanı Mübareze Meydanlarında (~5 Dakika) — Ziya Şakir Metnine %100 Sadık"""
 
 EPISODE = {
-    "id": "Bolum04-BedirVeUhudCenkleri",
+    "id": "Bolum04-AllahinAslaniMubareze",
     "chapterNumber": 4,
-    "part": "III. BÖLÜM • CENKLERİ",
-    "title": "Bedir ve Uhud Cenkleri — Allah'ın Aslanı",
-    "subtitle": "Esedullah ve Zülfikar'ın Şanlı Destanı — Ziya Şakir'in Anlatımıyla",
-    "description": "Bedir'de ilk teke tek mübareze, zafer, Uhud'un en kritik anında Hz. Ali'nin sarsılmaz müdafaası ve Zülfikar nidası.",
-    "nextEpisodeTitle": "5. Bölüm: Hendek Cengi — Amr bin Abdüved ile Mübareze",
+    "part": "I. BÖLÜM • HAYATI",
+    "title": "Allah'ın Aslanı Mübareze Meydanlarında",
+    "subtitle": "Bedir, Uhud, Hendek, Hayber ve Mekke'nin Fethi",
+    "description": "Bedir sancağı ve hediye kılıç, Uhud'da Ebu Sa'd'a merhamet, Hendek'te Abdûd, Hayber'de Merhab ve kale kapısı, Hudeybiye, Mekke'nin fethi ve Yemen.",
+    "nextEpisodeTitle": "5. Bölüm: Vefa, İlim ve Büyük Ayrılık",
     "scenes": [
         {
             "id": "ch04_s01",
-            "title": "Bedir Vadisinde Üç Yüz On Üç Yiğit",
-            "subtitleYear": "Bedir, 624 — İki Ordunun Karşılaşması",
-            "quote": "“Sayıca azdılar ama yüreklerindeki iman dağlardan ağırdı.”",
-            "quoteSource": "Ziya Şakir — Hazreti Ali Cenkleri",
+            "title": "Bedir Meydanında İlk Sancak",
+            "subtitleYear": "Bedir, 624 — İslâm'ın İlk Büyük Zaferi",
+            "quote": "“İslâm ordusunun bir kere bile mağlubiyet görmemiş en baş mübariziydi.”",
+            "quoteSource": "Ziya Şakir — Hazreti Ali",
             "leadPad": 1.5,
             "tailPad": 1.0,
             "narration": (
-                "Ziya Şakir’in nefes kesen cenk sayfaları Hicret’in ikinci yılında, Bedir vadisinde açılır. "
-                "Kureyş’in bin kişilik zırhlı ordusuna karşı, Resulullah’ın yanında yalnızca üç yüz on üç mücahit vardır. "
-                "Çoğunun kılıcı bile tam değildir; sadece iki at ve yetmiş deveyle yola çıkılmıştır. "
-                "Buna rağmen İslam sancağını taşıyan genç Hazreti Ali’nin gözlerinde en ufak bir endişe yoktur."
+                "Cihat farz kılındıktan sonra Hazreti Ali, birbirini takip eden gazaların hemen hemen hepsine katıldı. İslâmiyet’in ilk büyük zaferi olan Bedir Meydan Muharebesi’ne giderken, Resûlullah ordunun iki sancağından birini Ali’ye teslim etti. Ali o gün karşısına çıkan Kureyş’in en namdar pehlivanlarını kanlar içinde yere serdi; kuvvet ve şecaatinin ilk parlak destanını Bedir kumlarına yazdı."
             ),
             "videoPrompt": (
-                "Photorealistic live-action epic wide shot of the dusty desert plain of Badr at sunrise. "
-                "Two distant lines of 7th-century Arabian warriors facing each other across sun-baked sand, "
-                "flags and banners fluttering in desert wind, horses pawing the ground, dramatic cinematic lighting, 35mm film."
+                "Photorealistic 35mm cinema wide shot on the sun-scorched desert plain of Badr in the 7th century. "
+                "A noble armored Arab warrior holding a tall fluttering Islamic battle banner firmly, charging forward through swirling desert dust amidst clash of ancient swords and shields, "
+                "dramatic sunlight and epic historical realism, 24fps."
             ),
         },
         {
             "id": "ch04_s02",
-            "title": "Meydana Çıkan Üç Kureyşli",
-            "subtitleYear": "Bedir Meydanı — Mübareze Çağrısı",
-            "quote": "“Karşımıza denklerimizi çıkarın diye haykırdılar.”",
-            "quoteSource": "Ziya Şakir — Hazreti Ali Cenkleri",
+            "title": "Zafer Ganimetinden Hediye Kılıç",
+            "subtitleYear": "Bedir Zaferi Sonrası",
+            "quote": "“Seçtiği bir kılıç ile bir kalkanı sevgili kardeşi Ali'ye hediye etti.”",
+            "quoteSource": "Ziya Şakir — Hazreti Ali",
             "leadPad": 1.2,
             "tailPad": 1.0,
             "narration": (
-                "Savaş başlamadan önce Arap geleneğine göre teke tek vuruşma yani mübareze çağrısı yapılır. "
-                "Kureyş saflarından Utbe, Şeybe ve Velid bin Utbe zırhlarını kuşanıp meydanın ortasına yürür ve meydan okurlar. "
-                "Önce Medineli üç genç öne çıkar; fakat Kureyşliler kendi kabilelerinden denk savaşçılar ister. "
-                "Bunun üzerine Resulullah döner ve şu emri verir: Kalk ya Hamza, kalk ya Ubeyde, kalk ya Ali!"
+                "Bedir’de gösterdiği bu eşsiz kahramanlık Resûlullah’ın göğsünü iftiharla kabarttı. Ziya Şakir’in kaydettiğine göre Resûl-i Ekrem, zafer ganimetleri arasından seçtiği bir kılıç ile bir kalkanı sevgili amcazadesi ve kardeşi Hazreti Ali’ye hediye etti; hissesine düşen bir de deve verdi. Artık İslâm ordusunun yenilmez baş mübarizi, mübareze meydanlarının korkusuz aslanıydı."
             ),
             "videoPrompt": (
-                "Photorealistic live-action medium-wide shot of three heavily armored 7th-century warriors stepping forward onto dusty no-man's-land, "
-                "gripping round shields and steel swords, realistic dust swirling around leather boots, intense sun glare, historical battle tension."
+                "Photorealistic 35mm cinema medium shot inside a sunlit desert encampment after battle. "
+                "A noble bearded warrior in chainmail and emerald turban kneeling respectfully as a pure radiant golden light from off-camera shines upon an ornate curved double-pointed steel sword and round shield resting in his hands (NO Prophet figure shown), 24fps."
             ),
         },
         {
             "id": "ch04_s03",
-            "title": "Velid ile Çarpışma ve İlk Zafer",
-            "subtitleYear": "Bedir — Şimşek Hızında Kılıç",
-            "quote": "“Ali’nin kılıcı bir şimşek gibi parladı ve meydanın kaderi değişti.”",
-            "quoteSource": "Ziya Şakir — Hazreti Ali Cenkleri",
+            "title": "Uhud’da Kılıcını Tutan Merhamet",
+            "subtitleYear": "Uhud, 625 — Ebu Sa'd Hadisesi",
+            "quote": "“Yalnız bir kere kılıcının altına düşen bir düşmanı sağ bırakıp çekildi.”",
+            "quoteSource": "Ziya Şakir — Hazreti Ali",
             "leadPad": 1.2,
             "tailPad": 1.0,
             "narration": (
-                "Meydanın ortasında iki ordu nefesini tutmuş izlerken genç Hazreti Ali, Velid bin Utbe’nin karşısına dikilir. "
-                "Ziya Şakir’in tasviriyle Ali, bir aslan çevikliğiyle hamle yapar ve daha ilk dakikalarda Velid’i yere serer. "
-                "Ardından Hazreti Hamza da Şeybe’yi alt eder; ikisi birlikte yaralanan Ubeyde’nin yardımına koşup Utbe’nin işini bitirirler. "
-                "İslam ordusundan yükselen tekbir sesleri Bedir dağlarını inletir."
+                "Uhud harbinde Kureyş ordusunun bayraktarı ve Hicaz’ın en meşhur pehlivanlarından Ebu Sa’d, büyük bir gururla er dileyerek meydana çıktı. Karşısına çıkan Hazreti Ali, kahir bir darbeyle onu yere serdi. Tam kılıcını indireceği sırada, yere yuvarlanan Ebu Sa’d’ın eteği açılıp avret yeri göründü. Hazreti Ali bunu görür görmez derhal eliyle gözlerini kapattı; hasmını diri bırakarak hayâsından geri çekildi."
             ),
             "videoPrompt": (
-                "Photorealistic live-action dynamic historical duel in dusty Arabian desert. "
-                "Two warriors in authentic 7th-century chainmail and turbans clashing swords swiftly in swirling sand, "
-                "sparks and dust kicking up naturally, fast realistic footwork and shield deflection, 24fps epic cinema."
+                "Photorealistic 35mm cinema medium shot on the rocky dusty battlefield of Uhud. "
+                "A fierce armored warrior with raised Zulfikar sword standing over a fallen enemy champion, suddenly stopping mid-strike, turning his face aside and shielding his eyes with one hand out of noble modesty before stepping back, 24fps."
             ),
         },
         {
             "id": "ch04_s04",
-            "title": "Bedir'in Büyük Zaferi",
-            "subtitleYear": "Bedir — İmanın Zaferi",
-            "quote": "“Allah’ın yardımıyla üç kat büyük ordu dağıldı.”",
-            "quoteSource": "Ziya Şakir — Hazreti Ali Cenkleri",
+            "title": "Hendek’te Tek Başınalık Destanı",
+            "subtitleYear": "Hendek, 627 — Abdûd bin Amr",
+            "quote": "“Hendek harbini de hemen hemen o, tek başına kazanmıştı.”",
+            "quoteSource": "Ziya Şakir — Hazreti Ali",
             "leadPad": 1.2,
             "tailPad": 1.0,
             "narration": (
-                "Mübarezenin ardından iki ordu göğüs göğüse çarpışmaya başlar. "
-                "Henüz yirmi beş yaşlarındaki Hazreti Ali, o gün Kureyş’in en namlı savaşçılarından pek çoğunu saf dışı bırakır. "
-                "Akşama doğru Kureyş ordusu büyük bir bozguna uğrayarak Mekke’ye doğru kaçmaya başlar. "
-                "Bedir zaferi, İslam’ın yalnızca bir inanç değil, aynı zamanda yenilmez bir irade olduğunu bütün dünyaya ilan etmiştir."
+                "Üç ay süren Hendek kuşatmasında Arapların en namlı cengâveri Abdûd bin Amr, atıyla hendeği atlayıp İslâm ordusunu tehdit etmeye başladı. O anda karşısına yine Hazreti Ali dikildi. Mübareze çok sürmedi; Ali’nin keskin bir kılıç darbesiyle o meşhur Kureyş kahramanı kanlar içinde yere serildi. Bunu gören diğer düşman mübarizleri dehşete kapılıp kaçtılar ve bir daha meydana çıkamadılar."
             ),
             "videoPrompt": (
-                "Photorealistic live-action wide tracking shot across a chaotic 7th-century desert battlefield at late afternoon. "
-                "Mounted riders and foot soldiers advancing through golden dust clouds, banners rising high, "
-                "realistic horse galloping and warrior movement, dramatic warm sunbeams."
+                "Photorealistic 35mm cinema wide action shot beside a deep earthen trench outside Medina. "
+                "Two armored warriors clashing fiercely on dusty ground as mounted enemy riders watch in shock from across the trench; one decisive swift strike of the double-pointed sword sends the challenger crashing down, 24fps."
             ),
         },
         {
             "id": "ch04_s05",
-            "title": "Uhud Dağı Eteklerinde İntikam Ordusu",
-            "subtitleYear": "Uhud, 625 — Bir Yıl Sonra",
-            "quote": "“Kureyş, Bedir’in acısını çıkarmak için üç bin kişiyle gelmişti.”",
-            "quoteSource": "Ziya Şakir — Hazreti Ali Cenkleri",
+            "title": "Hayber’de Merhab’ın Sonu",
+            "subtitleYear": "Hayber, 628 — Kale Önünde Mübareze",
+            "quote": "“Yahudilerin serdarı Merhab, Hazreti Ali’nin kılıcı altında can verdi.”",
+            "quoteSource": "Ziya Şakir — Hazreti Ali",
             "leadPad": 1.2,
             "tailPad": 1.0,
             "narration": (
-                "Bedir yenilgisini hazmedemeyen Mekke müşrikleri, tam bir yıl sonra üç bin kişilik donanımlı bir orduyla Medine kapılarına dayanır. "
-                "İki ordu Uhud dağının eteklerinde karşı karşıya gelir. "
-                "Resulullah, geçidi korumak üzere Ayneyn tepesine elli okçu yerleştirir ve kesin emrini verir: "
-                "Bizim galip geldiğimizi de görseniz, yenildiğimizi de görseniz yerinizden ayrılmayın."
+                "Hendek’i takip eden Hayber Cengi’nde Hazreti Ali’nin gözleri şiddetle ağrıyordu; fakat bu hâliyle bile meydandan geri durmadı. Yahudilerin serdarı ve bütün Hicaz’ın en meşhur pehlivanı Merhab, zırhlar içinde meydana çıktı. Hazreti Ali’nin mübarek kılıcı altında Merhab yere yıkıldı ve Hayber’in o büyük zaferi yine Allah’ın Aslanı’nın eşsiz kahramanlığıyla kazanıldı."
             ),
             "videoPrompt": (
-                "Photorealistic live-action establishing shot of rugged red rocky hills at Mount Uhud. "
-                "Archers in simple desert tunics positioning themselves on a high rocky ridge overlooking a wide sandy valley below, "
-                "wind blowing dust and cloaks, tense pre-battle silence, 35mm film."
+                "Photorealistic 35mm cinema dramatic shot before towering ancient stone fortress walls at Haybar. "
+                "A noble armored Arab warrior wielding the double-pointed Zulfikar sword clashing against a heavily armored giant fortress champion, overcoming him with a powerful, decisive strike amidst dust and sunbeams, 24fps."
             ),
         },
         {
             "id": "ch04_s06",
-            "title": "Okçular Tepesi ve Dağılan Saflar",
-            "subtitleYear": "Uhud — En Kritik An",
-            "quote": "“Ganimet sevdası, emri unutturdu; arkadan gelen süvariler safları yardı.”",
-            "quoteSource": "Ziya Şakir — Hazreti Ali Cenkleri",
+            "title": "Kalkan Olan Kale Kapısı",
+            "subtitleYear": "Hayber Kalesi — Efsanevi Kuvvet",
+            "quote": "“Kalenin kapısını koparıp kalkan gibi kullanması görenlere dehşet verdi.”",
+            "quoteSource": "Ziya Şakir — Hazreti Ali",
             "leadPad": 1.2,
             "tailPad": 1.0,
             "narration": (
-                "Savaşın ilk saatlerinde Hazreti Ali ve Hazreti Hamza’nın öncülüğündeki İslam ordusu yine üstünlüğü ele geçirir. "
-                "Müşrikler geri çekilmeye başlayınca tepedeki okçuların büyük kısmı savaş bitti sanarak yerlerini terk eder. "
-                "Bunu fırsat bilen Halid bin Velid komutasındaki süvari birliği tepenin arkasından dolanarak İslam ordusunu arkadan kuşatır. "
-                "Bir anda ortalık karışır, saflar dağılır ve Peygamber Efendimiz tehlikenin tam ortasında kalır."
+                "Hayber önlerinde tarihin hafızasına kazınan o olağanüstü an yaşandı. Gözleri ağrıdığı hâlde hücuma geçen Hazreti Ali, kalenin küçük kapılarından birini yerinden koparıp kolunda bir kalkan gibi kullandı. Görenlere hayret ve dehşet veren bu insanüstü azim ve kuvvet sayesinde kalenin direnişi kırıldı, İslâm ordusu zafere ulaştı."
             ),
             "videoPrompt": (
-                "Photorealistic live-action intense cavalry charge through a dusty mountain pass. "
-                "Armored horsemen galloping rapidly down a rocky slope kicking up massive clouds of sand, "
-                "warriors below turning in alarm, realistic horse physics and dramatic camera movement."
+                "Photorealistic 35mm cinema epic medium shot at the breached stone gate of an ancient desert fortress. "
+                "A powerfully built bearded warrior in chainmail gripping a heavy iron-studded wooden fortress door on his left forearm like a shield while advancing steadily with his sword in his right hand, arrows deflecting off the wood, 24fps."
             ),
         },
         {
             "id": "ch04_s07",
-            "title": "Resulullah'ın Etrafında Et ve Kemikten Kalkan",
-            "subtitleYear": "Uhud — On Altı Yara",
-            "quote": "“Herkes dağılırken o, bir kaya gibi Resulullah’ın önünde durdu.”",
-            "quoteSource": "Ziya Şakir — Hazreti Ali Cenkleri",
+            "title": "Kılıcını Kınına Koyan Tevazu",
+            "subtitleYear": "Zafer Sonrası — Sessiz Çekiliş",
+            "quote": "“İşini bitirip kılıcını kınına koyunca, takdir beklemeden bir köşeye çekilirdi.”",
+            "quoteSource": "Ziya Şakir — Hazreti Ali",
             "leadPad": 1.2,
             "tailPad": 1.0,
             "narration": (
-                "İşte Hazreti Ali’nin asıl büyüklüğü bu bozgun anında ortaya çıkar. "
-                "Bir avuç sadık sahabeyle birlikte Peygamber Efendimizin etrafında etten bir duvar örer. "
-                "Her yönden gelen kılıç ve ok yağmuruna göğsünü siper eder. "
-                "Ziya Şakir’in aktardığına göre o gün Hazreti Ali vücudundan tam on altı yerinden yara alır; "
-                "yine de bir adım bile geri çekilmez, düşen her saldırganı tek başına püskürtür."
+                "Ziya Şakir, Hazreti Ali’nin savaş meydanlarındaki büyüklüğü kadar sonrasındaki tevazusuna da dikkat çeker. Her biri başlı başına bir destan olan bu zaferlerden zerre kadar gurur duymazdı. Mübareze meydanında bir arslan gibi kükreyen Ali, işini bitirip kılıcını kınına koyar koymaz hiç kimseden takdir beklemeden sessiz sedasız bir köşeye çekilirdi."
             ),
             "videoPrompt": (
-                "Photorealistic live-action close-to-medium combat shot in swirling red dust at Uhud. "
-                "A small tight circle of brave warriors shielding a central robed figure (represented strictly as a pure off-camera warm golden light beam with NO human body or face shown), deflecting incoming spears and swords, "
-                "dust and sweat on weathered faces, realistic shield impacts and human grit, 35mm cinema."
+                "Photorealistic 35mm cinema medium shot at golden sunset on a quiet hillside overlooking a distant camp. "
+                "The armored warrior calmly wiping dust from his steel sword, sheathing it smoothly into its scabbard, and sitting alone quietly beside a rock in humble contemplation, warm twilight breeze, 24fps."
             ),
         },
         {
             "id": "ch04_s08",
-            "title": "Kırılan Kılıç ve Zülfikar'ın Gelişi",
-            "subtitleYear": "Uhud — Lâ Fetâ İllâ Ali",
-            "quote": "“Lâ fetâ illâ Ali, lâ seyfe illâ Zülfikar!”",
-            "quoteSource": "Uhud Nidası — Ziya Şakir",
+            "title": "Hudeybiye ve Sarsılmaz Tâzim",
+            "subtitleYear": "Hudeybiye, 628 — Sulh Muahedesi",
+            "quote": "“Yâ Resûlullah! Ben yazdığım bu tâbiri mümkün değil bozamam.”",
+            "quoteSource": "Hz. Ali — Ziya Şakir",
             "leadPad": 1.2,
             "tailPad": 1.0,
             "narration": (
-                "Çarpışma o kadar şiddetlidir ki Hazreti Ali’nin elindeki kılıç kırılıp parçalanır. "
-                "Silahsız kaldığı o anda Resulullah kendi meşhur çatal uçlu kılıcı Zülfikar’ı çıkarıp ona uzatır: Al ya Ali, bununla cenk et! "
-                "Zülfikar eline geçtiğinde Ali yeniden şahlanır. "
-                "Rivayete göre o an göklerden bütün meydanın duyduğu o ölümsüz nida yükselir: "
-                "Ali’den başka yiğit, Zülfikar’dan başka kılıç yoktur!"
+                "Hicretin altıncı senesinde Hudeybiye’de sulh antlaşması yazılırken Kureyş elçisi Süheyl, metindeki ‘Muhammed Resûlullah’ ifadesine itiraz etti. Resûlullah fitneyi önlemek için bu ifadenin silinip yerine ‘Muhammed bin Abdullah’ yazılmasını emretti. Fakat Ali, hayatında belki ilk ve son defa derin edebiyle duraksadı: Yâ Resûlullah, bunu elimle bozamam dedi; bunun üzerine Resûlullah metni bizzat düzeltti."
             ),
             "videoPrompt": (
-                "Photorealistic live-action dramatic slow-motion shot of the gleaming silver double-pronged Zulfikar sword with black Arabic calligraphy and dark ornate crossguard in golden sunlight as a warrior's gloved hand grips its hilt firmly, "
-                "dust drifting in golden beams, robes billowing behind him, epic heroic cinema framing."
+                "Photorealistic 35mm cinema medium shot inside an open desert tent at Hudaybiyyah. "
+                "A noble bearded scribe in simple robes holding a reed pen over a parchment scroll, pausing respectfully and shaking his head gently in deep reverence toward a pure radiant golden light from off-camera (NO Prophet body shown), 24fps."
             ),
         },
         {
             "id": "ch04_s09",
-            "title": "Yaralı Peygamber'e Şifa",
-            "subtitleYear": "Uhud Dağı Yamaçları",
-            "quote": "“Kalkanıyla su taşıdı, Fatıma ise babasının yaralarını sardı.”",
-            "quoteSource": "Ziya Şakir — Hazreti Ali Cenkleri",
+            "title": "Mekke’nin Fethi ve Kâbe’nin Temizlenmesi",
+            "subtitleYear": "Mekke, 630 — Kansız Fetih",
+            "quote": "“Hayır, bugün Kâbe’ye hürmet edilecek gündür!”",
+            "quoteSource": "Ziya Şakir — Hazreti Ali",
             "leadPad": 1.2,
             "tailPad": 1.0,
             "narration": (
-                "Nihayet düşman çekilip savaş durulduğunda İslam ordusu Uhud’un yüksek kayalıklarına çekilir. "
-                "Resulullah’ın mübarek yüzü yaralanmış, dişi kırılmıştır. "
-                "Hazreti Ali koşarak kalkanının içinde soğuk su getirir; Hazreti Fatıma ise hasır yakıp külleriyle babasının kanayan yarasını durdurur. "
-                "O gün yetmiş şehit verilmiştir; başta amcası Hazreti Hamza olmak üzere şehitlerin acısı yürekleri dağlar."
+                "Harbi bildiği kadar sulhü de seven Hazreti Ali, Mekke’nin fethinde ordunun sancağını alıp şehre tek damla kan dökülmeden girilmesini sağladı. Ardından Resûlullah ile Kâbe’ye vardı. Çocukluğunda olduğu gibi putları kırmak için bu kez Resûlullah’ın mübarek omuzlarına çıktı; elindeki baltayla Kureyş’in bâtıl putlarını birer birer parçalayıp Kâbe’yi arındırdı."
             ),
             "videoPrompt": (
-                "Photorealistic live-action solemn late-afternoon scene on a rocky mountainside at Uhud. "
-                "Exhausted, dusty warriors tending to the wounded with water skins and linen bandages in warm golden sunset light, "
-                "realistic fatigue and quiet sorrow in human posture, authentic historical realism."
+                "Photorealistic 35mm cinema wide shot inside the ancient sunlit stone courtyard of the Kaaba in Mecca. "
+                "Muslim companions in clean 7th-century white robes entering peacefully without bloodshed while carved stone idols are toppled and shattered on the stone pavement below a pure radiant golden light, 24fps."
             ),
         },
         {
             "id": "ch04_s10",
-            "title": "Allah'ın Aslanı Unvanı",
-            "subtitleYear": "Medine'ye Dönüş",
-            "quote": "“Bedir ve Uhud, onun artık Esedullah olduğunu mühürlemişti.”",
+            "title": "Tebük’te Harun, Yemen’de Hidayet Sancağı",
+            "subtitleYear": "Tebük ve Yemen, Hicri 9–10",
+            "quote": "“Yâ Rab! Ali’nin dili doğruluğun tercümanı, kalbi hidayet nurunun kaynağı olsun.”",
             "quoteSource": "Ziya Şakir — Hazreti Ali",
-            "leadPad": 1.2,
-            "tailPad": 1.6,
+            "leadPad": 1.5,
+            "tailPad": 1.5,
             "narration": (
-                "Uhud’dan Medine’ye dönüldüğünde herkesin dilinde tek bir isim vardır: Esedullah, yani Allah’ın Aslanı Hazreti Ali. "
-                "Kendi yaralarına bile aldırmadan son ana kadar Peygamberini koruyan bu yiğit, "
-                "tarihe sadakat ve cesaretin ne demek olduğunu kanıyla yazmıştır. "
-                "Fakat Kureyş’in öfkesi henüz dinmemiştir; yakında bütün Arap kabileleri birleşip Medine’yi kuşatmaya gelecektir."
+                "Tebük seferinde Medine’yi ve Ehl-i Beyt’i korumak için bırakıldığında üzülen Ali’ye Resûlullah, ‘Mûsâ’ya göre Harun ne ise, sen de bana göre öyle olmak istemez misin?’ buyurdu. Ardından Hicretin onuncu senesinde siyah bayrağı alıp Yemen’e gönderildi. Güzel hitabeti ve yüksek irfanıyla Hemdan kabilesinin tamamına İslâmiyet’i sevdirerek kısa sürede büyük bir muvaffakiyet kazandı."
             ),
             "videoPrompt": (
-                "Photorealistic live-action wide shot of dusty warriors walking slowly back toward Medina's palm oasis at dusk, "
-                "carrying tattered banners under a deep crimson and amber evening sky, realistic weary footsteps, solemn epic tone."
+                "Photorealistic 35mm cinema wide shot on a rocky green mountain plateau in Yemen. "
+                "A noble bearded commander holding a black banner addressing a large attentive crowd of Yemeni tribesmen in period robes, speaking with calm eloquence as listeners nod in heartfelt acceptance under golden sunlight, 24fps."
             ),
         },
     ],
