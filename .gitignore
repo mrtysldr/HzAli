@@ -6,3 +6,4 @@ __pycache__
 public/videos/*.mp4
 public/audio/*.mp3
 .render_tmp
+book/

@@ -1,182 +1,183 @@
 # -*- coding: utf-8 -*-
-"""3. Bölüm: Hz. Fatıma ile Evliliği ve Mütevazı Yuva (~5 Dakika)"""
+"""3. Bölüm: Medine'de Kardeşlik ve Ehl-i Beyt'in Yuvası (~5 Dakika) — Ziya Şakir Metnine %100 Sadık"""
 
 EPISODE = {
     "id": "Bolum03-HzFatimaVeAileSaadeti",
     "chapterNumber": 3,
     "part": "I. BÖLÜM • HAYATI",
-    "title": "Hz. Fatıma ile Evliliği ve Mütevazı Yuva",
-    "subtitle": "Medine — Zühd, Sabır ve Ehl-i Beyt'in Nurlu Temeli",
-    "description": "Hz. Ali'nin zırhını satarak kurduğu mütevazı yuva, Hz. Fatıma ile örnek hayatı, İmam Hasan ve İmam Hüseyin.",
-    "nextEpisodeTitle": "4. Bölüm: Bedir ve Uhud Cenkleri — Allah'ın Aslanı",
+    "title": "Medine'de Kardeşlik ve Ehl-i Beyt'in Yuvası",
+    "subtitle": "Medine — Ebedi Kardeşlik, Alın Teri ve Âl-i Abâ",
+    "description": "Muhacir-Ensar kardeşliği, 'Yâ Ali, senin kardeşin benim' müjdesi, Hz. Fatıma ile izdivacı, Hasan ve Hüseyin, süt hadisesi ve Âl-i Abâ.",
+    "nextEpisodeTitle": "4. Bölüm: Allah'ın Aslanı Mübareze Meydanlarında",
     "scenes": [
         {
             "id": "ch03_s01",
-            "title": "Medine'de Sade Bir Delikanlı",
-            "subtitleYear": "Medine, Hicri 2. Yıl",
-            "quote": "“Dünyaya sırtını dönmüş, gönlünü yalnızca hakka bağlamıştı.”",
+            "title": "Medine'de Muhacir ve Ensar Kardeşliği",
+            "subtitleYear": "Medine, Hicret Sonrası",
+            "quote": "“İslâmiyet, bütün ehl-i İslâmı birbirine hakiki kardeş etmişti.”",
             "quoteSource": "Ziya Şakir — Hazreti Ali",
             "leadPad": 1.5,
             "tailPad": 1.0,
             "narration": (
-                "Medine günleri başladığında Hazreti Ali artık yirmili yaşlarının ortasında, vakur ve çalışkan bir delikanlıydı. Geçimini sağlamak için Medine’nin hurma bahçelerinde su çeker, alın teriyle kazandığını da yoksullarla paylaşırdı. Ziya Şakir, onun bu dönemde bile ne bir konağa ne de bir servete heves ettiğini vurgular. Dünya malı şöyle dursun, elinde hiçbir imkânı olmadığı için evlenmeyi bile aklından geçirmiyordu."
+                "Hicret sonrası Medine’de yeni bir toplum doğmuştu. Mekke’den gelen muhacirlerin pek çoğu fakirdi; ne yatıp kalkacak bir yerleri ne de geçim imkânları vardı. Medineli Ensar ise onlara gönlünü ve evini açtı. Resûlullah, bu dayanışmayı tam bir akrabalık bağına dönüştürmek için muhacirlerle Ensar’ı birer birer kardeş ilan etti. Her Ensar, muhacir kardeşini evine alıp sofrasını onunla paylaştı."
             ),
             "videoPrompt": (
-                "Photorealistic live-action daytime shot in a lush 7th-century date palm orchard in Medina. "
-                "A young Arab man in simple rolled-up tunic seen from behind drawing water from a stone well with a leather bucket, "
-                "realistic muscle effort and water splashing naturally, warm sunlight through palm fronds, 35mm cinema."
+                "Photorealistic 35mm cinema wide shot in a sunlit 7th-century mud-brick courtyard in Medina surrounded by date palms. "
+                "Medinan locals in simple traditional linen robes warmly welcoming weary travelers, offering water in clay pitchers and dates in woven baskets, "
+                "genuine brotherhood and hospitality, warm golden daylight, 24fps."
             ),
         },
         {
             "id": "ch03_s02",
-            "title": "Utangaç Talip ve Resulullah'ın Rızası",
-            "subtitleYear": "Medine — Huzurda Sessiz Bekleyiş",
-            "quote": "“Ne için geldiğini söylemeden bile gönlündeki niyet anlaşılmıştı.”",
-            "quoteSource": "Ziya Şakir — Hazreti Ali",
+            "title": "Kardeşsiz Kalan Yetim Gönül",
+            "subtitleYear": "Medine — Mescid-i Nebevî Avlusu",
+            "quote": "“Ashabdan her birine bir kardeş tayin ettiniz; yalnız ben kaldım.”",
+            "quoteSource": "Hz. Ali — Ziya Şakir",
             "leadPad": 1.2,
             "tailPad": 1.0,
             "narration": (
-                "Birçok varlıklı sahâbî Hazreti Fâtıma’ya talip olmuş, fakat ilâhî bir işaret beklendiği için kabul edilmemişti. Bunun üzerine sahâbîler Hazreti Ali’ye gelip, Resûlullah’a en yakın kişi sensin diyerek onu teşvik ettiler. Ali ise fakirliğinden çekinerek, edebinden başını eğip huzura vardı ve tek kelime edemedi. O mübarek ses, gönlünden geçeni hemen anlayıp tebessümle sordu: Fâtıma’yı istemeye mi geldin yâ Ali? Evet cevabını alınca kızının da rızasını sordu ve bu kutlu evliliğe sevinçle onay verdi."
+                "Resûlullah herkesin kardeşini bizzat tayin etmişti; fakat yalnızca Hazreti Ali’ye bir kardeş göstermemişti. Oysa sırtındaki gömleği ve belindeki kılıcından başka hiçbir dünya malı olmayan Ali de son derece fakirdi. Bu durum sahâbîlerin dikkatini çekmiş, Ali’nin kalbinde de ince bir hüzün uyandırmıştı. Birkaç gün büyük bir edeple sükût ettikten sonra merakla huzura varıp sordu: Yâ Resûlullah, benim kardeşim olmayacak mı?"
             ),
             "videoPrompt": (
-                "Photorealistic live-action medium shot inside a serene mud-brick courtyard in Medina. "
-                "A young man in clean simple robes seated respectfully with head bowed in front of a dignified robed figure (represented strictly as a pure off-camera warm golden light beam with NO human body or face shown), "
-                "soft afternoon shadows of palm leaves moving gently on the earthen floor, calm realistic human posture."
+                "Photorealistic 35mm cinema medium shot inside a quiet shaded palm-pillar courtyard in Medina. "
+                "A noble young man in his early twenties wearing a simple linen tunic and wrapped turban seated humbly with downcast eyes, "
+                "gently looking up with respectful, quiet longing toward a warm pure golden light streaming from off-camera, 24fps."
             ),
         },
         {
             "id": "ch03_s03",
-            "title": "Satılan Zırh ve Mütevazı Mehir",
-            "subtitleYear": "Medine Çarşısı — Hutamiyye Zırhı",
-            "quote": "“Bütün serveti bir kılıç, bir deve ve bir zırhtan ibaretti.”",
-            "quoteSource": "Ziya Şakir — Hazreti Ali",
+            "title": "“Yâ Ali! Senin Kardeşin Benim”",
+            "subtitleYear": "Hâne-i Saadet Yanında Bir Hücre",
+            "quote": "“Ben, Allah’ın kulu ve Resûlullah’ın kardeşiyim.”",
+            "quoteSource": "Hz. Ali — Ziya Şakir",
             "leadPad": 1.2,
             "tailPad": 1.0,
             "narration": (
-                "Mehir olarak neyin var diye sorulduğunda Hazreti Ali’nin cevabı son derece sadeydi: Bir kılıcım, bir devem ve bir de Hutamiyye zırhım var. Kılıç ve devenin kendisine lazım olduğu söylenip yalnızca zırhını satması istendi. Hazreti Osman o zırhı dört yüz seksen dirheme satın aldı; ardından da düğün hediyesi olarak zırhı tekrar Ali’ye geri bağışladı. Tarihin en asil yuvası işte bu helâl ve mütevazı mehirle kuruldu."
+                "O mübarek nur, tatlı bir tebessümle cevap verdi: Yâ Ali! Senin kardeşin benim. Bu müjde, Ali’nin ömrü boyunca taşıdığı en büyük şeref oldu. Hicretten yedi ay sonra Hâne-i Saadet inşa edilirken, binanın bir köşesine de Hazreti Ali için sade bir hücre yapıldı. Evleninceye kadar burada ikamet eden Ali, böylece doğrudan Ehl-i Beyt’in içine dâhil oldu."
             ),
             "videoPrompt": (
-                "Photorealistic live-action shot in a sunlit 7th-century Medina market stall. "
-                "Two men in traditional Arabian robes exchanging silver coins and a woven bundle containing chainmail armor, "
-                "warm respectful handshakes and genuine smiles, realistic cloth and metal textures, natural human movement."
+                "Photorealistic 35mm cinema medium shot inside a humble, sunlit mud-brick room adjoining a courtyard in 7th-century Medina. "
+                "A pure radiant golden-white light illuminates the doorway softly (NO human figure in the light), while the young man stands in humble gratitude and serene joy, "
+                "warm afternoon dust motes floating in the air, 24fps."
             ),
         },
         {
             "id": "ch03_s04",
-            "title": "İki Minder ve Bir Su Testisi",
-            "subtitleYear": "Ehl-i Beyt'in İlk Evi",
-            "quote": "“İçi hurma lifi dolu bir minder, bir el değirmeni ve iki testi...”",
+            "title": "Resûlullah’ın Takdiri ve Kutlu İzdivaç",
+            "subtitleYear": "Medine — Ehl-i Beyt Nikâhı",
+            "quote": "“Sevgili kerimesini, yüksek meziyetler sahibi Ali’ye vermeyi takdir etti.”",
             "quoteSource": "Ziya Şakir — Hazreti Ali",
             "leadPad": 1.2,
             "tailPad": 1.0,
             "narration": (
-                "Hazreti Fâtıma’nın çeyizi bugün bile insanın içini titretir: İçi hurma lifiyle doldurulmuş deri bir minder, bir yün örtü, bir el değirmeni, iki su testisi ve bir bakır tas. O sade odaya giren ilâhî nur, bu mübarek yuvanın üzerine rahmet gibi doğdu ve şöyle dua etti: Allah’ım, onların yuvasını bereketli kıl, soylarını mübarek eyle! Bu evde altın ve ipek yoktu ama gönülleri cennet bahçesi gibiydi."
+                "Ziya Şakir’in anlattığına göre, Hazreti Ali’nin ilmi, ahlâkı ve fesahati herkesten çok Resûlullah’ın takdirini kazanmıştı. Kerimesi Hazreti Fâtıma ise zarif, ince ruhlu, parlak bir hatip ve şairdi. Bazı rivayetlere göre Hazreti Ebu Bekir ile Hazreti Ömer talip olduğunda Resûlullah sükût etmiş; fakat sevgili yeğeni Ali ile kızının izdivacına büyük bir sevinçle rıza göstererek nikâhlarını bizzat kıymıştı."
             ),
             "videoPrompt": (
-                "Photorealistic live-action interior shot of a humble, spotless 7th-century mud-brick room in Medina. "
-                "Woven straw mats, a stone hand-mill, two clay water jars, and a simple wool blanket bathed in warm golden window light, "
-                "soft dust motes floating slowly, peaceful minimalist historical realism."
+                "Photorealistic 35mm cinema wide shot of a serene, modest mud-brick home exterior in Medina at golden sunset. "
+                "Companions gathered respectfully outside in clean 7th-century white and earth-toned robes, warm oil lanterns glowing gently in the doorway, "
+                "a pure radiant golden light emanating softly from inside the home, peaceful blessed atmosphere, 24fps."
             ),
         },
         {
             "id": "ch03_s05",
-            "title": "Alın Teri ve Paylaşılan Hayat",
-            "subtitleYear": "Medine — Evin İçindeki Dirlik",
-            "quote": "“Dışarının işini Ali, içerinin işini Fatıma sırtlanmıştı.”",
+            "title": "Hurmalıklarda ve Dağlarda Alın Teri",
+            "subtitleYear": "Medine — Helâl Rızık Mücadelesi",
+            "quote": "“Bütün fakirliğine rağmen, hayatını Fâtıma’nın saadetine hasretmişti.”",
             "quoteSource": "Ziya Şakir — Hazreti Ali",
             "leadPad": 1.2,
             "tailPad": 1.0,
             "narration": (
-                "Ziya Şakir, bu kutlu evin günlük hayatını büyük bir hayranlıkla anlatır. Hazreti Fâtıma el değirmeniyle arpa öğütmekten avuçları nasır tutarken, Hazreti Ali de sırtında su kırbaları taşıyarak eve rızık getirirdi. Ne bir şikâyet ne de bir kırgınlık duyulurdu o kapının ardından. Sıkıntıya düştüklerinde ise, kendilerine öğretilen o güzel tesbihlerle kalplerini ferahlatırlardı."
+                "Nikâhın ardından Hazreti Ali ve Hazreti Fâtıma, Hâne-i Saadet civarında sade bir eve yerleştiler. Allah’ın pek az kuluna nasip olan yüce faziletlerine rağmen Ali, geçimini Medine’nin hurmalıklarını sulayarak ve dağlarda yetişen sahipsiz meyveleri toplayıp çarşıda satarak sağlardı. Bütün bu yokluğa rağmen, ömrünü Hazreti Fâtıma’nın saadetini temin etmeye adamıştı."
             ),
             "videoPrompt": (
-                "Photorealistic live-action medium shot of hands grinding golden barley grain in a traditional stone hand-mill inside a warm clay courtyard, "
-                "soft afternoon light, realistic hand rotation and flour dust falling naturally, peaceful domestic historical atmosphere."
+                "Photorealistic 35mm cinema wide shot in a sunlit 7th-century date palm grove in Medina. "
+                "A noble young man in simple rolled-up linen tunic drawing water with a leather bucket from a stone well to irrigate palm trees, "
+                "then carrying a woven basket of wild mountain fruits along a dusty path, authentic manual labor, 24fps."
             ),
         },
         {
             "id": "ch03_s06",
             "title": "İki Reyhan Çiçeği: Hasan ve Hüseyin",
-            "subtitleYear": "Hicri 3. ve 4. Yıl — Medine",
-            "quote": "“Resulullah’ın koklayıp öptüğü iki cennet reyhanı...”",
+            "subtitleYear": "Medine — Ehl-i Beyt’in Neşesi",
+            "quote": "“Torunlarını birer dizine oturtur, saatlerce onları severdi.”",
             "quoteSource": "Ziya Şakir — Hazreti Ali",
             "leadPad": 1.2,
             "tailPad": 1.0,
             "narration": (
-                "Çok geçmeden bu mütevazı yuvaya iki büyük neşe doğdu: Önce İmam Hasan, ardından İmam Hüseyin. Bu iki mübarek evlat, dünyanın iki fesleğen çiçeği diye sevildi; kulaklarına ezan okunup dualarla kutsandılar. Hazreti Ali’nin yüreği bu iki yavruyla dolsa da, o çocuklarına servet değil; onur, ilim ve merhamet bırakmayı hedefledi."
+                "Dünyanın en mesut zevç ve zevcesi olan bu mübarek çiftin yuvası, Hazreti Hasan ve Hazreti Hüseyin’in dünyaya gelişiyle bir kat daha şenlendi. Resûlullah Efendimiz sık sık onları ziyarete gelir, birini bir dizine diğerini öteki dizine oturtup saatlerce severdi. Bazen de mübarek omuzlarına alır, hatta elleri ve dizleri üzerinde yürüyerek sevgili torunlarını sırtında gezdirirdi."
             ),
             "videoPrompt": (
-                "Photorealistic live-action warm shot in a palm-shaded courtyard in Medina. "
-                "Two joyful young Arab children playing gently near woven mats while a dignified robed figure (represented strictly as a pure off-camera warm golden light beam with NO human body or face shown) watches tenderly from the side, "
-                "golden afternoon sunlight, realistic natural child movement and laughter, 35mm film."
+                "Photorealistic 35mm cinema medium shot inside a warm, sunlit mud-brick courtyard in Medina. "
+                "Two joyful little Arab boys aged around 3 and 4 in simple period tunics playing happily on a woven straw mat, "
+                "laughing and running toward a warm golden radiant light streaming softly from the open doorway (NO human figure in the light), 24fps."
             ),
         },
         {
             "id": "ch03_s07",
-            "title": "Üç Günlük Oruç ve Kapıdaki Yoksullar",
-            "subtitleYear": "Medine — İsar Ahlakı",
-            "quote": "“Biz sizi ancak Allah rızası için doyuruyoruz; sizden ne bir karşılık ne de teşekkür bekleriz.”",
-            "quoteSource": "İnsan Suresi — Ziya Şakir'in Anlatımıyla",
+            "title": "Süt Tası ve Eşit Muhabbet",
+            "subtitleYear": "Medine — Masum Bir Soru",
+            "quote": "“Yarın kıyamet gününde de yine bir arada bulunacağız.”",
+            "quoteSource": "Ziya Şakir — Hazreti Ali",
             "leadPad": 1.2,
             "tailPad": 1.0,
             "narration": (
-                "Hasan ve Hüseyin hastalanınca anne ve babaları iyileşmeleri için üç gün oruç tutmayı adadılar. İlk günün iftarında önlerinde yalnızca birkaç arpa ekmeği varken kapı çalındı: Aç bir yoksul ekmek istedi. Hepsini ona verip suyla iftar ettiler. İkinci gün bir yetime, üçüncü gün ise bir esire tüm yemeklerini bağışladılar. Bu eşsiz fedakârlık üzerine Kur’an’da onları öven ayetler nazil oldu."
+                "Bir ziyarette Hazreti Hasan süt isteyince, avluda bağlı duran koyundan bir bakır tasla süt sağılıp önce ona verildi. Ardından Hüseyin de isteyince biraz sabırlı olması tavsiye edildi. Odaya giren Hazreti Fâtıma gülümseyerek, Hasan’ı daha mı çok seviyorsun diye sordu. Aldığı cevap kalpleri ısıttı: Seni ve Ali’yi nasıl eşit seversem, Hasan ile Hüseyin’i de öyle severim; kıyamet gününde de hep bir arada olacağız."
             ),
             "videoPrompt": (
-                "Photorealistic live-action twilight shot outside a humble mud-brick doorway in Medina. "
-                "A frail bearded traveler in worn robes humbly receiving fresh flatbread from a doorway hand, "
-                "warm oil lamp light spilling onto his grateful face, realistic natural expressions and gentle dusk wind."
+                "Photorealistic 35mm cinema close-to-medium shot inside a peaceful mud-brick room in Medina. "
+                "A hammered copper bowl filled with fresh white milk resting on a low woven mat beside two small children, "
+                "warm golden sunlight entering through a wooden lattice window, serene loving domestic atmosphere, 24fps."
             ),
         },
         {
             "id": "ch03_s08",
-            "title": "Komşuya Uzanan Gizli Yardım",
-            "subtitleYear": "Medine — Gecenin Bereketi",
-            "quote": "“Sağ elin verdiğini sol el bilmezdi o hanede.”",
+            "title": "Mütevazı Sofra ve Paylaşılan Lokma",
+            "subtitleYear": "Medine — Akşam Sofrası",
+            "quote": "“Ali ile Hasan ve Hüseyin’i de çağır; hep beraber yiyelim.”",
             "quoteSource": "Ziya Şakir — Hazreti Ali",
             "leadPad": 1.2,
             "tailPad": 1.0,
             "narration": (
-                "Hazreti Ali’nin hanesi yalnızca kendi evlatlarına değil, Medine’nin bütün kimsesizlerine açık bir sığınaktı. Geceleri sırtında un çuvallarıyla kimsesiz dulların ve yetimlerin kapısına yiyecek bırakır, kim olduğunu söylemeden uzaklaşırdı. İnsanlar sabah uyandıklarında kapılarının önündeki azığı bulur; ama o gizli hayır sahibinin kim olduğunu ancak yıllar sonra öğrenirlerdi."
+                "Başka bir gün Resûlullah, yemek vakti Hazreti Fâtıma’nın evine geldi. Fâtıma, eşi Ali’nin eve getirdiği bir parça eti pişirmiş, fakat henüz yememişlerdi. Tencereyi büyük bir hürmetle misafirinin önüne koydu. Fakat o mübarek ses, bu lokmayı yalnız yemek istemedi: Yâ Fâtıma, Ali ile Hasan ve Hüseyin’i de çağır, hep beraber yiyelim buyurdu."
             ),
             "videoPrompt": (
-                "Photorealistic live-action night scene on a quiet moonlit street of mud-brick houses in Medina. "
-                "A cloaked figure seen from behind gently placing a small woven basket of food at a wooden doorstep and walking away quietly, "
-                "soft silver moonlight, realistic gentle stride and cloak movement."
+                "Photorealistic 35mm cinema medium shot inside a humble 7th-century mud-brick dining room lit by warm oil lamps. "
+                "A modest low woven floor cloth with a simple clay cooking pot and flatbreads, a young noble father in simple robes sitting beside two young boys "
+                "while a warm radiant golden light glows gently at the head of the mat, 24fps."
             ),
         },
         {
             "id": "ch03_s09",
-            "title": "Bir Savaşçıdan Öte: Şefkatli Baba",
-            "subtitleYear": "Medine — Aile İçi Zarafet",
-            "quote": "“Meydanlarda aslan kesilen Ali, evinde bir gül gibi zarifti.”",
+            "title": "Mübarek Abânın Altında: Âl-i Abâ",
+            "subtitleYear": "Medine — Tarihe Geçen Buluşma",
+            "quote": "“Bu beş kıymetli şahsiyet, bir abânın altında birleşmişti.”",
             "quoteSource": "Ziya Şakir — Hazreti Ali",
             "leadPad": 1.2,
             "tailPad": 1.0,
             "narration": (
-                "Ziya Şakir’in en çok üzerinde durduğu inceliklerden biri de Hazreti Ali’nin evindeki nezaketidir. Cenk meydanlarında düşman saflarını yaran o büyük yiğit, evinin kapısından girdiğinde sesini alçaltır, Hazreti Fâtıma’ya ev işlerinde yardım eder ve çocuklarıyla diz dize oturup oynardı. Çünkü gerçek kahramanlık, yalnızca kılıç tutmakta değil, gönül kırmamaktaydı."
+                "Beş muhterem şahsiyet aynı mütevazı sofradan büyük bir huzur ve lezzetle yemek yediler. Ardından duyulan derin memnuniyeti göstermek için, Hazreti Fâtıma sağa, Hazreti Ali sola, Hasan ile Hüseyin de kucağa alındı. Mübarek bir abâ hepsinin üzerine örtüldü. Artık Resûlullah, kızı, damadı ve iki torunundan oluşan bu beş pak ruh, tek bir abânın altında birleşmişti."
             ),
             "videoPrompt": (
-                "Photorealistic live-action interior shot in warm golden afternoon light. "
-                "A dignified bearded father in simple linen tunic seen from a side-back angle kneeling patiently on a woven rug teaching a young boy to read from a wooden slate, "
-                "natural gentle hand gestures, serene family warmth."
+                "Photorealistic 35mm cinema medium shot bathed in sacred, serene golden-white light inside a quiet mud-brick room. "
+                "A dark woven wool cloak gently draped like a canopy over a young noble father and two small children sitting close together in peaceful reverence, "
+                "soft luminous golden aura surrounding them (NO Prophet body shown), 24fps."
             ),
         },
         {
             "id": "ch03_s10",
-            "title": "Ehl-i Beyt'in Ölümsüz Mirası",
-            "subtitleYear": "Medine — Cenklerin Eşiğinde",
-            "quote": "“Bu yuvadan yükselen nur, asırlar boyu insanlığa yol gösterecekti.”",
+            "title": "“İşte Bunlar Benim Ehl-i Beyt’imdir”",
+            "subtitleYear": "Medine — Ehl-i Beyt Duası",
+            "quote": "“Yâ Rab! Bunların nefislerini her fenalıktan tathir et.”",
             "quoteSource": "Ziya Şakir — Hazreti Ali",
-            "leadPad": 1.2,
-            "tailPad": 1.6,
+            "leadPad": 1.5,
+            "tailPad": 1.5,
             "narration": (
-                "Huzur ve kanaatle yoğrulmuş bu mübarek yuva, Hazreti Ali’nin en büyük güç kaynağıydı. Ne var ki Mekke müşrikleri Medine’deki bu yükselişi bir türlü hazmedemiyordu. Çok yakında İslam tarihinin kaderini belirleyecek büyük cenkler başlayacak; ve Hazreti Ali, Allah’ın Aslanı unvanını alacağı meydanlara yürüyecekti."
+                "O abânın altından semaya yükselen dua tarihe kazındı: Yâ Rab! İşte bunlar benim Âl-i Abâ ve Ehl-i Beyt’imdir; sen onların nefislerini her türlü fenalıktan arındır! Ziya Şakir’in de vurguladığı gibi, Medine’nin bu sade yuvası sevgi, vefa ve iffetin kalesi oldu. İşte bu sarsılmaz manevi bağ, az sonra başlayacak büyük gazalarda Allah’ın Aslanı’na en yüce gücü verecekti."
             ),
             "videoPrompt": (
-                "Photorealistic live-action wide shot at golden sunset over Medina's palm groves and distant desert mountains. "
-                "Banners fluttering gently in the evening breeze, warm amber sky reflecting over mud-brick rooftops, "
-                "epic historical atmosphere hinting at coming trials, 35mm cinema."
+                "Photorealistic 35mm cinema wide shot pulling back slowly from a humble mud-brick home in Medina under a starry twilight sky. "
+                "Soft warm golden light glowing peacefully through the small lattice windows as gentle night breeze sways the date palm fronds outside, "
+                "timeless spiritual serenity, 24fps."
             ),
         },
     ],

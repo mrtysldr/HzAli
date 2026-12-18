@@ -1,216 +1,216 @@
-# 3. Bölüm — Sahne Başı 3 Ayrı Klip Prompt Listesi (Metinle Birebir Uyumlu)
+# 3. Bölüm — Sahne Başı 3 Ayrı Klip Prompt Listesi (Ziya Şakir Kitabına %100 Sadık)
 
 > **Kesin Kurallar:**
-> 1. **Peygamber Efendimiz (s.a.v.):** ASLA insan bedeni, yüzü, eli, cübbesi veya sarığı olarak görünmez; yalnızca **saf altın nur/ışık huzmesi** veya kadraj dışı ışık kullanılır.
-> 2. **Hz. Ali Tutarlılığı (24–26 Yaş, Kılıçsız):** 3. Bölüm aile ve sivil hayatı anlattığı için Hz. Ali sahnelerinde (🟢) **23–25 yaş referans görselini** yükleyin (`Unarmed, no sword in hand.` içerir).
-> 3. **Dönem Gerçekçiliği:** 7. yüzyıl Medine dönemi (hurmalıklar, kerpiç evler, taş el değirmeni, toprak testiler); modern saç tıraşı, modern bina ve elektrik ışığı kesinlikle yok. Her klip için **+ Yeni Sohbet** açın.
+> 1. **Peygamber Efendimiz (s.a.v.):** ASLA insan bedeni, yüzü, eli, cübbesi veya sarığı olarak görünmez; yalnızca **saf altın/beyaz nur (ışık huzmesi)** veya kadraj dışı ışık kullanılır.
+> 2. **Hz. Ali Tutarlılığı (24–27 Yaş, Kılıçsız):** 3. Bölüm Medine kardeşliğini ve aile hayatını anlattığı için Hz. Ali sahnelerinde (🟢) **20'li yaşlar sakallı/kılıçsız referans görselini** yükleyin (`Unarmed, NO sword in hand.` içerir).
+> 3. **Dönem Gerçekçiliği:** 7. yüzyıl Medine dönemi (kerpiç evler, hurmalıklar, bakır tas, kilim/hasır); modern saç tıraşı, modern bina ve elektrik ışığı kesinlikle yok. Her klip için **+ Yeni Sohbet** açın.
 
 ---
 
-## Sahne 1 (`ch03_s01`) — Medine'de Sade Bir Delikanlı
-### `ch03_s01_a.mp4` — Medine Hurma Bahçelerinde Alın Teri
-🟢 **Referans Görsel KULLAN (Kılıçsız):** Hazırladığın **23 yaş referans görselini** yükle.
-```text
-Photorealistic 35mm cinema wide shot in a sunlit 7th-century date palm orchard in Medina. The exact same noble young man from the reference image (emerald-green wrapped turban, rolled-up simple white linen tunic, brown wool belt, strictly unarmed with NO sword) drawing water with a heavy leather bucket from an ancient stone well, pouring clear water into an earthen irrigation channel. Warm morning sunbeams filtering through tall palm fronds, realistic muscle effort and splashing water, 24fps.
-```
-
-### `ch03_s01_b.mp4` — Kazancını Yoksullarla Paylaşan Cömert Genç
-🟢 **Referans Görsel KULLAN (Kılıçsız):** Hazırladığın **23 yaş referans görselini** yükle.
-```text
-Photorealistic 35mm cinema medium shot at the edge of a dusty palm-lined street in Medina. The exact same noble young man from the reference image (emerald-green turban, white-and-brown robes, unarmed, NO sword) smiling gently and placing a handful of fresh dates and small silver coins into the weathered hands of an elderly poor Medinan man in worn period robes. Warm afternoon light, genuine human warmth, 24fps.
-```
-
-### `ch03_s01_c.mp4` — Sahâbîlerin Teşviki ve Tevazu
-🟢 **Referans Görsel KULLAN (Kılıçsız):** Hazırladığın **23 yaş referans görselini** yükle.
-```text
-Photorealistic 35mm cinema medium shot in a quiet shaded palm courtyard at golden hour. Two kindly bearded companions in simple 7th-century linen robes and turbans (NO modern haircuts) speaking warmly and encouragingly to the exact same humble young man from the reference image (emerald-green turban, brown-and-white robes, unarmed, NO sword), who listens modestly with downcast eyes and a gentle, hesitant smile. 24fps.
-```
-
----
-
-## Sahne 2 (`ch03_s02`) — Utangaç Talip ve İlâhî Rıza
-### `ch03_s02_a.mp4` — Huzura Varıp Edebînden Başını Eğen Ali
-🟢 **Referans Görsel KULLAN (Kılıçsız):** Hazırladığın **23 yaş referans görselini** yükle.
-```text
-Photorealistic 35mm cinema medium shot inside a serene, modest mud-brick courtyard in Medina bathed in warm afternoon sunlight. The exact same noble young man from the reference image (emerald-green wrapped turban, white inner robe, dark brown cloak, unarmed, NO sword) kneeling respectfully on a woven palm mat, bowing his head modestly in shy silence toward a pure, warm radiant golden light beam streaming from off-camera on the right (strictly NO human figure, NO man, NO robe inside the light). Peaceful stillness, 24fps.
-```
-
-### `ch03_s02_b.mp4` — "Fâtıma'yı İstemeye mi Geldin Yâ Ali?"
-🟢 **Referans Görsel KULLAN (Kılıçsız):** Hazırladığın **23 yaş referans görselini** yükle.
-```text
-Photorealistic 35mm cinema close-to-medium shot inside the sunlit Medinan courtyard. The exact same noble young man from the reference image (emerald-green turban, white-and-brown robes, unarmed, NO sword) looking up gently with shy relief and a humble, grateful nod as the warm, radiant golden light beam (off-camera divine nur) brightens softly across his face. Realistic subtle facial emotion, 24fps.
-```
-
-### `ch03_s02_c.mp4` — Hazreti Fâtıma'nın Mütevazı Odasında Sessiz Rıza
+## Sahne 1 (`ch03_s01`) — Medine'de Muhacir ve Ensar Kardeşliği
+### `ch03_s01_a.mp4` — Medine'ye Gelen Fakir Muhacirler
 ⚪ **Referans Görsel KULLANMA**
 ```text
-Photorealistic 35mm cinema medium shot inside a humble, peaceful 7th-century mud-brick room in Medina. A modest young 7th-century Arabian woman (Fatima) wearing a simple loose dark earth-toned robe and full headscarf covering her hair, seen from a respectful three-quarter side-back angle (face modestly averted), sitting quietly by a small lattice window illuminated by warm golden light streaming in from the doorway (NO Prophet figure shown), bowing her head gently in serene consent. 24fps.
+Photorealistic 35mm cinema wide shot on a dusty sunlit road entering 7th-century Medina lined with date palm groves and mud-brick walls. Weary Meccan immigrants in simple travel-worn tunics and wrapped headcloths walking slowly on foot carrying small cloth bundles, welcomed warmly at the city gate by Medinan locals in clean linen robes. Warm golden morning light, authentic historical realism, 24fps.
+```
+
+### `ch03_s01_b.mp4` — Evini ve Sofrasını Açan Ensar
+⚪ **Referans Görsel KULLANMA**
+```text
+Photorealistic 35mm cinema medium shot inside a sunny 7th-century mud-brick courtyard in Medina. A kindly bearded Medinan Ansar host in traditional linen robe pouring cool water from a clay pitcher into a wooden cup for an exhausted immigrant traveler seated on a woven palm mat, offering a bowl of fresh dates with a warm welcoming smile. Natural daylight, realistic human gestures, 24fps.
+```
+
+### `ch03_s01_c.mp4` — İslâm Kardeşliğinin İlanı
+⚪ **Referans Görsel KULLANMA**
+```text
+Photorealistic 35mm cinema medium shot in the shaded palm-pillar courtyard of early Masjid al-Nabawi in Medina. Men in 7th-century Arabian robes and turbans (NO modern haircuts) embracing each other warmly by the shoulders in pairs, smiling with deep brotherhood and tears of gratitude, while a pure warm golden light shines softly from the front of the courtyard (NO Prophet human figure shown). 24fps.
 ```
 
 ---
 
-## Sahne 3 (`ch03_s03`) — Satılan Zırh ve Mütevazı Mehir
-### `ch03_s03_a.mp4` — Kılıç, Deve ve Hutamiyye Zırhı
-🟢 **Referans Görsel KULLAN (Kılıçsız):** Hazırladığın **23 yaş referans görselini** yükle.
+## Sahne 2 (`ch03_s02`) — Kardeşsiz Kalan Yetim Gönül
+### `ch03_s02_a.mp4` — Gömleği ve Kılıcından Başka Malı Olmayan Ali
+🟢 **Referans Görsel KULLAN (20'li Yaşlar Kılıçsız):** Hazırladığın **23 yaş referans görselini** yükle.
 ```text
-Photorealistic 35mm cinema medium shot in a sunlit mud-brick courtyard in Medina. The exact same young man from the reference image (emerald-green turban, simple linen tunic, NO sword in hand) holding a folded iron chainmail armor bundle in both arms, while a camel stands calmly tethered in the sunny background beside earthen water jars. Warm golden sunlight, authentic 7th-century textures, 24fps.
+Photorealistic 35mm cinema medium shot in a quiet corner of the sunlit palm-pillar courtyard in Medina. The exact same noble young man from the reference image (24 years old, emerald-green wrapped turban, simple white linen tunic, dark brown cloak, strictly unarmed with NO sword in hand) sitting alone on a woven palm mat watching the paired companions embrace in the distance with calm, patient dignity. 24fps.
 ```
 
-### `ch03_s03_b.mp4` — Hazreti Osman ile Zırh Alışverişi
-🟢 **Referans Görsel KULLAN (Kılıçsız):** Hazırladığın **23 yaş referans görselini** yükle.
+### `ch03_s02_b.mp4` — Kalbindeki İnce Hüzün ve Edep
+🟢 **Referans Görsel KULLAN (20'li Yaşlar Kılıçsız):** Hazırladığın **23 yaş referans görselini** yükle.
 ```text
-Photorealistic 35mm cinema medium shot in a sunlit 7th-century Medinan stone market. The exact same noble young man from the reference image (emerald-green turban, brown-and-white robes, unarmed, NO sword) handing the folded chainmail armor to a dignified, kindly bearded companion (Uthman, traditional wrapped turban and clean cream linen cloak, NO modern haircut) who hands him a small leather pouch of silver dirhams with a warm, brotherly smile. 24fps.
+Photorealistic 35mm cinema close-to-medium shot in the shaded mud-brick courtyard. The exact same noble young man from the reference image (emerald-green turban, white-and-brown robes, unarmed, NO sword) sitting quietly with his hands resting respectfully on his knees, lowering his gaze modestly in patient silence, soft golden afternoon light across his serene face, subtle breathing motion, 24fps.
 ```
 
-### `ch03_s03_c.mp4` — Düğün Hediyesi Olarak Geri Verilen Zırh
-🟢 **Referans Görsel KULLAN (Kılıçsız):** Hazırladığın **23 yaş referans görselini** yükle.
+### `ch03_s02_c.mp4` — "Benim Kardeşim Olmayacak mı?"
+🟢 **Referans Görsel KULLAN (20'li Yaşlar Kılıçsız):** Hazırladığın **23 yaş referans görselini** yükle.
 ```text
-Photorealistic 35mm cinema medium shot in the sunny Medinan courtyard. The kindly bearded companion (Uthman, cream cloak and turban) warmly presses the wrapped chainmail armor back into the hands of the exact same surprised, deeply grateful young man from the reference image (emerald-green turban, unarmed, NO sword), both clasping hands in genuine brotherhood. Warm afternoon sunbeams, 24fps.
-```
-
----
-
-## Sahne 4 (`ch03_s04`) — İki Minder ve Bir Su Testisi
-### `ch03_s04_a.mp4` — Sade Çeyiz: El Değirmeni, Testi ve Deri Minder
-⚪ **Referans Görsel KULLANMA**
-```text
-Photorealistic 35mm cinema wide interior shot inside a spotless, humble 7th-century mud-brick room in Medina. On the clean packed-earth floor rest a simple woven palm mat, a palm-fiber-stuffed leather cushion, a coarse wool blanket, a stone hand-mill, two clay water jars, and a hammered copper bowl—bathed in warm shafts of morning sunlight. Peaceful minimalist historical realism, 24fps.
-```
-
-### `ch03_s04_b.mp4` — Yuvanın Üzerine Doğan İlâhî Bereket Nuru
-⚪ **Referans Görsel KULLANMA**
-```text
-Photorealistic 35mm cinema wide shot inside the humble mud-brick room as a brilliant, pure warm golden light beam (divine nur glow, strictly NO human figure, NO silhouette, NO robe) streams through the open wooden doorway, bathing the simple leather cushion, clay jars, and woven mat in serene, heavenly golden radiance with floating dust motes. Deeply spiritual atmosphere, 24fps.
-```
-
-### `ch03_s04_c.mp4` — Dua ile Kurulan Cennet Bahçesi Yuva
-🟢 **Referans Görsel KULLAN (Kılıçsız):** Hazırladığın **23 yaş referans görselini** yükle.
-```text
-Photorealistic 35mm cinema medium shot inside the warm golden-lit humble room. The exact same noble young man from the reference image (emerald-green turban, white inner robe, dark brown cloak, unarmed, NO sword) kneeling humbly with palms raised toward the warm golden light beam from the doorway in heartfelt prayer and gratitude. Serene, blessed domestic peace, 24fps.
+Photorealistic 35mm cinema medium shot inside a quiet, sunlit mud-brick room in Medina. The exact same noble young man from the reference image (emerald-green turban, simple linen tunic, brown cloak, unarmed, NO sword) kneeling respectfully and looking up gently with a sincere, humble question toward a pure, warm radiant golden light beam streaming from off-camera on the right (strictly NO human body, NO man, NO robe inside the light). 24fps.
 ```
 
 ---
 
-## Sahne 5 (`ch03_s05`) — Alın Teri ve Paylaşılan Hayat
-### `ch03_s05_a.mp4` — El Değirmeniyle Arpa Öğüten Nasır Tutmuş Eller
+## Sahne 3 (`ch03_s03`) — "Yâ Ali! Senin Kardeşin Benim"
+### `ch03_s03_a.mp4` — Mübarek Tebessüm ve Ebedi Müjde
+🟢 **Referans Görsel KULLAN (20'li Yaşlar Kılıçsız):** Hazırladığın **23 yaş referans görselini** yükle.
+```text
+Photorealistic 35mm cinema close-to-medium shot inside the sunlit Medinan courtyard. The exact same noble young man from the reference image (emerald-green wrapped turban, white-and-brown robes, unarmed, NO sword) illuminated by a bright, warm radiant golden-white light beam from off-camera (strictly NO human figure in the light), his face filling with deep joy, relief, and humble gratitude as he bows his head slightly. 24fps.
+```
+
+### `ch03_s03_b.mp4` — Hâne-i Saadet Yanında İnşa Edilen Hücre
 ⚪ **Referans Görsel KULLANMA**
 ```text
-Photorealistic 35mm cinema close-up shot inside a sunlit 7th-century mud-brick courtyard. A modest woman's weathered hands (sleeves of a simple earth-toned linen robe visible) steadily turning the wooden handle of a heavy stone hand-mill, grinding golden barley grains into fresh flour on a woven cloth. Warm afternoon sunlight, fine flour dust catching sunbeams, 24fps.
+Photorealistic 35mm cinema wide shot in 7th-century Medina showing companions working together in warm daylight to build modest mud-brick walls and a palm-trunk roof adjoining a simple courtyard home. Carrying sun-dried clay bricks and wooden beams, authentic period construction without any modern tools or buildings, warm golden sunlight, 24fps.
 ```
 
-### `ch03_s05_b.mp4` — Sırtında Su Kırbası Taşıyan Hz. Ali
-🟢 **Referans Görsel KULLAN (Kılıçsız):** Hazırladığın **23 yaş referans görselini** yükle.
+### `ch03_s03_c.mp4` — Ehl-i Beyt Hücresinde Sade Hayat
+🟢 **Referans Görsel KULLAN (20'li Yaşlar Kılıçsız):** Hazırladığın **23 yaş referans görselini** yükle.
 ```text
-Photorealistic 35mm cinema medium tracking shot on a sunlit dusty path in Medina. The exact same hardworking young man from the reference image (emerald-green wrapped turban, rolled linen sleeves, dark brown vest, unarmed, NO sword) carrying a heavy full leather waterskin across his shoulders, walking steadily homeward with quiet dignity and sweat on his brow. Authentic 7th-century village backdrop, 24fps.
+Photorealistic 35mm cinema medium shot inside the small, spotless newly built mud-brick room with a woven straw mat and a clay water jar. The exact same noble young man from the reference image (emerald-green turban, simple white tunic, unarmed, NO sword) sitting peacefully reading a parchment scroll in soft morning light entering through the open wooden doorway. Serene spiritual atmosphere, 24fps.
 ```
 
-### `ch03_s05_c.mp4` — Tesbih ve Şükürle Ferahlayan Gönüller
-🟢 **Referans Görsel KULLAN (Kılıçsız):** Hazırladığın **23 yaş referans görselini** yükle.
+---
+
+## Sahne 4 (`ch03_s04`) — Resûlullah’ın Takdiri ve Kutlu İzdivaç
+### `ch03_s04_a.mp4` — İlim ve Fesahat Sahibi Genç Ali
+🟢 **Referans Görsel KULLAN (20'li Yaşlar Kılıçsız):** Hazırladığın **23 yaş referans görselini** yükle.
 ```text
-Photorealistic 35mm cinema medium shot inside the quiet lamp-lit mud-brick room at dusk. The exact same serene-faced man from the reference image (emerald-green turban, simple linen tunic, unarmed, NO sword) seated peacefully on the woven mat softly counting clay prayer beads (or moving lips gently in quiet dhikr), illuminated by a warm clay oil lamp. Deep calm and contentment, 24fps.
+Photorealistic 35mm cinema medium shot in the shaded palm courtyard of Medina. The exact same noble young man from the reference image (emerald-green wrapped turban, white linen tunic, dark brown cloak, unarmed, NO sword) speaking calmly and eloquently with dignified hand gestures to a small circle of attentive bearded companions seated on woven mats. Warm natural daylight, 24fps.
+```
+
+### `ch03_s04_b.mp4` — Kutlu Nikâhın Kıyıldığı Sade Hâne
+⚪ **Referans Görsel KULLANMA**
+```text
+Photorealistic 35mm cinema wide exterior shot of a humble 7th-century mud-brick home in Medina at warm golden twilight. A peaceful gathering of Medinan companions in clean white and earth-toned robes standing respectfully outside the courtyard, warm oil lamps glowing gently in the doorway while a soft pure golden light radiates from within (NO Prophet body shown). Blessed, serene atmosphere, 24fps.
+```
+
+### `ch03_s04_c.mp4` — Yeni Yuvaya Adım
+🟢 **Referans Görsel KULLAN (20'li Yaşlar Kılıçsız):** Hazırladığın **23 yaş referans görselini** yükle.
+```text
+Photorealistic 35mm cinema medium shot in a quiet, moonlit mud-brick courtyard in Medina. The exact same noble young man from the reference image (emerald-green turban, clean white tunic, dark brown cloak, unarmed, NO sword) standing calmly beside a modest wooden doorway lit by a warm flickering oil lamp, looking peacefully toward the starry sky in quiet gratitude. 24fps.
+```
+
+---
+
+## Sahne 5 (`ch03_s05`) — Hurmalıklarda ve Dağlarda Alın Teri
+### `ch03_s05_a.mp4` — Medine Hurmalıklarını Sulayan Ali
+🟢 **Referans Görsel KULLAN (20'li Yaşlar Kılıçsız):** Hazırladığın **23 yaş referans görselini** yükle.
+```text
+Photorealistic 35mm cinema wide shot in a lush, sunlit 7th-century date palm grove in Medina. The exact same noble young man from the reference image (emerald-green wrapped turban, simple rolled-up white linen tunic, brown wool belt, unarmed, NO sword) pulling a heavy leather bucket of clear water from an ancient stone well and pouring it into an earthen irrigation channel around palm trees. Realistic physical effort and splashing water, 24fps.
+```
+
+### `ch03_s05_b.mp4` — Dağlardan Sahipsiz Meyve Toplamak
+🟢 **Referans Görsel KULLAN (20'li Yaşlar Kılıçsız):** Hazırladığın **23 yaş referans görselini** yükle.
+```text
+Photorealistic 35mm cinema wide shot on a rugged, sunlit rocky hillside outside Medina with wild desert fruit trees and shrubs. The exact same noble young man from the reference image (emerald-green turban, simple travel-worn tunic, unarmed, NO sword) reaching up to pick wild mountain fruits and placing them carefully into a woven palm-leaf basket slung over his shoulder. Warm afternoon sunlight, natural wind, 24fps.
+```
+
+### `ch03_s05_c.mp4` — Çarşıda Alın Teri Kazancı
+🟢 **Referans Görsel KULLAN (20'li Yaşlar Kılıçsız):** Hazırladığın **23 yaş referans görselini** yükle.
+```text
+Photorealistic 35mm cinema medium shot in a bustling, authentic 7th-century Medina open-air market with mud-brick stalls and woven awnings. The exact same noble young man from the reference image (emerald-green turban, simple white tunic, unarmed, NO sword) selling fresh wild fruits from his woven basket to a Medinan townsman in period robes, receiving a small coin with honest, dignified humility. 24fps.
 ```
 
 ---
 
 ## Sahne 6 (`ch03_s06`) — İki Reyhan Çiçeği: Hasan ve Hüseyin
-### `ch03_s06_a.mp4` — Dünyaya Gelen İki Mübarek Evlat
+### `ch03_s06_a.mp4` — Ehl-i Beyt Yuvasında Çocuk Neşesi
 ⚪ **Referans Görsel KULLANMA**
 ```text
-Photorealistic 35mm cinema medium-close shot inside a warm sunlit mud-brick room in Medina. Two small, peacefully swaddled Arab infants resting side by side on a clean woven wool blanket beside a warm shaft of golden morning sunlight, soft dust motes floating gently in the air. Tender, blessed atmosphere, 24fps.
+Photorealistic 35mm cinema medium shot inside a warm, sunlit mud-brick courtyard in Medina. Two joyful little Arab boys aged around 3 and 4 in simple 7th-century linen tunics laughing and playing together on a woven palm mat beside a clay water jar and scattered dates, soft afternoon sunbeams through palm leaves above, heartwarming realism, 24fps.
 ```
 
-### `ch03_s06_b.mp4` — İki Cennet Reyhanının Çocukluk Neşesi
+### `ch03_s06_b.mp4` — Mübarek Dede Ziyareti
 ⚪ **Referans Görsel KULLANMA**
 ```text
-Photorealistic 35mm cinema medium shot in a sunny palm-shaded mud-brick courtyard in Medina. Two joyful 4-to-5-year-old Arab boys in simple beige linen tunics and small wrapped headcloths (NO modern haircuts) laughing and playing happily together on a woven palm mat near clay water jars. Warm golden sunlight filtering through date palms, natural child movement, 24fps.
+Photorealistic 35mm cinema medium shot inside the modest Medinan courtyard. Two joyful little Arab boys aged 3 and 4 running happily with outstretched arms toward a pure, warm radiant golden light beam streaming softly through the open courtyard doorway (strictly NO human body, NO robe, NO face inside the light). Floating golden dust motes, pure innocent joy, 24fps.
 ```
 
-### `ch03_s06_c.mp4` — Evlatlarını Merhametle İzleyen Hz. Ali
-🟢 **Referans Görsel KULLAN (Kılıçsız):** Hazırladığın **23 yaş referans görselini** yükle.
+### `ch03_s06_c.mp4` — Sevgi Dolu Bir Ev
+🟢 **Referans Görsel KULLAN (20'li Yaşlar Kılıçsız):** Hazırladığın **23 yaş referans görselini** yükle.
 ```text
-Photorealistic 35mm cinema medium shot in the palm-shaded Medinan courtyard. The exact same noble father from the reference image (emerald-green turban, dark brown cloak, white inner robe, unarmed, NO sword) standing calmly by a mud-brick archway watching the two young boys play in the sunny courtyard with a gentle, proud, loving smile. Warm golden afternoon light, 24fps.
+Photorealistic 35mm cinema medium shot inside the sunlit mud-brick courtyard. The exact same noble young father from the reference image (emerald-green wrapped turban, white linen tunic, brown cloak, unarmed, NO sword) kneeling warmly and smiling gently as he watches his two little boys play beside him on the woven mat. Peaceful, loving family atmosphere, 24fps.
 ```
 
 ---
 
-## Sahne 7 (`ch03_s07`) — Üç Günlük Oruç ve Kapıdaki Yoksullar
-### `ch03_s07_a.mp4` — İftar Vakti Sofradaki Birkaç Arpa Ekmeği
+## Sahne 7 (`ch03_s07`) — Süt Tası ve Eşit Muhabbet
+### `ch03_s07_a.mp4` — Avluda Sağılan Taze Süt
 ⚪ **Referans Görsel KULLANMA**
 ```text
-Photorealistic 35mm cinema close-to-medium shot inside the humble mud-brick home at twilight. On a simple woven cloth on the floor sit only three modest round barley flatbreads and a clay pitcher of water, illuminated by a single warm flickering oil lamp. Humble, quiet anticipation of breaking the fast, 24fps.
+Photorealistic 35mm cinema close-to-medium shot in a sunlit 7th-century mud-brick courtyard in Medina. Fresh white milk streaming into a hammered antique copper bowl beside a calm ewe tethered near a clay wall, warm morning sunlight highlighting the steam and foam, authentic 7th-century rural realism, 24fps.
 ```
 
-### `ch03_s07_b.mp4` — Kapıdaki Yoksula, Yetime ve Esire İkram
-🟢 **Referans Görsel KULLAN (Kılıçsız):** Hazırladığın **23 yaş referans görselini** yükle.
+### `ch03_s07_b.mp4` — Bakır Tas ve İki Küçük Kardeş
+⚪ **Referans Görsel KULLANMA**
 ```text
-Photorealistic 35mm cinema medium shot at the wooden front doorway of the humble home at twilight. The exact same compassionate man from the reference image (emerald-green turban, white-and-brown robes, unarmed, NO sword) standing in the warm lamp-lit doorway gently handing the entire woven tray of barley bread to a frail, grateful elderly beggar and an orphan child standing outside in dusk light. Deeply moving charity, 24fps.
+Photorealistic 35mm cinema medium shot inside a peaceful mud-brick room on a woven floor mat. A 4-year-old Arab boy in a simple tunic drinking eagerly from a hammered copper bowl of milk held in both hands, while his slightly younger brother sits right beside him reaching out gently with innocent impatience, illuminated by warm golden light from the doorway (NO Prophet body shown). 24fps.
 ```
 
-### `ch03_s07_c.mp4` — Yalnızca Suyla Açılan Oruç ve İlâhî Övgü
-🟢 **Referans Görsel KULLAN (Kılıçsız):** Hazırladığın **23 yaş referans görselini** yükle.
+### `ch03_s07_c.mp4` — Hazreti Fâtıma'nın Sorusu ve Eşit Sevgi
+⚪ **Referans Görsel KULLANMA**
 ```text
-Photorealistic 35mm cinema medium shot inside the quiet oil-lamp-lit room at night. The exact same serene man from the reference image (emerald-green turban, unarmed, NO sword) seated humbly on the woven mat with his two young sons, smiling peacefully as they break their fast with only simple cups of clear water, bathed in a soft warm golden glow from above. 24fps.
+Photorealistic 35mm cinema medium shot inside the serene mud-brick room. A modest 7th-century Arabian mother wearing a simple loose dark earth-toned robe and full headscarf covering her hair, seen from a respectful side-back angle (face modestly averted), smiling gently as she watches her two little boys beside a pure warm radiant golden light glowing from off-camera (NO Prophet body shown). 24fps.
 ```
 
 ---
 
-## Sahne 8 (`ch03_s08`) — Komşuya Uzanan Gizli Yardım
-### `ch03_s08_a.mp4` — Gece Yarısı Sırtında Un Çuvalıyla Yola Çıkış
-🟢 **Referans Görsel KULLAN (Kılıçsız):** Hazırladığın **23 yaş referans görselini** yükle.
-```text
-Photorealistic 35mm cinema wide night shot on a silent moonlit dirt street of mud-brick houses in Medina. The exact same noble man from the reference image (emerald-green wrapped turban, dark brown cloak, unarmed, NO sword) carrying a heavy burlap sack of flour over his shoulder, walking quietly through silver moonlight to help needy neighbors unseen. Authentic 7th-century night alley, 24fps.
-```
-
-### `ch03_s08_b.mp4` — Kimsesiz Kapıların Önüne Bırakılan Azık
-🟢 **Referans Görsel KULLAN (Kılıçsız):** Hazırladığın **23 yaş referans görselini** yükle.
-```text
-Photorealistic 35mm cinema medium night shot outside a humble closed wooden door under moonlight. The exact same man from the reference image (emerald-green turban, dark brown cloak, unarmed, NO sword) kneeling quietly, gently placing a sack of grain and dates at the doorstep, then turning and walking away silently into the night shadows without knocking. 24fps.
-```
-
-### `ch03_s08_c.mp4` — Sabah Kapıda Azığı Bulan Şaşkın Yetim ve Dul
+## Sahne 8 (`ch03_s08`) — Mütevazı Sofra ve Paylaşılan Lokma
+### `ch03_s08_a.mp4` — Akşam Vakti Pişen Mütevazı Aş
 ⚪ **Referans Görsel KULLANMA**
 ```text
-Photorealistic 35mm cinema medium shot at early morning sunrise outside the humble mud-brick doorway. A modestly veiled elderly widow (loose dark robes and full headscarf) and a young orphan boy opening their wooden door and looking down in joyful tears and amazement at the sack of flour left quietly on their doorstep, warm morning sunbeams illuminating the empty street. 24fps.
+Photorealistic 35mm cinema close-to-medium shot inside a humble 7th-century Medinan kitchen corner lit by a warm clay oil lamp. A simple dark earthenware cooking pot simmering gently over low embers, a modest veiled woman's hands in long dark sleeves placing the pot carefully onto a woven serving mat beside flatbreads. Authentic historical realism, 24fps.
+```
+
+### `ch03_s08_b.mp4` — Sofra Başında Bekleyiş
+⚪ **Referans Görsel KULLANMA**
+```text
+Photorealistic 35mm cinema medium shot inside the quiet mud-brick dining room at twilight. A low woven floor cloth with the simple clay pot and flatbreads, while a pure warm radiant golden light glows softly at the head of the cloth (NO Prophet human figure shown), awaiting the family to gather. Warm flickering oil lamp shadows, 24fps.
+```
+
+### `ch03_s08_c.mp4` — "Hep Beraber Yiyelim"
+🟢 **Referans Görsel KULLAN (20'li Yaşlar Kılıçsız):** Hazırladığın **23 yaş referans görselini** yükle.
+```text
+Photorealistic 35mm cinema medium shot around the humble floor cloth lit by warm oil lamps. The exact same noble young father from the reference image (emerald-green turban, simple white tunic, unarmed, NO sword) sitting respectfully beside his two little boys at the modest meal, bathed in the soft golden radiance coming from off-camera at the head of the mat (NO Prophet body shown). Warm family unity, 24fps.
 ```
 
 ---
 
-## Sahne 9 (`ch03_s09`) — Bir Savaşçıdan Öte: Şefkatli Baba
-### `ch03_s09_a.mp4` — Ev İşlerinde Yardım Eden Zarif Eş
-🟢 **Referans Görsel KULLAN (Kılıçsız):** Hazırladığın **23 yaş referans görselini** yükle.
+## Sahne 9 (`ch03_s09`) — Mübarek Abânın Altında: Âl-i Abâ
+### `ch03_s09_a.mp4` — Huzurlu Yemeğin Ardından
+🟢 **Referans Görsel KULLAN (20'li Yaşlar Kılıçsız):** Hazırladığın **23 yaş referans görselini** yükle.
 ```text
-Photorealistic 35mm cinema medium shot inside the sunlit mud-brick courtyard in Medina. The exact same noble man from the reference image (emerald-green turban, simple white tunic, unarmed, NO sword) gently sweeping the stone courtyard floor with a palm-frond broom and arranging clay water jars neatly, moving with quiet humility and warmth. Peaceful domestic atmosphere, 24fps.
+Photorealistic 35mm cinema medium shot in the serene mud-brick room bathed in warm golden evening light. The exact same noble young man from the reference image (emerald-green turban, simple white tunic, unarmed, NO sword) seated calmly with his two little boys close beside him, looking toward the pure radiant golden light on the right with deep reverence and peace (NO Prophet body shown). 24fps.
 ```
 
-### `ch03_s09_b.mp4` — Oğullarıyla Diz Dize İlim ve Şefkat
-🟢 **Referans Görsel KULLAN (Kılıçsız):** Hazırladığın **23 yaş referans görselini** yükle.
+### `ch03_s09_b.mp4` — Abânın Altında Birleşen Beş Pak Ruh
+🟢 **Referans Görsel KULLAN (20'li Yaşlar Kılıçsız):** Hazırladığın **23 yaş referans görselini** yükle.
 ```text
-Photorealistic 35mm cinema medium shot inside the warm sunlit room on a woven palm mat. The exact same gentle father from the reference image (emerald-green turban, brown-and-white robes, unarmed, NO sword) kneeling on the mat with his two young sons seated eagerly beside him, smiling warmly as he teaches them from a wooden writing tablet. Authentic 7th-century family warmth, 24fps.
+Photorealistic 35mm cinema medium shot in a deeply sacred, luminous atmosphere inside the mud-brick room. A heavy dark woven wool cloak gently draped like a protective canopy over the exact same noble young father from the reference image (emerald-green turban, unarmed) and his two little children sitting close together, surrounded by a soft, radiant golden-white aura (strictly NO Prophet body or face shown). 24fps.
 ```
 
-### `ch03_s09_c.mp4` — Gönül Kırmayan Gerçek Kahramanlık
-🟢 **Referans Görsel KULLAN (Kılıçsız):** Hazırladığın **23 yaş referans görselini** yükle.
+### `ch03_s09_c.mp4` — Kutlu Manevî Birlik
+⚪ **Referans Görsel KULLANMA**
 ```text
-Photorealistic 35mm cinema close-to-medium shot in soft golden afternoon light. The exact same serene, compassionate man from the reference image (emerald-green turban, white inner robe, dark brown cloak, unarmed, NO sword) gently resting his hand on his young son's head with a tender, reassuring smile. Shallow depth of field, deeply human warmth, 24fps.
+Photorealistic 35mm cinema close-to-medium artistic shot focusing on the folds of a dark woven wool cloak gently illuminated from within by a warm, pure golden-white divine light in a quiet 7th-century mud-brick room, floating golden dust motes rising slowly in the sacred stillness, NO human faces visible, 24fps.
 ```
 
 ---
 
-## Sahne 10 (`ch03_s10`) — Ehl-i Beyt'in Ölümsüz Mirası
-### `ch03_s10_a.mp4` — Huzurlu Medine Hurmalıklarında Gün Batımı
-⚪ **Referans Görsel KULLANMA**
+## Sahne 10 (`ch03_s10`) — "İşte Bunlar Benim Ehl-i Beyt'imdir"
+### `ch03_s10_a.mp4` — Semaya Açılan Eller ve Ehl-i Beyt Duası
+🟢 **Referans Görsel KULLAN (20'li Yaşlar Kılıçsız):** Hazırladığın **23 yaş referans görselini** yükle.
 ```text
-Photorealistic 35mm cinema wide shot at golden sunset overlooking the peaceful date palm groves and mud-brick rooftops of 7th-century Medina. Warm amber sky reflecting gently over desert hills, birds flying across the quiet evening horizon, timeless serenity, 24fps.
+Photorealistic 35mm cinema medium shot inside the luminous mud-brick room. The exact same noble young man from the reference image (emerald-green wrapped turban, white-and-brown robes, unarmed, NO sword) raising both palms humbly upward in prayer, eyes filled with serene devotion as warm golden-white light glows softly over the room (NO Prophet figure shown). 24fps.
 ```
 
-### `ch03_s10_b.mp4` — Yaklaşan İmtihanların Gölgesinde Vakur Duruş
-🟢 **Referans Görsel KULLAN (Kılıçsız):** Hazırladığın **23 yaş referans görselini** yükle.
-```text
-Photorealistic 35mm cinema medium shot on a mud-brick terrace overlooking Medina at twilight. The exact same noble, resolute man from the reference image (emerald-green turban, dark brown cloak, white inner robe, unarmed, NO sword) looking out steadily toward the southern desert horizon as evening wind ripples his green shawl, calm yet ready for the trials ahead. 24fps.
-```
-
-### `ch03_s10_c.mp4` — Mekke'den Yükselen Savaş Bulutları (Bedir'e Doğru)
+### `ch03_s10_b.mp4` — İffet, Vefa ve Sevgi Kalesi
 ⚪ **Referans Görsel KULLANMA**
 ```text
-Photorealistic 35mm cinema wide atmospheric shot on the distant rocky desert horizon at dusk. Dark dust clouds rising far across the desert sands as distant silhouettes of mounted Meccan riders gather under a dramatic crimson sunset sky, foreshadowing the coming battles. Epic historical transition, 24fps.
+Photorealistic 35mm cinema wide exterior shot of the humble mud-brick home in 7th-century Medina at peaceful twilight. Warm golden light glowing softly from the small wooden lattice windows onto the quiet dusty courtyard and swaying date palms, symbolizing a sanctuary of faith and family devotion, 24fps.
+```
+
+### `ch03_s10_c.mp4` — Büyük Gazalara Hazırlanan Manevî Güç
+🟢 **Referans Görsel KULLAN (20'li Yaşlar Kılıçsız):** Hazırladığın **23 yaş referans görselini** yükle.
+```text
+Photorealistic 35mm cinema medium-wide shot at dawn outside the mud-brick home in Medina. The exact same noble young man from the reference image (emerald-green turban, white tunic, dark brown cloak, unarmed, NO sword) stepping out calmly into the crisp golden morning light, looking toward the horizon with quiet strength and unwavering resolve. 24fps.
 ```

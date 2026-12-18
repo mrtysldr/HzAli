@@ -1,40 +1,56 @@
-# 3. Bölüm — ElevenLabs Türkçe Seslendirme Metinleri
+# 3. Bölüm — ElevenLabs Seslendirme Metni (Ziya Şakir Kitabına %100 Sadık)
 
-> **ElevenLabs Önerilen Ayarlar (1. ve 2. Bölüm ile aynı ses):**
-> - **Model:** `Eleven Multilingual v2` (veya `Eleven v3`)
-> - **Ses:** 1. ve 2. Bölümde kullandığınız aynı ses
-> - **Stability:** `%45 – %55` | **Similarity:** `%75` | **Style Exaggeration:** `%20`
->
-> Aşağıdaki her parçayı ayrı ayrı okutup **`ch03_s01.mp3` ... `ch03_s10.mp3`** adıyla `public/audio/` içine kaydedin.
+Her sahne için ayrı ses dosyası üret (`public/audio/ch03_s01.mp3` ... `public/audio/ch03_s10.mp3`).
+**Tonlama:** Samimi, sıcak, vakur, hikâye anlatıcısı belgesel üslubu (Türkçe, ElevenLabs Multilingual v2).
 
 ---
 
-### `ch03_s01.mp3` — Medine'de Sade Bir Delikanlı
-Medine günleri başladığında Hazreti Ali artık yirmili yaşlarının ortasında, vakur ve çalışkan bir delikanlıydı. Geçimini sağlamak için Medine’nin hurma bahçelerinde su çeker, alın teriyle kazandığını da yoksullarla paylaşırdı. Ziya Şakir, onun bu dönemde bile ne bir konağa ne de bir servete heves ettiğini vurgular. Dünya malı şöyle dursun, elinde hiçbir imkânı olmadığı için evlenmeyi bile aklından geçirmiyordu.
+### `ch03_s01.mp3` — Medine'de Muhacir ve Ensar Kardeşliği
+```text
+Hicret sonrası Medine’de yeni bir toplum doğmuştu. Mekke’den gelen muhacirlerin pek çoğu fakirdi; ne yatıp kalkacak bir yerleri ne de geçim imkânları vardı. Medineli Ensar ise onlara gönlünü ve evini açtı. Resûlullah, bu dayanışmayı tam bir akrabalık bağına dönüştürmek için muhacirlerle Ensar’ı birer birer kardeş ilan etti. Her Ensar, muhacir kardeşini evine alıp sofrasını onunla paylaştı.
+```
 
-### `ch03_s02.mp3` — Sahâbenin Teşviki ve İlâhî Rıza
-Birçok varlıklı sahâbî Hazreti Fâtıma’ya talip olmuş, fakat ilâhî bir işaret beklendiği için kabul edilmemişti. Bunun üzerine sahâbîler Hazreti Ali’ye gelip, Resûlullah’a en yakın kişi sensin diyerek onu teşvik ettiler. Ali ise fakirliğinden çekinerek, edebinden başını eğip huzura vardı ve tek kelime edemedi. O mübarek ses, gönlünden geçeni hemen anlayıp tebessümle sordu: Fâtıma’yı istemeye mi geldin yâ Ali? Evet cevabını alınca kızının da rızasını sordu ve bu kutlu evliliğe sevinçle onay verdi.
+### `ch03_s02.mp3` — Kardeşsiz Kalan Yetim Gönül
+```text
+Resûlullah herkesin kardeşini bizzat tayin etmişti; fakat yalnızca Hazreti Ali’ye bir kardeş göstermemişti. Oysa sırtındaki gömleği ve belindeki kılıcından başka hiçbir dünya malı olmayan Ali de son derece fakirdi. Bu durum sahâbîlerin dikkatini çekmiş, Ali’nin kalbinde de ince bir hüzün uyandırmıştı. Birkaç gün büyük bir edeple sükût ettikten sonra merakla huzura varıp sordu: Yâ Resûlullah, benim kardeşim olmayacak mı?
+```
 
-### `ch03_s03.mp3` — Satılan Zırh ve Mütevazı Mehir
-Mehir olarak neyin var diye sorulduğunda Hazreti Ali’nin cevabı son derece sadeydi: Bir kılıcım, bir devem ve bir de Hutamiyye zırhım var. Kılıç ve devenin kendisine lazım olduğu söylenip yalnızca zırhını satması istendi. Hazreti Osman o zırhı dört yüz seksen dirheme satın aldı; ardından da düğün hediyesi olarak zırhı tekrar Ali’ye geri bağışladı. Tarihin en asil yuvası işte bu helâl ve mütevazı mehirle kuruldu.
+### `ch03_s03.mp3` — "Yâ Ali! Senin Kardeşin Benim"
+```text
+O mübarek nur, tatlı bir tebessümle cevap verdi: Yâ Ali! Senin kardeşin benim. Bu müjde, Ali’nin ömrü boyunca taşıdığı en büyük şeref oldu. Hicretten yedi ay sonra Hâne-i Saadet inşa edilirken, binanın bir köşesine de Hazreti Ali için sade bir hücre yapıldı. Evleninceye kadar burada ikamet eden Ali, böylece doğrudan Ehl-i Beyt’in içine dâhil oldu.
+```
 
-### `ch03_s04.mp3` — İki Minder ve Bir Su Testisi
-Hazreti Fâtıma’nın çeyizi bugün bile insanın içini titretir: İçi hurma lifiyle doldurulmuş deri bir minder, bir yün örtü, bir el değirmeni, iki su testisi ve bir bakır tas. O sade odaya giren ilâhî nur, bu mübarek yuvanın üzerine rahmet gibi doğdu ve şöyle dua etti: Allah’ım, onların yuvasını bereketli kıl, soylarını mübarek eyle! Bu evde altın ve ipek yoktu ama gönülleri cennet bahçesi gibiydi.
+### `ch03_s04.mp3` — Resûlullah’ın Takdiri ve Kutlu İzdivaç
+```text
+Ziya Şakir’in anlattığına göre, Hazreti Ali’nin ilmi, ahlâkı ve fesahati herkesten çok Resûlullah’ın takdirini kazanmıştı. Kerimesi Hazreti Fâtıma ise zarif, ince ruhlu, parlak bir hatip ve şairdi. Bazı rivayetlere göre Hazreti Ebu Bekir ile Hazreti Ömer talip olduğunda Resûlullah sükût etmiş; fakat sevgili yeğeni Ali ile kızının izdivacına büyük bir sevinçle rıza göstererek nikâhlarını bizzat kıymıştı.
+```
 
-### `ch03_s05.mp3` — Alın Teri ve Paylaşılan Hayat
-Ziya Şakir, bu kutlu evin günlük hayatını büyük bir hayranlıkla anlatır. Hazreti Fâtıma el değirmeniyle arpa öğütmekten avuçları nasır tutarken, Hazreti Ali de sırtında su kırbaları taşıyarak eve rızık getirirdi. Ne bir şikâyet ne de bir kırgınlık duyulurdu o kapının ardından. Sıkıntıya düştüklerinde ise, kendilerine öğretilen o güzel tesbihlerle kalplerini ferahlatırlardı.
+### `ch03_s05.mp3` — Hurmalıklarda ve Dağlarda Alın Teri
+```text
+Nikâhın ardından Hazreti Ali ve Hazreti Fâtıma, Hâne-i Saadet civarında sade bir eve yerleştiler. Allah’ın pek az kuluna nasip olan yüce faziletlerine rağmen Ali, geçimini Medine’nin hurmalıklarını sulayarak ve dağlarda yetişen sahipsiz meyveleri toplayıp çarşıda satarak sağlardı. Bütün bu yokluğa rağmen, ömrünü Hazreti Fâtıma’nın saadetini temin etmeye adamıştı.
+```
 
 ### `ch03_s06.mp3` — İki Reyhan Çiçeği: Hasan ve Hüseyin
-Çok geçmeden bu mütevazı yuvaya iki büyük neşe doğdu: Önce İmam Hasan, ardından İmam Hüseyin. Bu iki mübarek evlat, dünyanın iki fesleğen çiçeği diye sevildi; kulaklarına ezan okunup dualarla kutsandılar. Hazreti Ali’nin yüreği bu iki yavruyla dolsa da, o çocuklarına servet değil; onur, ilim ve merhamet bırakmayı hedefledi.
+```text
+Dünyanın en mesut zevç ve zevcesi olan bu mübarek çiftin yuvası, Hazreti Hasan ve Hazreti Hüseyin’in dünyaya gelişiyle bir kat daha şenlendi. Resûlullah Efendimiz sık sık onları ziyarete gelir, birini bir dizine diğerini öteki dizine oturtup saatlerce severdi. Bazen de mübarek omuzlarına alır, hatta elleri ve dizleri üzerinde yürüyerek sevgili torunlarını sırtında gezdirirdi.
+```
 
-### `ch03_s07.mp3` — Üç Günlük Oruç ve Kapıdaki Yoksullar
-Hasan ve Hüseyin hastalanınca anne ve babaları iyileşmeleri için üç gün oruç tutmayı adadılar. İlk günün iftarında önlerinde yalnızca birkaç arpa ekmeği varken kapı çalındı: Aç bir yoksul ekmek istedi. Hepsini ona verip suyla iftar ettiler. İkinci gün bir yetime, üçüncü gün ise bir esire tüm yemeklerini bağışladılar. Bu eşsiz fedakârlık üzerine Kur’an’da onları öven ayetler nazil oldu.
+### `ch03_s07.mp3` — Süt Tası ve Eşit Muhabbet
+```text
+Bir ziyarette Hazreti Hasan süt isteyince, avluda bağlı duran koyundan bir bakır tasla süt sağılıp önce ona verildi. Ardından Hüseyin de isteyince biraz sabırlı olması tavsiye edildi. Odaya giren Hazreti Fâtıma gülümseyerek, Hasan’ı daha mı çok seviyorsun diye sordu. Aldığı cevap kalpleri ısıttı: Seni ve Ali’yi nasıl eşit seversem, Hasan ile Hüseyin’i de öyle severim; kıyamet gününde de hep bir arada olacağız.
+```
 
-### `ch03_s08.mp3` — Komşuya Uzanan Gizli Yardım
-Hazreti Ali’nin hanesi yalnızca kendi evlatlarına değil, Medine’nin bütün kimsesizlerine açık bir sığınaktı. Geceleri sırtında un çuvallarıyla kimsesiz dulların ve yetimlerin kapısına yiyecek bırakır, kim olduğunu söylemeden uzaklaşırdı. İnsanlar sabah uyandıklarında kapılarının önündeki azığı bulur; ama o gizli hayır sahibinin kim olduğunu ancak yıllar sonra öğrenirlerdi.
+### `ch03_s08.mp3` — Mütevazı Sofra ve Paylaşılan Lokma
+```text
+Başka bir gün Resûlullah, yemek vakti Hazreti Fâtıma’nın evine geldi. Fâtıma, eşi Ali’nin eve getirdiği bir parça eti pişirmiş, fakat henüz yememişlerdi. Tencereyi büyük bir hürmetle misafirinin önüne koydu. Fakat o mübarek ses, bu lokmayı yalnız yemek istemedi: Yâ Fâtıma, Ali ile Hasan ve Hüseyin’i de çağır, hep beraber yiyelim buyurdu.
+```
 
-### `ch03_s09.mp3` — Bir Savaşçıdan Öte: Şefkatli Baba
-Ziya Şakir’in en çok üzerinde durduğu inceliklerden biri de Hazreti Ali’nin evindeki nezaketidir. Cenk meydanlarında düşman saflarını yaran o büyük yiğit, evinin kapısından girdiğinde sesini alçaltır, Hazreti Fâtıma’ya ev işlerinde yardım eder ve çocuklarıyla diz dize oturup oynardı. Çünkü gerçek kahramanlık, yalnızca kılıç tutmakta değil, gönül kırmamaktaydı.
+### `ch03_s09.mp3` — Mübarek Abânın Altında: Âl-i Abâ
+```text
+Beş muhterem şahsiyet aynı mütevazı sofradan büyük bir huzur ve lezzetle yemek yediler. Ardından duyulan derin memnuniyeti göstermek için, Hazreti Fâtıma sağa, Hazreti Ali sola, Hasan ile Hüseyin de kucağa alındı. Mübarek bir abâ hepsinin üzerine örtüldü. Artık Resûlullah, kızı, damadı ve iki torunundan oluşan bu beş pak ruh, tek bir abânın altında birleşmişti.
+```
 
-### `ch03_s10.mp3` — Ehl-i Beyt'in Ölümsüz Mirası
-Huzur ve kanaatle yoğrulmuş bu mübarek yuva, Hazreti Ali’nin en büyük güç kaynağıydı. Ne var ki Mekke müşrikleri Medine’deki bu yükselişi bir türlü hazmedemiyordu. Çok yakında İslam tarihinin kaderini belirleyecek büyük cenkler başlayacak; ve Hazreti Ali, Allah’ın Aslanı unvanını alacağı meydanlara yürüyecekti.
+### `ch03_s10.mp3` — "İşte Bunlar Benim Ehl-i Beyt’imdir"
+```text
+O abânın altından semaya yükselen dua tarihe kazındı: Yâ Rab! İşte bunlar benim Âl-i Abâ ve Ehl-i Beyt’imdir; sen onların nefislerini her türlü fenalıktan arındır! Ziya Şakir’in de vurguladığı gibi, Medine’nin bu sade yuvası sevgi, vefa ve iffetin kalesi oldu. İşte bu sarsılmaz manevi bağ, az sonra başlayacak büyük gazalarda Allah’ın Aslanı’na en yüce gücü verecekti.
+```
