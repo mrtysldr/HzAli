@@ -155,10 +155,10 @@ Photorealistic 35mm cinema medium shot inside the serene mud-brick room. A modes
 ---
 
 ## Sahne 8 (`ch03_s08`) — Mütevazı Sofra ve Paylaşılan Lokma
-### `ch03_s08_a.mp4` — Akşam Vakti Pişen Mütevazı Aş
+### `ch03_s08_a.mp4` — Hürmetle Kurulan Sofra ve Tencere
 ⚪ **Referans Görsel KULLANMA**
 ```text
-Photorealistic 35mm cinema close-to-medium shot inside a humble 7th-century Medinan kitchen corner lit by a warm clay oil lamp. A simple dark earthenware cooking pot simmering gently over low embers, a modest veiled woman's hands in long dark sleeves placing the pot carefully onto a woven serving mat beside flatbreads. Authentic historical realism, 24fps.
+Photorealistic 35mm cinema medium shot inside a humble, spotless 7th-century mud-brick dining room in Medina at twilight. A modest 7th-century Arabian woman (Fatima) wearing a loose dark earth-toned robe and full headscarf covering her hair, seen from a respectful side-back angle (face averted), kneeling gently beside a low woven floor dining cloth and placing a simple earthenware pot of cooked meat and flatbreads with deep reverence in front of a pure, warm radiant golden light glowing softly at the head of the cloth (strictly NO Prophet human figure, NO body, NO face shown). Authentic 7th-century hospitality, warm oil lamp light, 24fps.
 ```
 
 ### `ch03_s08_b.mp4` — Sofra Başında Bekleyiş
