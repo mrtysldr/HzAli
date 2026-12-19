@@ -203,9 +203,9 @@ Photorealistic 35mm cinema medium shot inside a quiet, softly lit mud-brick room
 ```
 
 ### `ch07_s10_b.mp4` — Başucunda Ağlayan Hasan ve Hüseyin
-⚪ **Referans Görsel KULLANMA**
+🟢 **Referans Görsel KULLAN (Hasan & Hüseyin):** `public/references/hz_hasan_huseyin_yetiskin_ref.jpg` yükle.
 ```text
-Photorealistic 35mm cinema medium shot of two grieving noble men (Hasan and Husayn) and close companions kneeling quietly with bowed heads and silent tears in the dim morning light, 24fps.
+Photorealistic 35mm cinema medium shot of the exact same two noble brothers from the reference image (Hasan in cream-white robe and Husayn in dark brown cloak with emerald turban) and close companions kneeling quietly with bowed heads and silent tears in the dim morning light, 24fps.
 ```
 
 ### `ch07_s10_c.mp4` — Son Tekbir ve Ebedî Vuslat

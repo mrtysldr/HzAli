@@ -140,9 +140,9 @@ Photorealistic 35mm cinema wide shot outside a large mud-brick house in Medina a
 ```
 
 ### `ch06_s07_b.mp4` — Kapıyı Koruyan Hasan ve Hüseyin
-⚪ **Referans Görsel KULLANMA**
+🟢 **Referans Görsel KULLAN (Hasan & Hüseyin):** `public/references/hz_hasan_huseyin_yetiskin_ref.jpg` yükle.
 ```text
-Photorealistic 35mm cinema medium shot at the wooden doorway of the besieged house. Two noble young men in their early thirties standing resolutely side by side with drawn swords, guarding the threshold against the shouting crowd, 24fps.
+Photorealistic 35mm cinema medium shot at the wooden doorway of the besieged house. The exact same two noble brothers from the reference image (Hasan in cream-white robe and Husayn in dark brown cloak with emerald turban) standing resolutely side by side with drawn swords, guarding the threshold against the shouting crowd, 24fps.
 ```
 
 ### `ch06_s07_c.mp4` — Kan Dökülmesini Önleme Çabası
