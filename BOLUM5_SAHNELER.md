@@ -1,7 +1,7 @@
 # 5. Bölüm — Sahne Başı 3 Ayrı Klip Prompt Listesi (Ziya Şakir Kitabına %100 Sadık)
 
 > **Kesin Kurallar:**
-> 1. **Peygamber Efendimiz (s.a.v.):** ASLA insan bedeni, yüzü, eli, cübbesi veya sarığı olarak görünmez; yalnızca **saf altın/beyaz nur (ışık huzmesi)** veya kadraj dışı ışık kullanılır.
+> 1. **Peygamber Efendimiz (s.a.v.):** ASLA yüzü, gözü, teni veya kıyafet detayıyla görünmez; kadrajda yer aldığında **yarı saydam, şeffaf saf beyaz nur ışığından insan silüeti** (veya kadraj dışı ışık huzmesi) olarak temsil edilir.
 > 2. **Hz. Ali Tutarlılığı (33–35 Yaş, Kılıçsız):** Sivil ve ilim ağırlıklı bu bölümde (🟢) **`hz_ali_live_action_ref.jpg`** kullanılır; her klipte kılıçsız (`unarmed, NO sword in hand`) olduğu vurgulanır.
 > 3. **Dönem Gerçekçiliği:** 7. yüzyıl Mekke, Arafat ve Medine atmosferi; modern unsur kesinlikle yok. Her klip için **+ Yeni Sohbet** açın.
 
@@ -17,7 +17,7 @@ Photorealistic 35mm cinema wide high-angle shot of the ancient Kaaba courtyard i
 ### `ch05_s01_b.mp4` — Arafat Meydanında Mahşerî Kalabalık
 ⚪ **Referans Görsel KULLANMA**
 ```text
-Photorealistic 35mm cinema wide panoramic shot of the vast rocky plain of Arafat bathed in golden afternoon sun. Tens of thousands of pilgrims in white ihram garments standing quietly in prayer facing a pure radiant golden-white light rising softly from the center (NO Prophet figure shown), 24fps.
+Photorealistic 35mm cinema wide panoramic shot of the vast rocky plain of Arafat bathed in golden afternoon sun. Tens of thousands of pilgrims in white ihram garments standing quietly in prayer facing a gentle, semi-transparent human-shaped silhouette formed purely of soft translucent white light (ethereal nur, softly glowing and partially see-through, strictly NO facial features, NO eyes, NO skin, and NO clothing details) standing calmly at the center, 24fps.
 ```
 
 ### `ch05_s01_c.mp4` — Kalabalığın İçindeki Hazreti Ali
@@ -38,7 +38,7 @@ Photorealistic 35mm cinema wide shot at a desert oasis in Ghadir Khumm shaded by
 ### `ch05_s02_b.mp4` — "Ben Kimin Mevlâsı İsem..."
 🟢 **Referans Görsel KULLAN (Kılıçsız):** `hz_ali_live_action_ref.jpg`
 ```text
-Photorealistic 35mm cinema medium shot beside the raised platform at Ghadir Khumm. The exact same noble bearded man from the reference image (emerald-green turban, white-and-brown robes, unarmed, NO sword) standing humbly in a pure, bright radiant golden-white light beam coming from off-camera (strictly NO Prophet body shown), bowing his head in solemn responsibility, 24fps.
+Photorealistic 35mm cinema medium shot beside the raised platform at Ghadir Khumm. The exact same noble bearded man from the reference image (emerald-green turban, white-and-brown robes, unarmed, NO sword) standing humbly beside a gentle, semi-transparent human-shaped silhouette formed purely of soft translucent white light (ethereal nur, softly glowing and partially see-through, strictly NO facial features, NO eyes, NO skin, and NO clothing details) on the raised platform, bowing his head in solemn responsibility, 24fps.
 ```
 
 ### `ch05_s02_c.mp4` — Ashabın Gözlerindeki Hürmet Yaşları
@@ -53,7 +53,7 @@ Photorealistic 35mm cinema medium shot of the gathered companions in 7th-century
 ### `ch05_s03_a.mp4` — Gece Gündüz Başucunda Bekleyiş
 🟢 **Referans Görsel KULLAN (Kılıçsız):** `hz_ali_live_action_ref.jpg`
 ```text
-Photorealistic 35mm cinema medium shot inside a quiet, dimly lit mud-brick room at night lit by a single clay oil lamp. The exact same noble bearded man from the reference image (unarmed, NO sword) sitting vigilantly beside a low woven bed bathed in soft pure golden-white light (NO human figure visible on the bed), wiping a silent tear gently, 24fps.
+Photorealistic 35mm cinema medium shot inside a quiet, dimly lit mud-brick room at night lit by a single clay oil lamp. The exact same noble bearded man from the reference image (unarmed, NO sword) sitting vigilantly beside a low woven bed where a gentle, semi-transparent human-shaped silhouette formed purely of soft translucent white light (ethereal nur, softly glowing and partially see-through, strictly NO facial features, NO eyes, NO skin, and NO clothing details) rests peacefully, wiping a silent tear gently, 24fps.
 ```
 
 ### `ch05_s03_b.mp4` — Kapıda Bekleyen Ashaba Teselli
@@ -80,7 +80,7 @@ Photorealistic 35mm cinema wide shot inside the palm-pillar courtyard of early M
 ### `ch05_s04_b.mp4` — Nura Destek Olan Vefalı Eller
 🟢 **Referans Görsel KULLAN (Kılıçsız):** `hz_ali_live_action_ref.jpg`
 ```text
-Photorealistic 35mm cinema medium shot at the arched mud-brick doorway of the mosque. The exact same noble bearded man from the reference image (unarmed, NO sword) walking slowly and carefully beside a pure, luminous golden-white light beam entering the mosque (strictly NO Prophet body or robe shown), supporting with utmost tenderness, 24fps.
+Photorealistic 35mm cinema medium shot at the arched mud-brick doorway of the mosque. The exact same noble bearded man from the reference image (unarmed, NO sword) walking slowly and carefully, supporting a gentle, semi-transparent human-shaped silhouette formed purely of soft translucent white light (ethereal nur, softly glowing and partially see-through, strictly NO facial features, NO eyes, NO skin, and NO clothing details) entering the mosque, supporting with utmost tenderness, 24fps.
 ```
 
 ### `ch05_s04_c.mp4` — Son Bakış ve Hıçkırıklar
@@ -116,7 +116,7 @@ Photorealistic 35mm cinema medium shot inside a dimly lit mud-brick room. A mode
 ### `ch05_s06_a.mp4` — Sıcak Su Tası ve Titreyen Eller
 🟢 **Referans Görsel KULLAN (Kılıçsız):** `hz_ali_live_action_ref.jpg`
 ```text
-Photorealistic 35mm cinema medium shot inside a hushed mud-brick room bathed in sacred golden-white light. The exact same noble bearded man from the reference image (unarmed, NO sword) dipping a clean white linen cloth into a copper basin of warm water with reverent, trembling hands while looking toward a luminous pure white light (NO Prophet body visible), 24fps.
+Photorealistic 35mm cinema medium shot inside a hushed mud-brick room bathed in sacred golden-white light. The exact same noble bearded man from the reference image (unarmed, NO sword) dipping a clean white linen cloth into a copper basin of warm water with reverent, trembling hands while looking reverently toward a gentle, semi-transparent human-shaped silhouette formed purely of soft translucent white light (ethereal nur, softly glowing and partially see-through, strictly NO facial features, NO eyes, NO skin, and NO clothing details) resting peacefully in sacred light, 24fps.
 ```
 
 ### `ch05_s06_b.mp4` — Boğazda Düğümlenen Veda Sözleri

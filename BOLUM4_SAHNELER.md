@@ -1,7 +1,7 @@
 # 4. Bölüm — Sahne Başı 3 Ayrı Klip Prompt Listesi (Ziya Şakir Kitabına %100 Sadık)
 
 > **Kesin Kurallar:**
-> 1. **Peygamber Efendimiz (s.a.v.):** ASLA insan bedeni, yüzü, eli, cübbesi veya sarığı olarak görünmez; yalnızca **saf altın/beyaz nur (ışık huzmesi)** veya kadraj dışı ışık kullanılır.
+> 1. **Peygamber Efendimiz (s.a.v.):** ASLA yüzü, gözü, teni veya kıyafet detayıyla görünmez; kadrajda yer aldığında **yarı saydam, şeffaf saf beyaz nur ışığından insan silüeti** (veya kadraj dışı ışık huzmesi) olarak temsil edilir.
 > 2. **Hz. Ali Tutarlılığı (30'lu Yaşlar & Zülfikar):** Cenk sahnelerinde (🟢) **`hz_ali_live_action_ref.jpg`** (Zülfikarlı 30–40 yaş referans görseli) yüklenir; sivil/sulh sahnelerinde kılıç kınındadır.
 > 3. **Dönem Gerçekçiliği:** 7. yüzyıl Bedir, Uhud, Hendek, Hayber, Hudeybiye, Mekke ve Yemen atmosferi; modern unsur kesinlikle yok. Her klip için **+ Yeni Sohbet** açın.
 
@@ -32,13 +32,13 @@ Photorealistic 35mm cinema medium-wide shot on the Badr sands at late afternoon.
 ### `ch04_s02_a.mp4` — Ganimetler Arasından Seçilen Kılıç ve Kalkan
 ⚪ **Referans Görsel KULLANMA**
 ```text
-Photorealistic 35mm cinema close-to-medium shot inside a sunlit 7th-century desert command tent. An ornate curved steel sword, a round iron-rimmed leather shield, and a leather saddle resting on a woven carpet, bathed in a pure warm radiant golden light beam from off-camera (NO Prophet body shown). Authentic 7th-century textures, 24fps.
+Photorealistic 35mm cinema close-to-medium shot inside a sunlit 7th-century desert command tent. An ornate curved steel sword, a round iron-rimmed leather shield, and a leather saddle resting on a woven carpet, presented in front of a gentle, semi-transparent human-shaped silhouette formed purely of soft translucent white light (ethereal nur, softly glowing and partially see-through, strictly NO facial features, NO eyes, NO skin, and NO clothing details) standing calmly in the tent. Authentic 7th-century textures, 24fps.
 ```
 
 ### `ch04_s02_b.mp4` — Hediye Kılıcı Teslim Alış
 🟢 **Referans Görsel KULLAN:** `hz_ali_live_action_ref.jpg`
 ```text
-Photorealistic 35mm cinema medium shot inside the desert tent. The exact same noble warrior from the reference image (emerald-green turban, simple tunic) kneeling respectfully with bowed head as he receives the double-pointed steel sword and round shield bathed in a warm off-camera golden light beam (NO Prophet human figure shown). Deep gratitude, 24fps.
+Photorealistic 35mm cinema medium shot inside the desert tent. The exact same noble warrior from the reference image (emerald-green turban, simple tunic) kneeling respectfully with bowed head as he receives the double-pointed steel sword and round shield handed gently from a gentle, semi-transparent human-shaped silhouette formed purely of soft translucent white light (ethereal nur, softly glowing and partially see-through, strictly NO facial features, NO eyes, NO skin, and NO clothing details) standing before him. Deep gratitude, 24fps.
 ```
 
 ### `ch04_s02_c.mp4` — Zülfikar ve İtaat
@@ -95,7 +95,7 @@ Photorealistic 35mm cinema wide shot from across the trench. Mounted Quraysh war
 ### `ch04_s05_a.mp4` — Hayber Kaleleri Önünde Göz Ağrısı
 🟢 **Referans Görsel KULLAN:** `hz_ali_live_action_ref.jpg`
 ```text
-Photorealistic 35mm cinema close-to-medium shot in a sunlit desert camp before towering stone fortresses. The exact same noble bearded warrior from the reference image (emerald-green turban, chainmail) sitting calmly, wiping his pained eyes gently before rising resolutely with Zulfikar in hand as a pure warm golden light shines upon his face (NO Prophet body shown), 24fps.
+Photorealistic 35mm cinema close-to-medium shot in a sunlit desert camp before towering stone fortresses. The exact same noble bearded warrior from the reference image (emerald-green turban, chainmail) sitting calmly, wiping his pained eyes gently before rising resolutely with Zulfikar in hand as a gentle, semi-transparent human-shaped silhouette formed purely of soft translucent white light (ethereal nur, softly glowing and partially see-through, strictly NO facial features, NO eyes, NO skin, and NO clothing details) stands peacefully before him, 24fps.
 ```
 
 ### `ch04_s05_b.mp4` — Serdar Merhab ile Büyük Çarpışma
@@ -164,13 +164,13 @@ Photorealistic 35mm cinema wide shot inside a large open-sided 7th-century deser
 ### `ch04_s08_b.mp4` — "Ben Yazdığım Tâbiri Bozamam"
 🟢 **Referans Görsel KULLAN:** `hz_ali_live_action_ref.jpg`
 ```text
-Photorealistic 35mm cinema medium shot inside the tent. The exact same noble bearded man from the reference image (emerald-green turban, simple linen robes, NO sword in hand) holding a reed pen over a parchment scroll, looking up with deep reverence and gently shaking his head toward a pure warm golden light from off-camera (NO Prophet body shown), 24fps.
+Photorealistic 35mm cinema medium shot inside the tent. The exact same noble bearded man from the reference image (emerald-green turban, simple linen robes, NO sword in hand) holding a reed pen over a parchment scroll, looking up with deep reverence and gently shaking his head toward a gentle, semi-transparent human-shaped silhouette formed purely of soft translucent white light (ethereal nur, softly glowing and partially see-through, strictly NO facial features, NO eyes, NO skin, and NO clothing details) seated calmly beside him, 24fps.
 ```
 
 ### `ch04_s08_c.mp4` — Resûlullah’ın Bizzat Düzeltmesi
 ⚪ **Referans Görsel KULLANMA**
 ```text
-Photorealistic 35mm cinema close-up artistic shot of a parchment scroll written in early Arabic script resting on a low wooden writing board, bathed in a pure radiant golden light beam from above as the Quraysh envoy watches calmly in silence (NO Prophet hand or body shown), 24fps.
+Photorealistic 35mm cinema close-up artistic shot of a parchment scroll written in early Arabic script resting on a low wooden writing board, as a gentle, semi-transparent human-shaped silhouette formed purely of soft translucent white light (ethereal nur, softly glowing and partially see-through, strictly NO facial features, NO eyes, NO skin, and NO clothing details) leans gently over the board while the Quraysh envoy watches calmly in silence, 24fps.
 ```
 
 ---
@@ -200,7 +200,7 @@ Photorealistic 35mm cinema wide shot of the ancient Kaaba courtyard bathed in br
 ### `ch04_s10_a.mp4` — "Mûsâ’ya Göre Harun Gibi"
 🟢 **Referans Görsel KULLAN:** `hz_ali_live_action_ref.jpg`
 ```text
-Photorealistic 35mm cinema medium shot at the edge of Medinan date palms. The exact same noble bearded man from the reference image standing respectfully as a warm pure golden-white light beam shines upon him from off-camera (NO Prophet body shown), his worried face softening into humble peace and pride, 24fps.
+Photorealistic 35mm cinema medium shot at the edge of Medinan date palms. The exact same noble bearded man from the reference image standing respectfully as a gentle, semi-transparent human-shaped silhouette formed purely of soft translucent white light (ethereal nur, softly glowing and partially see-through, strictly NO facial features, NO eyes, NO skin, and NO clothing details) stands calmly before him, his worried face softening into humble peace and pride, 24fps.
 ```
 
 ### `ch04_s10_b.mp4` — Siyah Bayrakla Yemen’e Hareket
