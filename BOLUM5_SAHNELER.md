@@ -168,9 +168,9 @@ Photorealistic 35mm cinema medium shot inside their humble mud-brick home at twi
 ```
 
 ### `ch05_s08_c.mp4` — Küçük Hasan ve Hüseyin'in Sessizliği
-⚪ **Referans Görsel KULLANMA**
+🟢 **Referans Görsel KULLAN (Hasan & Hüseyin):** `public/references/hz_hasan_huseyin_cocukluk_ref.jpg` (7-8 yaş halleri olarak)
 ```text
-Photorealistic 35mm cinema medium shot inside the quiet courtyard. Two young boys aged around 7 and 8 in simple linen tunics sitting quietly side by side on a woven mat, looking solemnly toward the house doorway in the fading evening light, 24fps.
+Photorealistic 35mm cinema medium shot inside the quiet courtyard. The same two noble brothers from the reference image, now slightly older around 7 and 8 years old in simple cream and brown linen tunics, sitting quietly side by side on a woven mat, looking solemnly toward the house doorway in the fading evening light, 24fps.
 ```
 
 ---

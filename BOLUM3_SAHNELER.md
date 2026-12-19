@@ -114,21 +114,21 @@ Photorealistic 35mm cinema medium shot in a bustling, authentic 7th-century Medi
 
 ## Sahne 6 (`ch03_s06`) — İki Reyhan Çiçeği: Hasan ve Hüseyin
 ### `ch03_s06_a.mp4` — Ehl-i Beyt Yuvasında Çocuk Neşesi
-⚪ **Referans Görsel KULLANMA**
+🟢 **Referans Görsel KULLAN (Hasan & Hüseyin):** `public/references/hz_hasan_huseyin_cocukluk_ref.jpg` yükle.
 ```text
-Photorealistic 35mm cinema medium shot inside a warm, sunlit mud-brick courtyard in Medina. Two joyful little Arab boys aged around 3 and 4 in simple 7th-century linen tunics laughing and playing together on a woven palm mat beside a clay water jar and scattered dates, soft afternoon sunbeams through palm leaves above, heartwarming realism, 24fps.
+Photorealistic 35mm cinema medium shot inside a warm, sunlit mud-brick courtyard in Medina. The exact same two joyful little Arab brothers from the reference image (4-year-old Hasan in cream linen tunic and 3-year-old Husayn in brown linen tunic) laughing and playing together on a woven palm mat beside a clay water jar and scattered dates, soft afternoon sunbeams through palm leaves above, heartwarming realism, 24fps.
 ```
 
 ### `ch03_s06_b.mp4` — Mübarek Dede Ziyareti
-⚪ **Referans Görsel KULLANMA**
+🟢 **Referans Görsel KULLAN (Hasan & Hüseyin):** `public/references/hz_hasan_huseyin_cocukluk_ref.jpg` yükle.
 ```text
-Photorealistic 35mm cinema medium shot inside the modest Medinan courtyard. Two joyful little Arab boys aged 3 and 4 running happily with outstretched arms toward a pure, warm radiant golden light beam streaming softly through the open courtyard doorway (strictly NO human body, NO robe, NO face inside the light). Floating golden dust motes, pure innocent joy, 24fps.
+Photorealistic 35mm cinema medium shot inside the modest Medinan courtyard. The exact same two joyful little brothers from the reference image (cream tunic and brown tunic) running happily with outstretched arms toward a pure, warm radiant golden light beam streaming softly through the open courtyard doorway (strictly NO human body, NO robe, NO face inside the light). Floating golden dust motes, pure innocent joy, 24fps.
 ```
 
 ### `ch03_s06_c.mp4` — Sevgi Dolu Bir Ev
-🟢 **Referans Görsel KULLAN (20'li Yaşlar Kılıçsız):** Hazırladığın **23 yaş referans görselini** yükle.
+🟢 **Referans Görsel KULLAN (Hz. Ali + Hasan & Hüseyin):** **23 yaş Hz. Ali referansını** + `hz_hasan_huseyin_cocukluk_ref.jpg` yükle.
 ```text
-Photorealistic 35mm cinema medium shot inside the sunlit mud-brick courtyard. The exact same noble young father from the reference image (emerald-green wrapped turban, white linen tunic, brown cloak, unarmed, NO sword) kneeling warmly and smiling gently as he watches his two little boys play beside him on the woven mat. Peaceful, loving family atmosphere, 24fps.
+Photorealistic 35mm cinema medium shot inside the sunlit mud-brick courtyard. The exact same noble young father from the Ali reference image (emerald-green wrapped turban, white linen tunic, brown cloak, unarmed, NO sword) kneeling warmly and smiling gently as he watches the exact same two little brothers from the children reference image play beside him on the woven mat. Peaceful, loving family atmosphere, 24fps.
 ```
 
 ---
@@ -141,15 +141,15 @@ Photorealistic 35mm cinema close-to-medium shot in a sunlit 7th-century mud-bric
 ```
 
 ### `ch03_s07_b.mp4` — Bakır Tas ve İki Küçük Kardeş
-⚪ **Referans Görsel KULLANMA**
+🟢 **Referans Görsel KULLAN (Hasan & Hüseyin):** `public/references/hz_hasan_huseyin_cocukluk_ref.jpg` yükle.
 ```text
-Photorealistic 35mm cinema medium shot inside a peaceful mud-brick room on a woven floor mat. A 4-year-old Arab boy in a simple tunic drinking eagerly from a hammered copper bowl of milk held in both hands, while his slightly younger brother sits right beside him reaching out gently with innocent impatience, illuminated by warm golden light from the doorway (NO Prophet body shown). 24fps.
+Photorealistic 35mm cinema medium shot inside a peaceful mud-brick room on a woven floor mat. The exact same two little brothers from the reference image: the older 4-year-old boy in the cream tunic drinking eagerly from a hammered copper bowl of milk held in both hands, while his younger 3-year-old brother in the brown tunic sits right beside him reaching out gently with innocent impatience, illuminated by warm golden light from the doorway (NO Prophet body shown). 24fps.
 ```
 
 ### `ch03_s07_c.mp4` — Hazreti Fâtıma'nın Sorusu ve Eşit Sevgi
-⚪ **Referans Görsel KULLANMA**
+🟢 **Referans Görsel KULLAN (Hasan & Hüseyin):** `public/references/hz_hasan_huseyin_cocukluk_ref.jpg` yükle.
 ```text
-Photorealistic 35mm cinema medium shot inside the serene mud-brick room. A modest 7th-century Arabian mother wearing a simple loose dark earth-toned robe and full headscarf covering her hair, seen from a respectful side-back angle (face modestly averted), smiling gently as she watches her two little boys beside a pure warm radiant golden light glowing from off-camera (NO Prophet body shown). 24fps.
+Photorealistic 35mm cinema medium shot inside the serene mud-brick room. A modest 7th-century Arabian mother wearing a simple loose dark earth-toned robe and full headscarf covering her hair, seen from a respectful side-back angle (face modestly averted), smiling gently as she watches the exact same two little brothers from the reference image beside a pure warm radiant golden light glowing from off-camera (NO Prophet body shown). 24fps.
 ```
 
 ---
@@ -168,24 +168,24 @@ Photorealistic 35mm cinema medium shot inside the quiet mud-brick dining room at
 ```
 
 ### `ch03_s08_c.mp4` — "Hep Beraber Yiyelim"
-🟢 **Referans Görsel KULLAN (20'li Yaşlar Kılıçsız):** Hazırladığın **23 yaş referans görselini** yükle.
+🟢 **Referans Görsel KULLAN (Hz. Ali + Hasan & Hüseyin):** **23 yaş Hz. Ali referansını** + `hz_hasan_huseyin_cocukluk_ref.jpg` yükle.
 ```text
-Photorealistic 35mm cinema medium shot around the humble floor cloth lit by warm oil lamps. The exact same noble young father from the reference image (emerald-green turban, simple white tunic, unarmed, NO sword) sitting respectfully beside his two little boys at the modest meal, bathed in the soft golden radiance coming from off-camera at the head of the mat (NO Prophet body shown). Warm family unity, 24fps.
+Photorealistic 35mm cinema medium shot around the humble floor cloth lit by warm oil lamps. The exact same noble young father from the Ali reference image (emerald-green turban, simple white tunic, unarmed, NO sword) sitting respectfully beside the exact same two little brothers from the children reference image (cream and brown tunics) at the modest meal, bathed in the soft golden radiance coming from off-camera at the head of the mat (NO Prophet body shown). Warm family unity, 24fps.
 ```
 
 ---
 
 ## Sahne 9 (`ch03_s09`) — Mübarek Abânın Altında: Âl-i Abâ
 ### `ch03_s09_a.mp4` — Huzurlu Yemeğin Ardından
-🟢 **Referans Görsel KULLAN (20'li Yaşlar Kılıçsız):** Hazırladığın **23 yaş referans görselini** yükle.
+🟢 **Referans Görsel KULLAN (Hz. Ali + Hasan & Hüseyin):** **23 yaş Hz. Ali referansını** + `hz_hasan_huseyin_cocukluk_ref.jpg` yükle.
 ```text
-Photorealistic 35mm cinema medium shot in the serene mud-brick room bathed in warm golden evening light. The exact same noble young man from the reference image (emerald-green turban, simple white tunic, unarmed, NO sword) seated calmly with his two little boys close beside him, looking toward the pure radiant golden light on the right with deep reverence and peace (NO Prophet body shown). 24fps.
+Photorealistic 35mm cinema medium shot in the serene mud-brick room bathed in warm golden evening light. The exact same noble young man from the Ali reference image (emerald-green turban, simple white tunic, unarmed, NO sword) seated calmly with the exact same two little brothers from the children reference image close beside him, looking toward the pure radiant golden light on the right with deep reverence and peace (NO Prophet body shown). 24fps.
 ```
 
 ### `ch03_s09_b.mp4` — Abânın Altında Birleşen Beş Pak Ruh
-🟢 **Referans Görsel KULLAN (20'li Yaşlar Kılıçsız):** Hazırladığın **23 yaş referans görselini** yükle.
+🟢 **Referans Görsel KULLAN (Hz. Ali + Hasan & Hüseyin):** **23 yaş Hz. Ali referansını** + `hz_hasan_huseyin_cocukluk_ref.jpg` yükle.
 ```text
-Photorealistic 35mm cinema medium shot in a deeply sacred, luminous atmosphere inside the mud-brick room. A heavy dark woven wool cloak gently draped like a protective canopy over the exact same noble young father from the reference image (emerald-green turban, unarmed) and his two little children sitting close together, surrounded by a soft, radiant golden-white aura (strictly NO Prophet body or face shown). 24fps.
+Photorealistic 35mm cinema medium shot in a deeply sacred, luminous atmosphere inside the mud-brick room. A heavy dark woven wool cloak gently draped like a protective canopy over the exact same noble young father from the Ali reference image (emerald-green turban, unarmed) and the exact same two little brothers from the children reference image sitting close together, surrounded by a soft, radiant golden-white aura (strictly NO Prophet body or face shown). 24fps.
 ```
 
 ### `ch03_s09_c.mp4` — Kutlu Manevî Birlik
