@@ -164,7 +164,7 @@ Photorealistic 35mm cinema medium shot inside a humble, spotless 7th-century mud
 ### `ch03_s08_b.mp4` — Sofra Başında Bekleyiş
 ⚪ **Referans Görsel KULLANMA**
 ```text
-Photorealistic 35mm cinema medium shot inside the quiet mud-brick dining room at twilight. A low woven floor cloth with the simple clay pot and flatbreads, while a pure warm radiant golden light glows softly at the head of the cloth (NO Prophet human figure shown), awaiting the family to gather. Warm flickering oil lamp shadows, 24fps.
+Photorealistic 35mm cinema medium shot inside the quiet mud-brick dining room at twilight. A low woven floor cloth with the simple clay pot and flatbreads, while a gentle, semi-transparent seated human-shaped silhouette formed purely of soft translucent white light (ethereal nur, softly glowing and partially see-through, strictly NO facial features, NO eyes, NO skin, and NO clothing details) rests peacefully at the head of the cloth, awaiting the family to gather. Warm flickering oil lamp shadows, 24fps.
 ```
 
 ### `ch03_s08_c.mp4` — "Hep Beraber Yiyelim"
