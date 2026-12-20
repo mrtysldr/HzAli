@@ -1,7 +1,7 @@
 # 3. Bölüm — Sahne Başı 3 Ayrı Klip Prompt Listesi (Ziya Şakir Kitabına %100 Sadık)
 
 > **Kesin Kurallar:**
-> 1. **Peygamber Efendimiz (s.a.v.):** ASLA yüzü, gözü, teni veya kıyafet detayıyla görünmez; kadrajda yer aldığında **yarı saydam, şeffaf saf beyaz nur ışığından insan silüeti** (veya kadraj dışı ışık huzmesi) olarak temsil edilir.
+> 1. **Peygamber Efendimiz (s.a.v.):** *Çağrı (The Message)* filmi usulüyle ASLA ekranda görünmez (sıfır silüet, sıfır yapay ışık topu); kamera sağ/sol çapraz göz hizasından sahnedeki kişilere bakar ve onlar da kadraj dışındaki yöne sevgi ve hürmetle selam verip konuşur/dinlerler.
 > 2. **Hz. Ali Tutarlılığı (24–27 Yaş, Kılıçsız):** 3. Bölüm Medine kardeşliğini ve aile hayatını anlattığı için Hz. Ali sahnelerinde (🟢) **20'li yaşlar sakallı/kılıçsız referans görselini** yükleyin (`Unarmed, NO sword in hand.` içerir).
 > 3. **Dönem Gerçekçiliği:** 7. yüzyıl Medine dönemi (kerpiç evler, hurmalıklar, bakır tas, kilim/hasır); modern saç tıraşı, modern bina ve elektrik ışığı kesinlikle yok. Her klip için **+ Yeni Sohbet** açın.
 
@@ -122,7 +122,7 @@ Photorealistic 35mm cinema medium shot inside a warm, sunlit mud-brick courtyard
 ### `ch03_s06_b.mp4` — Mübarek Dede Ziyareti
 🟢 **Referans Görsel KULLAN (Hasan & Hüseyin):** `public/references/hz_hasan_huseyin_cocukluk_ref.jpg` yükle.
 ```text
-Photorealistic 35mm cinema medium shot inside the modest Medinan courtyard. The exact same two joyful little brothers from the reference image (cream tunic and brown tunic) running happily with outstretched arms toward a gentle, semi-transparent human-shaped silhouette formed purely of soft translucent white light (ethereal nur, softly glowing and partially see-through, strictly NO facial features, NO eyes, NO skin, and NO clothing details) standing softly at the open courtyard doorway. Floating golden dust motes, pure innocent joy, 24fps.
+Photorealistic 35mm cinema medium shot inside the modest Medinan courtyard. The exact same two joyful little brothers from the reference image (cream tunic and brown tunic) running happily with outstretched arms toward the off-camera open courtyard doorway on the right (classic The Message 1976 POV style, strictly NO silhouettes or glowing effects), smiling and reaching out with pure innocent joy toward an unseen beloved elder, 24fps.
 ```
 
 ### `ch03_s06_c.mp4` — Sevgi Dolu Bir Ev
@@ -143,13 +143,13 @@ Photorealistic 35mm cinema close-to-medium shot in a sunlit 7th-century mud-bric
 ### `ch03_s07_b.mp4` — Bakır Tas ve İki Küçük Kardeş
 🟢 **Referans Görsel KULLAN (Hasan & Hüseyin):** `public/references/hz_hasan_huseyin_cocukluk_ref.jpg` yükle.
 ```text
-Photorealistic 35mm cinema medium shot inside a peaceful mud-brick room on a woven floor mat. The exact same two little brothers from the reference image: the older 4-year-old boy in the cream tunic drinking eagerly from a hammered copper bowl of milk held in both hands, while his younger 3-year-old brother in the brown tunic sits right beside him reaching out gently with innocent impatience, while a gentle, semi-transparent human-shaped silhouette formed purely of soft translucent white light (ethereal nur, softly glowing and partially see-through, strictly NO facial features, NO eyes, NO skin, and NO clothing details) sits gently beside them in the doorway light. 24fps.
+Photorealistic 35mm cinema medium shot inside a peaceful mud-brick room on a woven floor mat. The exact same two little brothers from the reference image: the older 4-year-old boy in the cream tunic drinking eagerly from a hammered copper bowl of milk held in both hands, while his younger 3-year-old brother in the brown tunic sits right beside him reaching out gently with innocent impatience, looking happily toward the off-camera space on the right (classic The Message 1976 style, strictly NO silhouettes or glowing effects) as warm natural daylight enters the room. 24fps.
 ```
 
 ### `ch03_s07_c.mp4` — Hazreti Fâtıma'nın Sorusu ve Eşit Sevgi
 🟢 **Referans Görsel KULLAN (Hasan & Hüseyin):** `public/references/hz_hasan_huseyin_cocukluk_ref.jpg` yükle.
 ```text
-Photorealistic 35mm cinema medium shot inside the serene mud-brick room. A modest 7th-century Arabian mother wearing a simple loose dark earth-toned robe and full headscarf covering her hair, seen from a respectful side-back angle (face modestly averted), smiling gently as she watches the exact same two little brothers from the reference image beside a gentle, semi-transparent human-shaped silhouette formed purely of soft translucent white light (ethereal nur, softly glowing and partially see-through, strictly NO facial features, NO eyes, NO skin, and NO clothing details) seated peacefully nearby. 24fps.
+Photorealistic 35mm cinema medium shot inside the serene mud-brick room. A modest 7th-century Arabian mother wearing a simple loose dark earth-toned robe and full headscarf covering her hair, seen from a respectful side-back angle (face modestly averted), smiling gently as she watches the exact same two little brothers from the reference image looking respectfully toward the off-camera space on the right (classic The Message 1976 style, strictly NO silhouettes or glowing effects) with a warm, affectionate smile. 24fps.
 ```
 
 ---
@@ -158,19 +158,19 @@ Photorealistic 35mm cinema medium shot inside the serene mud-brick room. A modes
 ### `ch03_s08_a.mp4` — Hürmetle Kurulan Sofra ve Tencere
 ⚪ **Referans Görsel KULLANMA**
 ```text
-Photorealistic 35mm cinema medium shot inside a humble, spotless 7th-century mud-brick dining room in Medina at twilight. A modest 7th-century Arabian woman (Fatima) wearing a loose dark earth-toned robe and full headscarf covering her hair, seen from a respectful side-back angle (face averted), kneeling gently beside a low woven floor dining cloth and placing a simple earthenware pot of cooked meat and flatbreads with deep reverence in front of a gentle, semi-transparent human-shaped silhouette formed purely of soft translucent white light (ethereal nur, softly glowing and partially see-through, strictly NO facial features, NO eyes, NO skin, and NO clothing details) seated peacefully at the head of the cloth. Authentic 7th-century hospitality, warm oil lamp light, 24fps.
+Photorealistic 35mm cinema medium shot inside a humble, spotless 7th-century mud-brick dining room in Medina at twilight. A modest 7th-century Arabian woman (Fatima) wearing a loose dark earth-toned robe and full headscarf covering her hair, seen from a respectful side-back angle (face averted), kneeling gently beside a low woven floor dining cloth and placing a simple earthenware pot of cooked meat and flatbreads with deep reverence toward the empty off-camera head of the cloth on the right (classic The Message 1976 style, strictly NO silhouettes, NO glowing effects, NO foreground shoulders). Authentic 7th-century hospitality, warm oil lamp light, 24fps.
 ```
 
 ### `ch03_s08_b.mp4` — Sofra Başında Bekleyiş
 ⚪ **Referans Görsel KULLANMA**
 ```text
-Photorealistic 35mm cinema medium shot inside the quiet mud-brick dining room at twilight. A low woven floor cloth with the simple clay pot and flatbreads, while a gentle, semi-transparent seated human-shaped silhouette formed purely of soft translucent white light (ethereal nur, softly glowing and partially see-through, strictly NO facial features, NO eyes, NO skin, and NO clothing details) rests peacefully at the head of the cloth, awaiting the family to gather. Warm flickering oil lamp shadows, 24fps.
+Photorealistic 35mm cinema medium shot inside the quiet mud-brick dining room at twilight. A low woven floor cloth with the simple clay pot and flatbreads, filmed from a respectful side-angle in the classic The Message (1976) style, leaving the head of the cloth off-camera on the right while warm oil lamp light flickers naturally (strictly NO silhouettes or glowing effects). Warm flickering oil lamp shadows, 24fps.
 ```
 
 ### `ch03_s08_c.mp4` — "Hep Beraber Yiyelim"
 🟢 **Referans Görsel KULLAN (Hz. Ali + Hasan & Hüseyin):** **23 yaş Hz. Ali referansını** + `hz_hasan_huseyin_cocukluk_ref.jpg` yükle.
 ```text
-Photorealistic 35mm cinema medium shot around the humble floor cloth lit by warm oil lamps. The exact same noble young father from the Ali reference image (emerald-green turban, simple white tunic, unarmed, NO sword) sitting respectfully beside the exact same two little brothers from the children reference image (cream and brown tunics) at the modest meal, while a gentle, semi-transparent human-shaped silhouette formed purely of soft translucent white light (ethereal nur, softly glowing and partially see-through, strictly NO facial features, NO eyes, NO skin, and NO clothing details) sits gently at the head of the mat. Warm family unity, 24fps.
+Photorealistic 35mm cinema medium shot around the humble floor cloth lit by warm oil lamps. The exact same noble young father from the Ali reference image (emerald-green turban, simple white tunic, unarmed, NO sword) sitting respectfully beside the exact same two little brothers from the children reference image (cream and brown tunics) at the modest meal, turning respectfully toward the off-camera head of the mat on the right (classic The Message 1976 style, strictly NO silhouettes or glowing effects) with warm family unity. Warm family unity, 24fps.
 ```
 
 ---
@@ -179,13 +179,13 @@ Photorealistic 35mm cinema medium shot around the humble floor cloth lit by warm
 ### `ch03_s09_a.mp4` — Huzurlu Yemeğin Ardından
 🟢 **Referans Görsel KULLAN (Hz. Ali + Hasan & Hüseyin):** **23 yaş Hz. Ali referansını** + `hz_hasan_huseyin_cocukluk_ref.jpg` yükle.
 ```text
-Photorealistic 35mm cinema medium shot in the serene mud-brick room bathed in warm golden evening light. The exact same noble young man from the Ali reference image (emerald-green turban, simple white tunic, unarmed, NO sword) seated calmly with the exact same two little brothers from the children reference image close beside him, looking toward a gentle, semi-transparent human-shaped silhouette formed purely of soft translucent white light (ethereal nur, softly glowing and partially see-through, strictly NO facial features, NO eyes, NO skin, and NO clothing details) seated on the right with deep reverence and peace. 24fps.
+Photorealistic 35mm cinema medium shot in the serene mud-brick room bathed in warm golden evening light. The exact same noble young man from the Ali reference image (emerald-green turban, simple white tunic, unarmed, NO sword) seated calmly with the exact same two little brothers from the children reference image close beside him, looking toward the off-camera space on the right (classic The Message 1976 style, strictly NO silhouettes or glowing effects) with deep reverence and peace. 24fps.
 ```
 
 ### `ch03_s09_b.mp4` — Abânın Altında Birleşen Beş Pak Ruh
 🟢 **Referans Görsel KULLAN (Hz. Ali + Hasan & Hüseyin):** **23 yaş Hz. Ali referansını** + `hz_hasan_huseyin_cocukluk_ref.jpg` yükle.
 ```text
-Photorealistic 35mm cinema medium shot in a deeply sacred, luminous atmosphere inside the mud-brick room. A heavy dark woven wool cloak gently draped like a protective canopy over the exact same noble young father from the Ali reference image (emerald-green turban, unarmed) and the exact same two little brothers from the children reference image sitting close together, with a gentle, semi-transparent human-shaped silhouette formed purely of soft translucent white light (ethereal nur, softly glowing and partially see-through, strictly NO facial features, NO eyes, NO skin, and NO clothing details) embracing them gently under the canopy. 24fps.
+Photorealistic 35mm cinema medium shot in a deeply sacred, luminous atmosphere inside the mud-brick room. A heavy dark woven wool cloak gently draped like a protective canopy over the exact same noble young father from the Ali reference image (emerald-green turban, unarmed) and the exact same two little brothers from the children reference image sitting close together, filmed from a close side-angle in the classic The Message (1976) style as they look peacefully toward the off-camera space beside them (strictly NO silhouettes or glowing effects). 24fps.
 ```
 
 ### `ch03_s09_c.mp4` — Kutlu Manevî Birlik
