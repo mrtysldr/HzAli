@@ -200,7 +200,7 @@ Photorealistic 35mm cinema close-to-medium artistic shot focusing on the folds o
 ### `ch03_s10_a.mp4` — Semaya Açılan Eller ve Ehl-i Beyt Duası
 🟢 **Referans Görsel KULLAN (20'li Yaşlar Kılıçsız):** Hazırladığın **23 yaş referans görselini** yükle.
 ```text
-Photorealistic 35mm cinema medium shot inside the luminous mud-brick room. The exact same noble young man from the reference image (emerald-green wrapped turban, white-and-brown robes, unarmed, NO sword) raising both palms humbly upward in prayer, eyes filled with serene devotion as a gentle, semi-transparent human-shaped silhouette formed purely of soft translucent white light (ethereal nur, softly glowing and partially see-through, strictly NO facial features, NO eyes, NO skin, and NO clothing details) raises luminous hands in prayer beside them. 24fps.
+Photorealistic 35mm cinema medium shot inside a serene, dimly lit 7th-century mud-brick room in Medina. The exact same noble young man from the reference image (emerald-green wrapped turban, white-and-brown robes, unarmed, NO sword) kneeling with palms raised humbly upward in prayer. Beside him in the foreground (seen respectfully from a three-quarter rear-side angle), a majestic, imposing, broad-shouldered human silhouette wearing a dignified wrapped turban and flowing cloak, enveloped in an intense, brilliant pure white radiant light (nur) that completely veils the head and face in blinding pure white glow (strictly NO facial features, NO eyes, NO nose, NO skin visible — only the majestic turbaned silhouette and pure white light as he raises his palms in prayer). Deep reverence and spiritual awe, 24fps.
 ```
 
 ### `ch03_s10_b.mp4` — İffet, Vefa ve Sevgi Kalesi
