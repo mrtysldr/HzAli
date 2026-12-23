@@ -158,7 +158,7 @@ Photorealistic 35mm cinema medium shot inside the serene mud-brick room. A modes
 ### `ch03_s08_a.mp4` — Hürmetle Kurulan Sofra ve Tencere
 ⚪ **Referans Görsel KULLANMA**
 ```text
-Photorealistic 35mm cinema medium shot inside a humble, spotless 7th-century mud-brick dining room in Medina at twilight. A modest 7th-century Arabian woman (Fatima) wearing a loose dark earth-toned robe and full headscarf covering her hair, seen from a respectful side-back angle (face averted), kneeling gently beside a low woven floor dining cloth and placing a simple earthenware pot of cooked meat and flatbreads with deep reverence toward the empty off-camera head of the cloth on the right (classic The Message 1976 style, strictly NO silhouettes, NO glowing effects, NO foreground shoulders). Authentic 7th-century hospitality, warm oil lamp light, 24fps.
+Photorealistic 35mm cinema medium over-the-shoulder shot inside a humble, spotless 7th-century mud-brick dining room in Medina at twilight. Filmed from behind the shoulder and back of an unseen seated figure in the foreground (plain dark wool cloak and turban seen strictly from behind at the left edge of the frame, NO face shown). Across the low woven floor dining cloth, a modest 7th-century Arabian woman (Fatima) in a loose dark earth-toned robe and full headscarf kneels respectfully while placing a simple earthenware pot of cooked meat and flatbreads onto the cloth; her face is completely veiled in a soft, gentle radiant white-golden light (nur) with NO facial features visible, radiating pure modesty and reverence. Warm flickering oil lamp light, authentic 7th-century atmosphere, 24fps.
 ```
 
 ### `ch03_s08_b.mp4` — Sofra Başında Bekleyiş
