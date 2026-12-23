@@ -88,7 +88,7 @@ Photorealistic 35mm cinema close-to-medium night shot outside the mud-brick hous
 ### `ch02_s04_c.mp4` — Suikastçıların Arasından Sessiz Çıkış (*Çağrı* Usulü)
 ⚪ **Referans Görsel KULLANMA**
 ```text
-Photorealistic 35mm cinema wide night shot outside the surrounded mud-brick doorway in Mecca under cool moonlight, in the classic respectful style of The Message (1976). The armed Meccan guards stand frozen and drowsy leaning against the outer walls as the wooden front door quietly swings slightly open by itself onto the empty moonlit stone street, a gentle breeze stirring the dust (strictly NO human silhouette, NO glowing figure, NO light beam). Tense, mysterious night atmosphere, 24fps.
+Photorealistic 35mm cinema wide night shot outside a humble, modest, small 7th-century mud-brick house in a narrow dusty stone alley of Mecca under cool moonlight, in the classic respectful style of The Message (1976). The house has a plain rough mud-plastered wall and a small, simple, weathered single-leaf rectangular wooden door (strictly NO palace gate, NO grand archway, NO carved stone). Armed Meccan guards in dark cloaks stand frozen and drowsy leaning against the rough mud walls as the small plain wooden door quietly swings slightly open by itself onto the empty moonlit dirt alley, a gentle night breeze stirring the dust (strictly NO human silhouette, NO glowing figure, NO light beam). Tense, mysterious night atmosphere, 24fps.
 ```
 
 ---
