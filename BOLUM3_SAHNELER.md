@@ -191,7 +191,7 @@ Photorealistic 35mm cinema medium shot in a deeply sacred, luminous atmosphere i
 ### `ch03_s09_c.mp4` — Kutlu Manevî Birlik
 ⚪ **Referans Görsel KULLANMA**
 ```text
-Photorealistic 35mm cinema close-to-medium artistic shot focusing on the folds of a dark woven wool cloak gently illuminated from within by a warm, pure golden-white divine light in a quiet 7th-century mud-brick room, floating golden dust motes rising slowly in the sacred stillness, NO human faces visible, 24fps.
+Photorealistic 35mm cinema close-to-medium artistic shot focusing on the folds of a heavy dark woven wool cloak resting peacefully in a quiet 7th-century mud-brick room bathed in warm natural oil lamp light, floating dust motes rising slowly in the serene stillness, NO human faces visible, 24fps.
 ```
 
 ---
