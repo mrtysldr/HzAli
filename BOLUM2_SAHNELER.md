@@ -85,31 +85,31 @@ Photorealistic 35mm cinema wide night shot outside a mud-brick house in 7th-cent
 Photorealistic 35mm cinema close-to-medium night shot outside the mud-brick house. Two bearded armed Meccan assassins in dark cloaks peering tensely through a narrow crack in the wooden door/window shutter, whispering softly to one another with grim confidence as they see the green-cloaked shape sleeping inside. Moonlight on weathered wood and steel blades, 24fps.
 ```
 
-### `ch02_s04_c.mp4` — Suikastçıların Arasından Geçen Beyaz Nurdan Silüet
+### `ch02_s04_c.mp4` — Suikastçıların Arasından Sessiz Çıkış (*Çağrı* Usulü)
 ⚪ **Referans Görsel KULLANMA**
 ```text
-Photorealistic 35mm cinema wide night shot outside the surrounded mud-brick doorway in Mecca under cool moonlight. While the armed Meccan guards stand frozen and drowsy leaning against the walls, a serene, luminous pure-white radiant human silhouette made entirely of glowing white divine light (beyaz nurdan insan silüeti—pure glowing white light figure with zero facial features, zero skin, zero clothing details visible) walks calmly and silently out through the doorway and glides peacefully down the moonlit stone street completely unseen by the guards. Spiritual, dignified atmosphere, 24fps.
+Photorealistic 35mm cinema wide night shot outside the surrounded mud-brick doorway in Mecca under cool moonlight, in the classic respectful style of The Message (1976). The armed Meccan guards stand frozen and drowsy leaning against the outer walls as the wooden front door quietly swings slightly open by itself onto the empty moonlit stone street, a gentle breeze stirring the dust (strictly NO human silhouette, NO glowing figure, NO light beam). Tense, mysterious night atmosphere, 24fps.
 ```
 
 ---
 
-## Sahne 5 (`ch02_s05`) — Şafak Baskını ve Zülfikar'la Karşılaşma
+## Sahne 5 (`ch02_s05`) — Şafak Baskını ve Karşılaşma
 ### `ch02_s05_a.mp4` — Şafak Vakti Kapıyı Kırıp İçeri Dalan Müşrikler
 ⚪ **Referans Görsel KULLANMA**
 ```text
 Photorealistic 35mm cinema dramatic dawn shot inside the mud-brick room as the wooden front door bursts open and 5 armed Meccan warriors in dark cloaks rush inward with swords raised, dust swirling in golden early morning sunbeams pouring through the open doorway. Dynamic action movement, 24fps.
 ```
 
-### `ch02_s05_b.mp4` — Yataktan Doğrulup Zülfikar'ı Çeken Hz. Ali
-⚔️ **Referans Görsel KULLAN (Zülfikar'lı):** `public/references/hz_ali_live_action_ref.jpg`
+### `ch02_s05_b.mp4` — Yataktan Doğrulan 23 Yaşındaki Hz. Ali
+🟢 **Referans Görsel KULLAN (23 Yaş):** Hazırladığın **23 yaş referans görselini** yükle (`hz_ali_live_action_ref.jpg` KULLANMA).
 ```text
-Photorealistic 35mm cinema dramatic low-to-medium shot inside the sunlit dusty room at dawn. Rising swiftly and fearlessly from the floor bed (throwing off the green cloak) is the exact same noble dark-bearded hero from the reference image (emerald-green wrapped turban, dark brown tunic, white inner robe), firmly gripping the exact gleaming silver double-pronged Zulfikar sword engraved with black Arabic calligraphy and dark ornate crossguard, facing the doorway with unshakeable courage. Golden morning dust swirling in sunbeams, 24fps.
+Photorealistic 35mm cinema dramatic low-to-medium shot inside the sunlit dusty room at dawn. Rising swiftly and fearlessly from the floor bed (throwing off the green cloak) is the exact same 23-year-old noble bearded hero from the 23yo reference image (emerald-green wrapped turban, dark brown tunic, white inner robe), gripping a gleaming silver double-pronged sword firmly in his hand, facing the doorway with unshakeable courage. Golden morning dust swirling in sunbeams, 24fps.
 ```
 
 ### `ch02_s05_c.mp4` — Donakalan Suikastçılar ve Vakarlı Cevap
-⚔️ **Referans Görsel KULLAN (Zülfikar'lı):** `public/references/hz_ali_live_action_ref.jpg`
+🟢 **Referans Görsel KULLAN (23 Yaş):** Hazırladığın **23 yaş referans görselini** yükle (`hz_ali_live_action_ref.jpg` KULLANMA).
 ```text
-Photorealistic 35mm cinema over-the-shoulder medium shot from behind the stunned armed Meccan intruders who freeze in shock and lower their weapons slightly as they face the exact same noble hero from the reference image (emerald-green turban, brown-and-white robes, holding the gleaming double-pronged Zulfikar sword calmly at his side) standing upright and fearless in the golden morning light. Tense standoff, 24fps.
+Photorealistic 35mm cinema over-the-shoulder medium shot from behind the stunned armed Meccan intruders who freeze in shock and lower their weapons slightly as they face the exact same 23-year-old noble hero from the 23yo reference image (emerald-green turban, brown-and-white robes, holding his double-pronged sword calmly at his side) standing upright and fearless in the golden morning light. Tense standoff, 24fps.
 ```
 
 ---
