@@ -170,7 +170,7 @@ Photorealistic 35mm cinema medium shot inside the quiet mud-brick dining room at
 ### `ch03_s08_c.mp4` — "Hep Beraber Yiyelim"
 🟢 **Referans Görsel KULLAN (Hz. Ali + Hasan & Hüseyin):** **23 yaş Hz. Ali referansını** + `hz_hasan_huseyin_cocukluk_ref.jpg` yükle.
 ```text
-Photorealistic 35mm cinema medium shot around the humble floor cloth lit by warm oil lamps. The exact same noble young father from the Ali reference image (emerald-green turban, simple white tunic, unarmed, NO sword) sitting respectfully beside the exact same two little brothers from the children reference image (cream and brown tunics) at the modest meal, turning respectfully toward the off-camera head of the mat on the right (classic The Message 1976 style, strictly NO silhouettes or glowing effects) with warm family unity. Warm family unity, 24fps.
+Photorealistic 35mm cinema medium shot filmed from a low, seated eye-level first-person POV at the head of the floor dining cloth in a humble 7th-century mud-brick room at twilight, in the classic style of The Message (1976). ONLY THREE people appear in the entire frame—the foreground is completely empty and open (strictly NO fourth person, NO shoulder, NO back, NO turban, NO silhouette in the foreground). Seated across the humble woven cloth with the clay pot and flatbreads are the exact same noble young father from the Ali reference image (emerald-green turban, simple white tunic, unarmed, NO sword) and beside him the exact same two little brothers from the children reference image (cream and brown tunics). They look directly toward the camera at eye level with warm smiles, love, and deep respect as they begin the meal together. Warm flickering oil lamp light, 24fps.
 ```
 
 ---
