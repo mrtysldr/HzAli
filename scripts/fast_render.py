@@ -167,7 +167,7 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
     events = []
     for cue in subtitles:
         txt = cue["text"].replace("\n", "\\N")
-        events.append(f"Dialogue: 0,{fmt_ass_time(cue['start'])},{fmt_ass_time(cue['end'])},Default,,0,0,0,,{txt}")
+        events.append(f"Dialogue: 0,{fmt_ass_time(cue['start'])},{fmt_ass_time(cue['end'])},Default,,0,0,0,,{{\\fad(240,240)}}{txt}")
     out_ass.write_text(header + "\n".join(events) + "\n", encoding="utf-8")
 
 
@@ -270,14 +270,19 @@ def render_chapter(chapter: dict, manifest: dict):
         delay_ms = int(round(sc["leadPad"] * 1000))
         ass_escaped = str(ass_file).replace(":", "\\:")
 
+        fade_out_bg = max(0.5, dur - 0.5)
+        fade_out_ov = max(0.5, dur - 0.6)
         subprocess.run(
             [
                 "ffmpeg", "-y", "-v", "error",
                 "-i", str(raw_bg),
-                "-i", str(overlay_png),
+                "-loop", "1", "-t", f"{dur:.3f}", "-i", str(overlay_png),
                 "-i", str(audio_path),
                 "-filter_complex",
-                f"[0:v][1:v]overlay=0:0,ass='{ass_escaped}'[v];[2:a]adelay={delay_ms}|{delay_ms},apad=whole_dur={dur:.3f}[a]",
+                f"[0:v]fade=t=in:st=0:d=0.45,fade=t=out:st={fade_out_bg:.3f}:d=0.45[bg];"
+                f"[1:v]format=rgba,fade=t=in:st=0:d=0.75:alpha=1,fade=t=out:st={fade_out_ov:.3f}:d=0.6:alpha=1[ov];"
+                f"[bg][ov]overlay=0:0:shortest=1,ass='{ass_escaped}'[v];"
+                f"[2:a]adelay={delay_ms}|{delay_ms},apad=whole_dur={dur:.3f}[a]",
                 "-map", "[v]", "-map", "[a]",
                 "-t", f"{dur:.3f}",
                 "-c:v", "libx264", "-preset", "veryfast", "-crf", "19", "-pix_fmt", "yuv420p", "-r", "30",
