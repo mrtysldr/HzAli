@@ -96,7 +96,8 @@
     "videos/ch03_s10_a.mp4": true,
     "videos/ch03_s10_b.mp4": true,
     "videos/ch03_s10_c.mp4": true,
-    "videos/gemini_generated_video_a7f92e5e.mp4": true
+    "videos/gemini_generated_video_a7f92e5e.mp4": true,
+    "videos/ch01_s00.mp4": true
   },
   "chapters": [
     {
@@ -107,9 +108,79 @@
       "subtitle": "Kâbe'nin Gölgesinde Doğan Nur ve İlk İman — Ziya Şakir'in Kaleminden",
       "description": "Hz. Ali'nin Kâbe'de dünyaya gelişi, Ebu Talib'in hanesi, Hz. Muhammed'in (s.a.v.) terbiyesi ve ilk iman eden çocuk oluşu.",
       "nextEpisodeTitle": "2. Bölüm: Hicret Gecesi ve Eşsiz Fedakârlık",
-      "totalDurationSec": 328.005,
-      "totalFrames": 9841,
+      "totalDurationSec": 367.459,
+      "totalFrames": 11024,
       "scenes": [
+        {
+          "id": "ch01_s00",
+          "title": "Diziye Giriş: Ziya Şakir’in Kaleminden",
+          "subtitleYear": "8 Bölümlük Belgesel Serisi",
+          "quote": "“Bu sekiz bölümlük belgesel serisi, yapay zekâ yardımı ile hazırlanmıştır.”",
+          "quoteSource": "Ziya Şakir — Hazreti Ali",
+          "narration": "İslâm tarihinin en parlak yıldızlarından; ilmin kapısı, adaletin sarsılmaz kalesi ve Allah’ın Aslanı Hazreti Ali... Büyük tarihçi ve yazar Ziya Şakir’in kaleminden süzülen eşsiz eseri ‘Hazreti Ali: Hayatı, Öğütleri ve Cenkleri’nden ilhamla hazırlanan bu sekiz bölümlük belgesel serisi, yapay zekâ yardımı ile hazırlanmıştır. Mekke’nin çetin yıllarından Medine’nin nurlu günlerine, mübareze meydanlarından Kûfe’nin hüzünlü seherine uzanan bu destansı ömre tanıklık edeceksiniz. Şimdi gelin, bu nurlu yolculuğun ilk adımına birlikte gidelim.",
+          "videoFile": "videos/ch01_s00.mp4",
+          "videoFiles": [
+            "videos/ch01_s00.mp4"
+          ],
+          "audioFile": "audio/ch01_s00.mp3",
+          "leadPad": 1.5,
+          "tailPad": 1.2,
+          "audioDuration": 36.754,
+          "durationSec": 39.454,
+          "durationFrames": 1184,
+          "subtitles": [
+            {
+              "start": 1.5,
+              "end": 4.459,
+              "text": "İslâm tarihinin en parlak yıldızlarından;"
+            },
+            {
+              "start": 4.359,
+              "end": 8.474,
+              "text": "ilmin kapısı, adaletin sarsılmaz kalesi ve Allah’ın Aslanı"
+            },
+            {
+              "start": 8.374,
+              "end": 12.014,
+              "text": "Hazreti Ali... Büyük tarihçi ve yazar Ziya Şakir’in"
+            },
+            {
+              "start": 11.914,
+              "end": 15.077,
+              "text": "kaleminden süzülen eşsiz eseri ‘Hazreti Ali:"
+            },
+            {
+              "start": 14.977,
+              "end": 19.296,
+              "text": "Hayatı, Öğütleri ve Cenkleri’nden ilhamla hazırlanan bu sekiz"
+            },
+            {
+              "start": 19.196,
+              "end": 23.721,
+              "text": "bölümlük belgesel serisi, yapay zekâ yardımı ile hazırlanmıştır."
+            },
+            {
+              "start": 23.621,
+              "end": 28.145,
+              "text": "Mekke’nin çetin yıllarından Medine’nin nurlu günlerine, mübareze"
+            },
+            {
+              "start": 28.045,
+              "end": 32.569,
+              "text": "meydanlarından Kûfe’nin hüzünlü seherine uzanan bu destansı ömre"
+            },
+            {
+              "start": 32.469,
+              "end": 36.585,
+              "text": "tanıklık edeceksiniz. Şimdi gelin, bu nurlu yolculuğun ilk"
+            },
+            {
+              "start": 36.485,
+              "end": 38.254,
+              "text": "adımına birlikte gidelim."
+            }
+          ]
+        },
         {
           "id": "ch01_s01",
           "title": "Cahiliye Karanlığında Mekke",
