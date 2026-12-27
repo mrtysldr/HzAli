@@ -15,9 +15,9 @@ Photorealistic 35mm cinema wide shot on a sun-scorched desert plain at Badr in t
 ```
 
 ### `ch04_s01_b.mp4` — Kureyş Pehlivanlarıyla Mübareze
-🟢 **Referans Görsel KULLAN (Senin Orijinal Görselin):** Kendi orijinal görselini (`e9b9ffdf...jpg`) yükle.
+🟢 **Referans Görsel KULLAN:** `public/references/hz_ali_cenk_zirhli_ref.jpg` (veya `hz_ali_live_action_ref.jpg`)
 ```text
-Photorealistic 35mm live-action cinema medium-wide shot set on a sunlit desert plain. Keep the EXACT same man, exact face, fair-light skin, dark beard, emerald-green wrapped turban with draped green shawl, dark brown cloak over white inner robe, and ornate curved double-pointed blade resting calmly at his side from the reference image completely unchanged (do NOT add armor, do NOT change his clothes or face). Positioned on the left side of the frame, he rides or strides forward calmly and resolutely through swirling golden desert dust as his green shawl billows in the wind, looking steadily toward distant mounted riders across the sunny desert horizon ahead. Dramatic golden afternoon sunlight, epic historical drama, 24fps.
+Photorealistic 35mm live-action cinema medium shot in the dusty desert plain of Badr at golden afternoon, matching a serious historical documentary film. The exact same noble bearded hero from the reference image (emerald-green wrapped turban, dark steel chainmail, double-pointed Zulfikar sword) stands firmly alone in the foreground amidst swirling desert dust and embers, gripping Zulfikar decisively with intense, fearless eyes fixed straight ahead. Strictly NO parallel riders beside him; only blurred, out-of-focus silhouettes of ancient desert soldiers and raised dust clouds far in the distant background. Dramatic golden sunlight, 24fps.
 ```
 
 ### `ch04_s01_c.mp4` — Bedir Zaferinin Müjdesi
