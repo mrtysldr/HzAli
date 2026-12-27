@@ -15,9 +15,9 @@ Photorealistic 35mm cinema wide shot on a sun-scorched desert plain at Badr in t
 ```
 
 ### `ch04_s01_b.mp4` — Kureyş Pehlivanlarıyla Mübareze
-🟢 **Referans Görsel KULLAN:** `public/references/hz_ali_cenk_zirhli_ref.jpg`
+⚪ **Referans Görsel KULLANMA** *(Not: Gemini, gerçek insan fotoğrafı yüklendiğinde kılıç düellosunu engellediği için bu ara aksiyon klibi referanssız çekilir; `a` ve `c` kliplerinde zaten Hz. Ali yüzüyle görünür).*
 ```text
-Photorealistic 35mm cinema dynamic sweeping action shot on a dramatic historical film set in the sunlit desert plain of Badr. The exact same noble bearded hero from the reference image (emerald-green wrapped turban, dark steel chainmail, double-pointed Zulfikar sword) charges forward powerfully in a choreographed historical movie duel, swinging Zulfikar swiftly against an armored opponent's heavy round shield and steel blade as bright metallic sparks fly into the air. Swirling clouds of golden desert dust, galloping horses passing in the blurred background, fast dramatic low-angle tracking camera, theatrical epic cinema stunt choreography (strictly NO blood, NO injury). 24fps.
+Photorealistic 35mm cinema dynamic sweeping action shot from a 7th-century historical epic film set in the sunlit desert plain. A noble bearded Arabian knight wearing an emerald-green wrapped turban, dark steel chainmail, and wielding a curved double-pointed silver sword engages in a dramatic choreographed stage duel with an armored rival knight carrying a heavy round shield. Bright metallic sparks fly as steel sword meets shield amidst swirling golden desert dust and galloping horses in the blurred background, fast low-angle tracking camera, theatrical film stunt choreography, no blood. 24fps.
 ```
 
 ### `ch04_s01_c.mp4` — Bedir Zaferinin Müjdesi
