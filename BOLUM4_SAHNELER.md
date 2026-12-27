@@ -15,9 +15,9 @@ Photorealistic 35mm cinema wide shot on a sun-scorched desert plain at Badr in t
 ```
 
 ### `ch04_s01_b.mp4` — Kureyş Pehlivanlarıyla Mübareze
-🟢 **Referans Görsel KULLAN:** `public/references/hz_ali_cenk_zirhli_ref.jpg` (veya `hz_ali_live_action_ref.jpg`)
+🟢 **Referans Görsel KULLAN:** `public/references/hz_ali_cenk_zirhli_ref.jpg`
 ```text
-Photorealistic 35mm live-action cinema medium shot in the dusty desert plain of Badr at golden afternoon, matching a serious historical documentary film. The exact same noble bearded hero from the reference image (emerald-green wrapped turban, dark steel chainmail, double-pointed Zulfikar sword) stands firmly alone in the foreground amidst swirling desert dust and embers, gripping Zulfikar decisively with intense, fearless eyes fixed straight ahead. Strictly NO parallel riders beside him; only blurred, out-of-focus silhouettes of ancient desert soldiers and raised dust clouds far in the distant background. Dramatic golden sunlight, 24fps.
+Photorealistic 35mm cinema dynamic sweeping action shot on a dramatic historical film set in the sunlit desert plain of Badr. The exact same noble bearded hero from the reference image (emerald-green wrapped turban, dark steel chainmail, double-pointed Zulfikar sword) charges forward powerfully in a choreographed historical movie duel, swinging Zulfikar swiftly against an armored opponent's heavy round shield and steel blade as bright metallic sparks fly into the air. Swirling clouds of golden desert dust, galloping horses passing in the blurred background, fast dramatic low-angle tracking camera, theatrical epic cinema stunt choreography (strictly NO blood, NO injury). 24fps.
 ```
 
 ### `ch04_s01_c.mp4` — Bedir Zaferinin Müjdesi
