@@ -15,9 +15,9 @@ Photorealistic 35mm cinema wide shot on a sun-scorched desert plain at Badr in t
 ```
 
 ### `ch04_s01_b.mp4` — Kureyş Pehlivanlarıyla Mübareze
-🟢 **Referans Görsel KULLAN (Zırhlı & Yüzü Koruyan):** `public/references/hz_ali_cenk_zirhli_ref.jpg`
+🟢 **Referans Görsel KULLAN (Senin Orijinal Görselin):** Kendi orijinal görselini (`e9b9ffdf...jpg`) yükle.
 ```text
-Photorealistic 35mm cinema medium-wide shot from a historical epic film set on a sunlit desert plain. Keep the EXACT same face, beard, emerald-green wrapped turban, dark steel chainmail armor, and double-pointed Zulfikar sword from the reference image completely unchanged. Positioned on the left side of the frame facing right, the hero steps forward with calm courage and raises his Zulfikar sword in a poised defensive stance. Across from him on the far right side of the frame, an armored rival knight approaches from the opposite direction in front of him (strictly facing each other from opposite sides—NO one behind the hero). Swirling golden desert dust and dramatic afternoon sunbeams, theatrical historical film choreography, 24fps.
+Photorealistic 35mm live-action cinema medium-wide shot set on a sunlit desert plain. Keep the EXACT same man, exact face, fair-light skin, dark beard, emerald-green wrapped turban with draped green shawl, dark brown cloak over white inner robe, and exact curved double-pointed Zulfikar sword from the reference image completely unchanged (do NOT add armor, do NOT change his clothes or face). Positioned on the left side of the frame facing right, he steps forward with calm courage and raises his Zulfikar sword in a poised defensive stance. Across from him on the far right side of the frame, an armored rival knight approaches from the opposite direction in front of him (strictly facing each other from opposite sides—NO one behind the hero). Swirling golden desert dust and dramatic afternoon sunbeams, theatrical historical film choreography, 24fps.
 ```
 
 ### `ch04_s01_c.mp4` — Bedir Zaferinin Müjdesi
