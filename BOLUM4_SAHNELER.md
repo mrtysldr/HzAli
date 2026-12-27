@@ -17,7 +17,7 @@ Photorealistic 35mm cinema wide shot on a sun-scorched desert plain at Badr in t
 ### `ch04_s01_b.mp4` — Kureyş Pehlivanlarıyla Mübareze
 🟢 **Referans Görsel KULLAN:** `hz_ali_live_action_ref.jpg`
 ```text
-Photorealistic 35mm cinema medium action shot in the dusty Badr battlefield. The exact same bearded Arab warrior from the reference image (emerald-green turban, steel armor) clashing fiercely in single combat with heavily armored Quraysh champions, swift powerful swordsmanship and flying sparks, realistic desert dust and sweat, 24fps.
+Photorealistic 35mm cinema medium shot from a historical epic film set on a sunlit desert plain. The exact same noble bearded hero from the reference image (emerald-green turban, steel chainmail) stepping forward with calm courage and raising his gleaming silver steel sword in a poised defensive stance as an armored rival knight approaches across the dusty sand, swirling golden desert dust and dramatic afternoon sunbeams, theatrical historical film choreography, 24fps.
 ```
 
 ### `ch04_s01_c.mp4` — Bedir Zaferinin Müjdesi
