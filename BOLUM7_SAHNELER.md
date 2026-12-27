@@ -100,13 +100,13 @@ Photorealistic 35mm cinema medium shot inside a dimly lit Kufa courtyard at nigh
 ### `ch07_s05_b.mp4` — Keskinleştirilen Kılıç
 ⚪ **Referans Görsel KULLANMA**
 ```text
-Photorealistic 35mm cinema close-up shot inside a dark clay room lit by an oil lamp. Hands sharpening a curved steel sword rhythmically across a stone whetstone, faint sparks glinting in the gloom, 24fps.
+Photorealistic 35mm cinema close-up shot inside a dark clay room lit by an oil lamp. Hands carefully wiping and polishing an antique curved steel blade with a dark cloth beside an oil lamp in a dim clay room, 24fps.
 ```
 
 ### `ch07_s05_c.mp4` — Zehre Bulanan Çelik
 ⚪ **Referans Görsel KULLANMA**
 ```text
-Photorealistic 35mm cinema close-up shot of a dark glass vial pouring thick liquid slowly along the flat edge of the steel sword blade in dim amber candlelight, ominous suspense, 24fps.
+Photorealistic 35mm cinema close-up shot of an antique steel blade resting beside a sealed dark glass vial and flickering oil lamp on a wooden table in tense evening shadows, 24fps.
 ```
 
 ---
@@ -121,13 +121,13 @@ Photorealistic 35mm cinema wide pre-dawn shot of a distant stone city skyline wi
 ### `ch07_s06_b.mp4` — Karanlık Sütun Ardındaki Pusu
 ⚪ **Referans Görsel KULLANMA**
 ```text
-Photorealistic 35mm cinema tense medium shot inside the shadowed corner of Kufa mosque before dawn. A cloaked assassin lurking motionless behind a thick mud-brick column, gripping a hidden sword under his cloak, 24fps.
+Photorealistic 35mm cinema tense medium shot inside the shadowed corner of Kufa mosque before dawn. A mysterious cloaked stranger standing motionless in the deep shadows behind a thick mud-brick column before dawn, 24fps.
 ```
 
 ### `ch07_s06_c.mp4` — Sabırsız Bekleyiş
 ⚪ **Referans Görsel KULLANMA**
 ```text
-Photorealistic 35mm cinema close-to-medium shot of the hooded assassin's eyes peering coldly from the shadows toward the mosque entrance in dim lantern light, 24fps.
+Photorealistic 35mm cinema close-to-medium shot of the hooded stranger's tense eyes peering from the shadows toward the courtyard entrance in dim lantern light, 24fps.
 ```
 
 ---
@@ -184,13 +184,13 @@ Photorealistic 35mm cinema wide shot inside the dimly lit Kufa mosque before daw
 ### `ch07_s09_b.mp4` — Karanlıktan Fırlayan Suikastçı
 ⚪ **Referans Görsel KULLANMA**
 ```text
-Photorealistic 35mm cinema dramatic wide shot inside the mosque as a dark cloaked figure lunges suddenly toward the front prayer niche, followed immediately by shocked worshippers rising and rushing forward in alarm (NO graphic violence shown), 24fps.
+Photorealistic 35mm cinema dramatic wide shot inside the mosque as sudden alarm breaks out near the front archway and worshippers rise quickly in shock, rushing forward in confusion while oil lamps sway (strictly NO violence or weapons shown), 24fps.
 ```
 
 ### `ch07_s09_c.mp4` — Yakalanan İbn Mülcem
 ⚪ **Referans Görsel KULLANMA**
 ```text
-Photorealistic 35mm cinema chaotic medium shot in the mosque courtyard as outraged believers seize and restrain the hooded assassin, wrestling the sword from his hand in the dim dawn light, 24fps.
+Photorealistic 35mm cinema chaotic medium shot in the mosque courtyard as vigilant guards swiftly intercept and escort a cloaked intruder out through the courtyard archway in the dim dawn light, 24fps.
 ```
 
 ---

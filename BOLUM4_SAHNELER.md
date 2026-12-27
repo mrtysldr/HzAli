@@ -2,16 +2,16 @@
 
 > **Kesin Kurallar:**
 > 1. **Peygamber Efendimiz (s.a.v.):** *Çağrı (The Message)* filmi usulüyle ASLA ekranda görünmez (sıfır silüet, sıfır yapay ışık topu); kamera sağ/sol çapraz göz hizasından sahnedeki kişilere bakar ve onlar da kadraj dışındaki yöne sevgi ve hürmetle selam verip konuşur/dinlerler.
-> 2. **Hz. Ali Tutarlılığı (30'lu Yaşlar & Zülfikar):** Cenk sahnelerinde (🟢) **`hz_ali_live_action_ref.jpg`** (Zülfikarlı 30–40 yaş referans görseli) yüklenir; sivil/sulh sahnelerinde kılıç kınındadır.
+> 2. **Hz. Ali Tutarlılığı (Zırhlı & Sivil):** Cenk sahnelerinde (🟢) **`hz_ali_cenk_zirhli_ref.jpg`**, sivil/sulh sahnelerinde ise aynı yüzün zırhsız hâli **`hz_ali_live_action_ref.jpg`** yüklenir.
 > 3. **Dönem Gerçekçiliği:** 7. yüzyıl Bedir, Uhud, Hendek, Hayber, Hudeybiye, Mekke ve Yemen atmosferi; modern unsur kesinlikle yok. Her klip için **+ Yeni Sohbet** açın.
 
 ---
 
 ## Sahne 1 (`ch04_s01`) — Bedir Meydanında İlk Sancak
 ### `ch04_s01_a.mp4` — Bedir'e Yürüyen Ordu ve Sancak
-🟢 **Referans Görsel KULLAN:** `hz_ali_live_action_ref.jpg`
+🟢 **Referans Görsel KULLAN:** `public/references/hz_ali_cenk_zirhli_ref.jpg`
 ```text
-Photorealistic 35mm cinema wide shot on a sun-scorched desert plain at Badr in the 7th century. The exact same noble bearded warrior from the reference image (emerald-green wrapped turban, chainmail over dark tunic) holding a tall fluttering Islamic war banner firmly in his hand as Muslim foot soldiers march behind him through golden desert dust. Authentic historical realism, 24fps.
+Photorealistic 35mm cinema wide shot on a sun-scorched desert plain at Badr in the 7th century. The exact same noble bearded warrior from the reference image (emerald-green wrapped turban, chainmail over dark tunic) holding a tall fluttering green-and-gold historical banner firmly in his hand as disciplined desert foot soldiers march behind him through golden desert dust. Authentic historical realism, 24fps.
 ```
 
 ### `ch04_s01_b.mp4` — Kureyş Pehlivanlarıyla Mübareze
@@ -21,7 +21,7 @@ Photorealistic 35mm live-action cinema medium shot in the dusty desert plain of 
 ```
 
 ### `ch04_s01_c.mp4` — Bedir Zaferinin Müjdesi
-🟢 **Referans Görsel KULLAN:** `hz_ali_live_action_ref.jpg`
+🟢 **Referans Görsel KULLAN:** `public/references/hz_ali_cenk_zirhli_ref.jpg`
 ```text
 Photorealistic 35mm cinema medium-wide shot on the Badr sands at late afternoon. The exact same noble warrior from the reference image standing victoriously amid settled dust, breathing steadily with calm resolve as the battle banner waves proudly against the golden sky, 24fps.
 ```
@@ -36,13 +36,13 @@ Photorealistic 35mm cinema close-to-medium shot inside a sunlit 7th-century dese
 ```
 
 ### `ch04_s02_b.mp4` — Hediye Kılıcı Teslim Alış
-🟢 **Referans Görsel KULLAN:** `hz_ali_live_action_ref.jpg`
+🟢 **Referans Görsel KULLAN:** `public/references/hz_ali_cenk_zirhli_ref.jpg`
 ```text
 Photorealistic 35mm cinema medium shot inside the desert tent. The exact same noble warrior from the reference image (emerald-green turban, simple tunic) kneeling respectfully with bowed head as he receives the double-pointed steel sword and round shield looking respectfully toward the off-camera space on the right (classic The Message 1976 style, strictly NO silhouettes or glowing effects) as he receives the double-pointed steel sword and round shield. Deep gratitude, 24fps.
 ```
 
 ### `ch04_s02_c.mp4` — Zülfikar ve İtaat
-🟢 **Referans Görsel KULLAN:** `hz_ali_live_action_ref.jpg`
+🟢 **Referans Görsel KULLAN:** `public/references/hz_ali_cenk_zirhli_ref.jpg`
 ```text
 Photorealistic 35mm cinema medium shot outside the desert encampment at sunset. The exact same noble warrior from the reference image standing beside a calm saddled camel, holding his newly gifted sword respectfully at his side with quiet dignity, golden sunlight gleaming on the steel blade, 24fps.
 ```
@@ -53,19 +53,19 @@ Photorealistic 35mm cinema medium shot outside the desert encampment at sunset. 
 ### `ch04_s03_a.mp4` — Gururlu Bayraktar Ebu Sa'd'ın Meydan Okuması
 ⚪ **Referans Görsel KULLANMA**
 ```text
-Photorealistic 35mm cinema wide shot on the rocky, dusty plain of Uhud. A tall arrogant Quraysh champion in heavy bronze-and-iron armor holding an enemy battle standard, shouting a proud challenge toward the Muslim lines under harsh afternoon sun, realistic dust and tension, 24fps.
+Photorealistic 35mm cinema wide shot on the rocky, dusty plain of Uhud. A tall proud rival knight in heavy bronze-and-iron armor holding a dark banner, gesturing boldly across a dusty historical film set under harsh afternoon sun, realistic dust and tension, 24fps.
 ```
 
 ### `ch04_s03_b.mp4` — Tek Darbeyle Yere Serilen Bayraktar
-🟢 **Referans Görsel KULLAN:** `hz_ali_live_action_ref.jpg`
+🟢 **Referans Görsel KULLAN:** `public/references/hz_ali_cenk_zirhli_ref.jpg`
 ```text
-Photorealistic 35mm cinema dynamic medium action shot at Uhud. The exact same noble warrior from the reference image (emerald-green turban, chainmail) wielding his double-pointed Zulfikar sword, parrying a heavy blow and knocking the Quraysh champion flat onto the rocky ground in a cloud of dust, 24fps.
+Photorealistic 35mm cinema dynamic medium action shot at Uhud. The exact same noble warrior from the reference image (emerald-green turban, chainmail) holding his double-pointed Zulfikar sword in a choreographed historical film scene, deflecting a wide swing and causing the rival knight to stumble back onto the sandy ground in a cloud of dust (no blood, theatrical choreography), 24fps.
 ```
 
 ### `ch04_s03_c.mp4` — Hayâdan Gözlerini Kapatan Aslan
-🟢 **Referans Görsel KULLAN:** `hz_ali_live_action_ref.jpg`
+🟢 **Referans Görsel KULLAN:** `public/references/hz_ali_cenk_zirhli_ref.jpg`
 ```text
-Photorealistic 35mm cinema medium shot at Uhud. The exact same bearded warrior from the reference image standing over the fallen enemy with Zulfikar raised, suddenly halting mid-strike, turning his face away and covering his eyes respectfully with his left hand out of noble modesty before stepping back without striking, 24fps.
+Photorealistic 35mm cinema medium shot at Uhud. The exact same bearded warrior from the reference image lowering his Zulfikar sword peacefully with noble mercy, turning his face away and shielding his eyes respectfully with his left hand out of modesty before stepping back calmly without harm, 24fps.
 ```
 
 ---
@@ -78,49 +78,49 @@ Photorealistic 35mm cinema wide shot beside a deep, wide earthen defensive trenc
 ```
 
 ### `ch04_s04_b.mp4` — Kılıçların Çarpışması ve Keskin Darbe
-🟢 **Referans Görsel KULLAN:** `hz_ali_live_action_ref.jpg`
+🟢 **Referans Görsel KULLAN:** `public/references/hz_ali_cenk_zirhli_ref.jpg`
 ```text
-Photorealistic 35mm cinema intense medium action shot on the dusty ground inside the Medina perimeter. The exact same bearded warrior from the reference image (emerald-green turban, chainmail) wielding the double-pointed Zulfikar sword in a fierce duel against the giant armored challenger, delivering a decisive final strike that drops the challenger into the dust, 24fps.
+Photorealistic 35mm cinema intense medium action shot on the dusty ground inside the Medina perimeter. The exact same bearded warrior from the reference image (emerald-green turban, chainmail) moving with swift, poised historical swordsmanship in swirling desert dust as the towering armored challenger loses his footing and falls back onto the sand (theatrical epic film choreography, no graphic violence), 24fps.
 ```
 
 ### `ch04_s04_c.mp4` — Dehşete Kapılıp Kaçan Düşmanlar
 ⚪ **Referans Görsel KULLANMA**
 ```text
-Photorealistic 35mm cinema wide shot from across the trench. Mounted Quraysh warriors staring in stunned terror at the fallen champion, pulling their horses' reins sharply and galloping away in panic through clouds of desert dust, 24fps.
+Photorealistic 35mm cinema wide shot from across the trench. Mounted rival desert riders staring in stunned surprise across the dusty plain, pulling their horses' reins sharply and galloping away in panic through clouds of desert dust, 24fps.
 ```
 
 ---
 
 ## Sahne 5 (`ch04_s05`) — Hayber’de Merhab’ın Sonu
 ### `ch04_s05_a.mp4` — Hayber Kaleleri Önünde Göz Ağrısı
-🟢 **Referans Görsel KULLAN:** `hz_ali_live_action_ref.jpg`
+🟢 **Referans Görsel KULLAN:** `public/references/hz_ali_cenk_zirhli_ref.jpg`
 ```text
 Photorealistic 35mm cinema close-to-medium shot in a sunlit desert camp before towering stone fortresses. The exact same noble bearded warrior from the reference image (emerald-green turban, chainmail) sitting calmly, wiping his pained eyes gently before rising resolutely with Zulfikar in hand looking respectfully toward the off-camera space on the right with renewed strength and devotion (classic The Message 1976 style, strictly NO silhouettes or glowing effects), 24fps.
 ```
 
 ### `ch04_s05_b.mp4` — Serdar Merhab ile Büyük Çarpışma
-🟢 **Referans Görsel KULLAN:** `hz_ali_live_action_ref.jpg`
+🟢 **Referans Görsel KULLAN:** `public/references/hz_ali_cenk_zirhli_ref.jpg`
 ```text
-Photorealistic 35mm cinema epic medium action shot before the massive stone walls of Khaybar fortress. The exact same noble warrior from the reference image wielding the double-pointed Zulfikar sword, clashing fiercely against the heavily armored giant fortress commander Merhab, sparks flying in dramatic sunlight, 24fps.
+Photorealistic 35mm cinema epic medium action shot before the massive stone walls of Khaybar fortress. The exact same noble warrior from the reference image standing steadfastly with his double-pointed Zulfikar sword before the towering stone fortress walls as the heavily armored giant fortress commander steps back in awe amidst dramatic sunbeams and swirling dust, 24fps.
 ```
 
 ### `ch04_s05_c.mp4` — Hayber’in Fethi
-🟢 **Referans Görsel KULLAN:** `hz_ali_live_action_ref.jpg`
+🟢 **Referans Görsel KULLAN:** `public/references/hz_ali_cenk_zirhli_ref.jpg`
 ```text
-Photorealistic 35mm cinema wide shot before the fallen gate of Khaybar. The exact same noble warrior from the reference image standing steadfast with Zulfikar lowered as Muslim soldiers advance behind him toward the fortress entrance, 24fps.
+Photorealistic 35mm cinema wide shot before the fallen gate of Khaybar. The exact same noble warrior from the reference image standing steadfast with Zulfikar lowered as disciplined desert soldiers advance calmly behind him toward the open fortress gate, 24fps.
 ```
 
 ---
 
 ## Sahne 6 (`ch04_s06`) — Kalkan Olan Kale Kapısı
 ### `ch04_s06_a.mp4` — Kale Kapısını Yerinden Söküş
-🟢 **Referans Görsel KULLAN:** `hz_ali_live_action_ref.jpg`
+🟢 **Referans Görsel KULLAN:** `public/references/hz_ali_cenk_zirhli_ref.jpg`
 ```text
 Photorealistic 35mm cinema dramatic medium shot at the narrow stone archway of Khaybar fortress. The exact same powerfully built bearded warrior from the reference image (emerald-green turban, chainmail) gripping the heavy iron-bound wooden fortress door with both hands, straining muscles and tearing it loose from its stone hinges amidst dust, 24fps.
 ```
 
 ### `ch04_s06_b.mp4` — Kalkan Gibi Kullanılan Ağır Kapı
-🟢 **Referans Görsel KULLAN:** `hz_ali_live_action_ref.jpg`
+🟢 **Referans Görsel KULLAN:** `public/references/hz_ali_cenk_zirhli_ref.jpg`
 ```text
 Photorealistic 35mm cinema epic action shot in the fortress breach. The exact same bearded warrior from the reference image holding the massive iron-studded wooden gate on his left forearm like a shield while advancing steadily with Zulfikar in his right hand, arrows shattering against the heavy wood, 24fps.
 ```
@@ -135,19 +135,19 @@ Photorealistic 35mm cinema medium-wide shot inside the stone fortress courtyard.
 
 ## Sahne 7 (`ch04_s07`) — Kılıcını Kınına Koyan Tevazu
 ### `ch04_s07_a.mp4` — Kılıcını Kınına Koyan Kahraman
-🟢 **Referans Görsel KULLAN:** `hz_ali_live_action_ref.jpg`
+🟢 **Referans Görsel KULLAN:** `public/references/hz_ali_cenk_zirhli_ref.jpg`
 ```text
 Photorealistic 35mm cinema medium shot at golden hour on a quiet rocky ridge overlooking a distant military camp. The exact same bearded warrior from the reference image calmly wiping his Zulfikar blade clean with a cloth and sliding it smoothly into its leather scabbard, completely free of pride, 24fps.
 ```
 
 ### `ch04_s07_b.mp4` — Takdir Beklemeden Köşeye Çekiliş
-🟢 **Referans Görsel KULLAN:** `hz_ali_live_action_ref.jpg`
+🟢 **Referans Görsel KULLAN:** `public/references/hz_ali_cenk_zirhli_ref.jpg`
 ```text
 Photorealistic 35mm cinema wide shot in a quiet shaded spot away from the cheering soldiers in the background. The exact same noble warrior from the reference image sitting humbly alone beside a palm tree, resting his back against the trunk in serene silence, 24fps.
 ```
 
 ### `ch04_s07_c.mp4` — Akşam Sessizliğinde Dua
-🟢 **Referans Görsel KULLAN:** `hz_ali_live_action_ref.jpg`
+🟢 **Referans Görsel KULLAN:** `public/references/hz_ali_cenk_zirhli_ref.jpg`
 ```text
 Photorealistic 35mm cinema close-to-medium shot at dusk. The exact same noble warrior from the reference image raising his hands quietly in humble silent prayer under the darkening twilight sky, calm serene expression, 24fps.
 ```
@@ -177,21 +177,21 @@ Photorealistic 35mm cinema close-up artistic shot of a parchment scroll written 
 
 ## Sahne 9 (`ch04_s09`) — Mekke’nin Fethi ve Kâbe’nin Temizlenmesi
 ### `ch04_s09_a.mp4` — Kansız Fetih Sancağı
-🟢 **Referans Görsel KULLAN:** `hz_ali_live_action_ref.jpg`
+🟢 **Referans Görsel KULLAN:** `public/references/hz_ali_cenk_zirhli_ref.jpg`
 ```text
-Photorealistic 35mm cinema wide shot at the stone entrance of Mecca in 630 AD. The exact same noble bearded warrior from the reference image carrying the Muslim banner peacefully at the head of disciplined columns of companions entering the city with lowered weapons, zero bloodshed, 24fps.
+Photorealistic 35mm cinema wide shot at the stone entrance of Mecca in 630 AD. The exact same noble bearded warrior from the reference image carrying a tall historical banner peacefully at the head of disciplined columns of robed citizens entering the ancient stone city gates in calm peace, 24fps.
 ```
 
 ### `ch04_s09_b.mp4` — Kâbe’nin Üzerinde Parçalanan Putlar
 🟢 **Referans Görsel KULLAN:** `hz_ali_live_action_ref.jpg`
 ```text
-Photorealistic 35mm cinema low-angle wide shot looking up at the stone wall of the ancient Kaaba. The exact same noble man from the reference image standing atop the roof edge holding a small iron axe, pushing down a large carved stone idol which crashes onto the stone courtyard below in a burst of dust, 24fps.
+Photorealistic 35mm cinema low-angle wide shot looking up at an ancient Meccan stone sanctuary wall. The exact same noble man from the reference image standing atop the roof edge, pushing down an old carved pagan stone statue which topples onto the empty dusty courtyard below in a burst of dust, 24fps.
 ```
 
 ### `ch04_s09_c.mp4` — Arınan Beytullah
 ⚪ **Referans Görsel KULLANMA**
 ```text
-Photorealistic 35mm cinema wide shot of the ancient Kaaba courtyard bathed in brilliant morning sunbeams. Shattered stone idol fragments lying on the ground as hundreds of peaceful believers in white robes stand in silent reverence and gratitude, 24fps.
+Photorealistic 35mm cinema wide shot of the ancient stone courtyard bathed in brilliant morning sunbeams. Fallen stone fragments lying on the ground as hundreds of peaceful robed citizens in white robes stand in silent reverence and gratitude, 24fps.
 ```
 
 ---
