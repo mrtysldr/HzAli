@@ -15,9 +15,9 @@ Photorealistic 35mm cinema wide shot on a sun-scorched desert plain at Badr in t
 ```
 
 ### `ch04_s01_b.mp4` — Kureyş Pehlivanlarıyla Mübareze
-⚪ **Referans Görsel KULLANMA** *(Not: Gemini, gerçek insan fotoğrafı yüklendiğinde kılıç düellosunu engellediği için bu ara aksiyon klibi referanssız çekilir; `a` ve `c` kliplerinde zaten Hz. Ali yüzüyle görünür).*
+⚪ **Referans Görsel KULLANMA** *(Not: Gemini her yeni sohbette videoyu sıfırdan üretir).*
 ```text
-Photorealistic 35mm cinema dynamic action shot from a 7th-century historical epic film set in the sunlit desert plain. On the left, a noble bearded hero wearing an emerald-green wrapped turban and dark steel chainmail stands firmly and calmly in place without running, holding a long, graceful curved silver Arabian shamshir sword whose very tip has a narrow, delicate V-shaped twin-pointed notch (authentic Zulfikar sword—NOT a wide fork or trident; ONLY he holds this sword). From the right, a dark-armored rival knight wearing an iron helmet rushes forward toward him, swinging a plain, straight, single-bladed iron broadsword (strictly single-pointed straight blade, NOT twin-tipped) and a heavy round shield. The hero calmly blocks the incoming strike with his twin-tipped silver sword as bright sparks fly amidst swirling golden desert dust. Theatrical film stunt choreography, no blood. 24fps.
+Photorealistic 35mm cinema dynamic sweeping action shot from a 7th-century historical epic film set in the sunlit desert plain. A noble bearded hero wearing an emerald-green wrapped turban and dark steel chainmail moves swiftly and powerfully with agile footwork, wielding a long, graceful curved silver Arabian shamshir sword whose very tip has a narrow, delicate V-shaped twin-pointed notch (authentic Zulfikar sword—NOT a wide fork or trident; ONLY he holds this sword). Face-to-face across from him, an armored rival knight in an iron helmet charges straight in swinging a plain, straight, single-bladed iron broadsword (strictly single-pointed straight blade, NOT twin-tipped) and heavy round shield. Both warriors move dynamically in an intense choreographed sword clash as bright metallic sparks fly into the swirling golden desert dust, fast tracking camera, theatrical film stunt choreography, no blood. 24fps.
 ```
 
 ### `ch04_s01_c.mp4` — Bedir Zaferinin Müjdesi
