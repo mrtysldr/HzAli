@@ -17,7 +17,7 @@ Photorealistic 35mm cinema wide shot on a sun-scorched desert plain at Badr in t
 ### `ch04_s01_b.mp4` — Kureyş Pehlivanlarıyla Mübareze
 ⚪ **Referans Görsel KULLANMA** *(Not: Gemini, gerçek insan fotoğrafı yüklendiğinde kılıç düellosunu engellediği için bu ara aksiyon klibi referanssız çekilir; `a` ve `c` kliplerinde zaten Hz. Ali yüzüyle görünür).*
 ```text
-Photorealistic 35mm cinema dynamic action shot from a 7th-century historical epic film set in the sunlit desert plain. On the left, a noble bearded hero wearing an emerald-green wrapped turban and dark steel chainmail stands firmly and calmly in place without running, holding a distinctive curved silver scimitar whose blade splits into two sharp forked prongs at the tip (ONLY he holds the twin-tipped Zulfikar sword). From the right, a dark-armored rival knight wearing an iron helmet rushes forward toward him, swinging a plain, straight, single-bladed iron broadsword (strictly single-pointed straight blade, NOT twin-tipped) and a heavy round shield. The hero calmly blocks the incoming strike with his twin-tipped silver sword as bright sparks fly amidst swirling golden desert dust. Theatrical film stunt choreography, no blood. 24fps.
+Photorealistic 35mm cinema dynamic action shot from a 7th-century historical epic film set in the sunlit desert plain. On the left, a noble bearded hero wearing an emerald-green wrapped turban and dark steel chainmail stands firmly and calmly in place without running, holding a long, graceful curved silver Arabian shamshir sword whose very tip has a narrow, delicate V-shaped twin-pointed notch (authentic Zulfikar sword—NOT a wide fork or trident; ONLY he holds this sword). From the right, a dark-armored rival knight wearing an iron helmet rushes forward toward him, swinging a plain, straight, single-bladed iron broadsword (strictly single-pointed straight blade, NOT twin-tipped) and a heavy round shield. The hero calmly blocks the incoming strike with his twin-tipped silver sword as bright sparks fly amidst swirling golden desert dust. Theatrical film stunt choreography, no blood. 24fps.
 ```
 
 ### `ch04_s01_c.mp4` — Bedir Zaferinin Müjdesi
@@ -59,7 +59,7 @@ Photorealistic 35mm cinema wide shot on the rocky, dusty plain of Uhud. A tall p
 ### `ch04_s03_b.mp4` — Tek Darbeyle Yere Serilen Bayraktar
 ⚪ **Referans Görsel KULLANMA** *(Aksiyon düellosu olduğu için referanssız; `s03_c` klibinde Hz. Ali yüzüyle görünür).*
 ```text
-Photorealistic 35mm cinema dynamic action shot from a historical film set at Uhud. A noble bearded Arabian knight in emerald-green wrapped turban and dark steel chainmail wielding a distinctive curved silver scimitar whose blade visibly splits into two sharp forked prongs at the tip (twin-tipped bifurcated Zulfikar sword), deflecting a wide swing with bright sparks and causing the armored rival knight to stumble back onto the sandy ground in a cloud of dust (theatrical film stunt choreography, no blood). 24fps.
+Photorealistic 35mm cinema dynamic action shot from a historical film set at Uhud. A noble bearded Arabian knight in emerald-green wrapped turban and dark steel chainmail wielding a long, graceful curved silver Arabian shamshir sword whose very tip has a narrow, delicate V-shaped twin-pointed notch (authentic Zulfikar sword—NOT a wide fork or trident), deflecting a wide swing with bright sparks and causing the armored rival knight to stumble back onto the sandy ground in a cloud of dust (theatrical film stunt choreography, no blood). 24fps.
 ```
 
 ### `ch04_s03_c.mp4` — Hayâdan Gözlerini Kapatan Aslan
@@ -80,7 +80,7 @@ Photorealistic 35mm cinema wide shot beside a deep, wide earthen defensive trenc
 ### `ch04_s04_b.mp4` — Kılıçların Çarpışması ve Keskin Darbe
 ⚪ **Referans Görsel KULLANMA** *(Aksiyon düellosu olduğu için referanssız).*
 ```text
-Photorealistic 35mm cinema intense dynamic action shot on a dusty historical film set beside the earthen trench. A noble bearded Arabian knight in emerald-green wrapped turban and dark steel chainmail wielding a distinctive curved silver scimitar whose blade visibly splits into two sharp forked prongs at the tip (twin-tipped bifurcated Zulfikar sword), moving with swift, poised stage swordsmanship in swirling desert dust and bright sparks as the towering armored challenger loses his footing and falls back onto the sand (theatrical epic film choreography, no blood). 24fps.
+Photorealistic 35mm cinema intense dynamic action shot on a dusty historical film set beside the earthen trench. A noble bearded Arabian knight in emerald-green wrapped turban and dark steel chainmail wielding a long, graceful curved silver Arabian shamshir sword whose very tip has a narrow, delicate V-shaped twin-pointed notch (authentic Zulfikar sword—NOT a wide fork or trident), moving with swift, poised stage swordsmanship in swirling desert dust and bright sparks as the towering armored challenger loses his footing and falls back onto the sand (theatrical epic film choreography, no blood). 24fps.
 ```
 
 ### `ch04_s04_c.mp4` — Dehşete Kapılıp Kaçan Düşmanlar
@@ -101,7 +101,7 @@ Photorealistic 35mm cinema close-to-medium shot in a sunlit desert camp before t
 ### `ch04_s05_b.mp4` — Serdar Merhab ile Büyük Çarpışma
 ⚪ **Referans Görsel KULLANMA** *(Aksiyon düellosu olduğu için referanssız; `s05_a` ve `s05_c` kliplerinde Hz. Ali yüzüyle görünür).*
 ```text
-Photorealistic 35mm cinema epic sweeping action shot before the massive stone walls of Khaybar fortress on a historical film set. A noble bearded Arabian knight in emerald-green wrapped turban and dark steel chainmail wielding a distinctive curved silver scimitar whose blade visibly splits into two sharp forked prongs at the tip (twin-tipped bifurcated Zulfikar sword), clashing blades with bright sparks against a heavily armored giant fortress commander who steps back in awe amidst dramatic sunbeams and swirling dust (theatrical stunt choreography, no blood). 24fps.
+Photorealistic 35mm cinema epic sweeping action shot before the massive stone walls of Khaybar fortress on a historical film set. A noble bearded Arabian knight in emerald-green wrapped turban and dark steel chainmail wielding a long, graceful curved silver Arabian shamshir sword whose very tip has a narrow, delicate V-shaped twin-pointed notch (authentic Zulfikar sword—NOT a wide fork or trident), clashing blades with bright sparks against a heavily armored giant fortress commander who steps back in awe amidst dramatic sunbeams and swirling dust (theatrical stunt choreography, no blood). 24fps.
 ```
 
 ### `ch04_s05_c.mp4` — Hayber’in Fethi
