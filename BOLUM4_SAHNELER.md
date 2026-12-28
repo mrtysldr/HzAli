@@ -17,7 +17,7 @@ Photorealistic 35mm cinema wide shot on a sun-scorched desert plain at Badr in t
 ### `ch04_s01_b.mp4` — Kureyş Pehlivanlarıyla Mübareze
 ⚪ **Referans Görsel KULLANMA** *(Not: Gemini, gerçek insan fotoğrafı yüklendiğinde kılıç düellosunu engellediği için bu ara aksiyon klibi referanssız çekilir; `a` ve `c` kliplerinde zaten Hz. Ali yüzüyle görünür).*
 ```text
-Photorealistic 35mm cinema dynamic sweeping action shot from a 7th-century historical epic film set in the sunlit desert plain. A noble bearded Arabian knight wearing an emerald-green wrapped turban, dark steel chainmail, and wielding a curved double-pointed silver sword engages in a dramatic choreographed stage duel with an armored rival knight carrying a heavy round shield. Bright metallic sparks fly as steel sword meets shield amidst swirling golden desert dust and galloping horses in the blurred background, fast low-angle tracking camera, theatrical film stunt choreography, no blood. 24fps.
+Photorealistic 35mm cinema dynamic sweeping action shot from a 7th-century historical epic film set in the sunlit desert plain. A noble bearded Arabian knight wearing an emerald-green wrapped turban and dark steel chainmail wields a distinctive curved silver scimitar whose blade visibly splits into two sharp forked prongs at the tip (twin-tipped bifurcated Zulfikar sword). He engages in a dramatic choreographed stage duel with an armored rival knight carrying a heavy round shield. Bright metallic sparks fly as the twin-tipped silver sword meets the shield amidst swirling golden desert dust and galloping horses in the blurred background, fast low-angle tracking camera, theatrical film stunt choreography, no blood. 24fps.
 ```
 
 ### `ch04_s01_c.mp4` — Bedir Zaferinin Müjdesi
@@ -57,9 +57,9 @@ Photorealistic 35mm cinema wide shot on the rocky, dusty plain of Uhud. A tall p
 ```
 
 ### `ch04_s03_b.mp4` — Tek Darbeyle Yere Serilen Bayraktar
-🟢 **Referans Görsel KULLAN:** `public/references/hz_ali_cenk_zirhli_ref.jpg`
+⚪ **Referans Görsel KULLANMA** *(Aksiyon düellosu olduğu için referanssız; `s03_c` klibinde Hz. Ali yüzüyle görünür).*
 ```text
-Photorealistic 35mm cinema dynamic medium action shot at Uhud. The exact same noble warrior from the reference image (emerald-green turban, chainmail) holding his double-pointed Zulfikar sword in a choreographed historical film scene, deflecting a wide swing and causing the rival knight to stumble back onto the sandy ground in a cloud of dust (no blood, theatrical choreography), 24fps.
+Photorealistic 35mm cinema dynamic action shot from a historical film set at Uhud. A noble bearded Arabian knight in emerald-green wrapped turban and dark steel chainmail wielding a distinctive curved silver scimitar whose blade visibly splits into two sharp forked prongs at the tip (twin-tipped bifurcated Zulfikar sword), deflecting a wide swing with bright sparks and causing the armored rival knight to stumble back onto the sandy ground in a cloud of dust (theatrical film stunt choreography, no blood). 24fps.
 ```
 
 ### `ch04_s03_c.mp4` — Hayâdan Gözlerini Kapatan Aslan
@@ -78,9 +78,9 @@ Photorealistic 35mm cinema wide shot beside a deep, wide earthen defensive trenc
 ```
 
 ### `ch04_s04_b.mp4` — Kılıçların Çarpışması ve Keskin Darbe
-🟢 **Referans Görsel KULLAN:** `public/references/hz_ali_cenk_zirhli_ref.jpg`
+⚪ **Referans Görsel KULLANMA** *(Aksiyon düellosu olduğu için referanssız).*
 ```text
-Photorealistic 35mm cinema intense medium action shot on the dusty ground inside the Medina perimeter. The exact same bearded warrior from the reference image (emerald-green turban, chainmail) moving with swift, poised historical swordsmanship in swirling desert dust as the towering armored challenger loses his footing and falls back onto the sand (theatrical epic film choreography, no graphic violence), 24fps.
+Photorealistic 35mm cinema intense dynamic action shot on a dusty historical film set beside the earthen trench. A noble bearded Arabian knight in emerald-green wrapped turban and dark steel chainmail wielding a distinctive curved silver scimitar whose blade visibly splits into two sharp forked prongs at the tip (twin-tipped bifurcated Zulfikar sword), moving with swift, poised stage swordsmanship in swirling desert dust and bright sparks as the towering armored challenger loses his footing and falls back onto the sand (theatrical epic film choreography, no blood). 24fps.
 ```
 
 ### `ch04_s04_c.mp4` — Dehşete Kapılıp Kaçan Düşmanlar
@@ -99,9 +99,9 @@ Photorealistic 35mm cinema close-to-medium shot in a sunlit desert camp before t
 ```
 
 ### `ch04_s05_b.mp4` — Serdar Merhab ile Büyük Çarpışma
-🟢 **Referans Görsel KULLAN:** `public/references/hz_ali_cenk_zirhli_ref.jpg`
+⚪ **Referans Görsel KULLANMA** *(Aksiyon düellosu olduğu için referanssız; `s05_a` ve `s05_c` kliplerinde Hz. Ali yüzüyle görünür).*
 ```text
-Photorealistic 35mm cinema epic medium action shot before the massive stone walls of Khaybar fortress. The exact same noble warrior from the reference image standing steadfastly with his double-pointed Zulfikar sword before the towering stone fortress walls as the heavily armored giant fortress commander steps back in awe amidst dramatic sunbeams and swirling dust, 24fps.
+Photorealistic 35mm cinema epic sweeping action shot before the massive stone walls of Khaybar fortress on a historical film set. A noble bearded Arabian knight in emerald-green wrapped turban and dark steel chainmail wielding a distinctive curved silver scimitar whose blade visibly splits into two sharp forked prongs at the tip (twin-tipped bifurcated Zulfikar sword), clashing blades with bright sparks against a heavily armored giant fortress commander who steps back in awe amidst dramatic sunbeams and swirling dust (theatrical stunt choreography, no blood). 24fps.
 ```
 
 ### `ch04_s05_c.mp4` — Hayber’in Fethi
